@@ -1,0 +1,4621 @@
+<?xml version="1.0"?>
+<setupdb version="6">data
+	<active>Active Setup
+		<corners>
+			<corner enabled="1">_default</corner>
+		</corners>
+		<extensions>
+			<extension>Parasitics
+				<callback>_parSetupDBExtensionCB</callback>
+				<iconvalue></iconvalue>
+				<icontype></icontype>
+			</extension>
+		</extensions>
+		<currentmode>Single Run, Sweeps and Corners</currentmode>
+		<overwritehistory>0</overwritehistory>
+		<tests>
+			<test enabled="1">Af
+				<tool>ADE</tool>
+				<tooloptions>
+					<option>cell
+						<value>Shunt</value>
+					</option>
+					<option>lib
+						<value>TIA_mine</value>
+					</option>
+					<option>sim
+						<value>spectre</value>
+					</option>
+					<option>view
+						<value>schematic</value>
+					</option>
+					<option>path
+						<value>$AXL_SETUPDB_DIR/test_states</value>
+					</option>
+					<option>state
+						<value>Af_active</value>
+					</option>
+				</tooloptions>
+				<origoptions>
+					<option>cell
+						<value>Series</value>
+					</option>
+					<option>lib
+						<value>DAY4</value>
+					</option>
+					<option>sim
+						<value>spectre</value>
+					</option>
+					<option>view
+						<value>schematic</value>
+					</option>
+				</origoptions>
+			</test>
+			<test enabled="1">Asymptotic
+				<tool>ADE</tool>
+				<tooloptions>
+					<option>cell
+						<value>Shunt</value>
+					</option>
+					<option>lib
+						<value>TIA_mine</value>
+					</option>
+					<option>path
+						<value>$AXL_SETUPDB_DIR/test_states</value>
+					</option>
+					<option>sim
+						<value>spectre</value>
+					</option>
+					<option>state
+						<value>Asymptotic_active</value>
+					</option>
+					<option>view
+						<value>schematic</value>
+					</option>
+				</tooloptions>
+				<prerunscript>0</prerunscript>
+				<origoptions>
+					<option>cell
+						<value>Series</value>
+					</option>
+					<option>lib
+						<value>DAY4</value>
+					</option>
+					<option>path
+						<value>$AXL_SETUPDB_DIR/test_states</value>
+					</option>
+					<option>sim
+						<value>spectre</value>
+					</option>
+					<option>state
+						<value>Af:1_state</value>
+					</option>
+					<option>view
+						<value>schematic</value>
+					</option>
+				</origoptions>
+				<outputs></outputs>
+			</test>
+			<test enabled="1">LoopGain
+				<tool>ADE</tool>
+				<tooloptions>
+					<option>cell
+						<value>Shunt</value>
+					</option>
+					<option>lib
+						<value>TIA_mine</value>
+					</option>
+					<option>path
+						<value>$AXL_SETUPDB_DIR/test_states</value>
+					</option>
+					<option>sim
+						<value>spectre</value>
+					</option>
+					<option>state
+						<value>LoopGain_active</value>
+					</option>
+					<option>view
+						<value>schematic</value>
+					</option>
+				</tooloptions>
+				<prerunscript>0</prerunscript>
+				<origoptions>
+					<option>cell
+						<value>Series</value>
+					</option>
+					<option>lib
+						<value>DAY4</value>
+					</option>
+					<option>path
+						<value>$AXL_SETUPDB_DIR/test_states</value>
+					</option>
+					<option>sim
+						<value>spectre</value>
+					</option>
+					<option>state
+						<value>Af:1_state</value>
+					</option>
+					<option>view
+						<value>schematic</value>
+					</option>
+				</origoptions>
+				<outputs>
+					<output>AB
+						<evalType>point</evalType>
+					</output>
+					<output>Phase_AB
+						<evalType>point</evalType>
+					</output>
+				</outputs>
+			</test>
+			<test enabled="1">rootlocus
+				<tool>ADE</tool>
+				<tooloptions>
+					<option>cell
+						<value>Shunt</value>
+					</option>
+					<option>lib
+						<value>TIA_mine</value>
+					</option>
+					<option>path
+						<value>$AXL_SETUPDB_DIR/test_states</value>
+					</option>
+					<option>sim
+						<value>spectre</value>
+					</option>
+					<option>state
+						<value>rootlocus_active</value>
+					</option>
+					<option>view
+						<value>schematic</value>
+					</option>
+				</tooloptions>
+				<prerunscript>0</prerunscript>
+				<origoptions>
+					<option>cell
+						<value>Series</value>
+					</option>
+					<option>lib
+						<value>DAY4</value>
+					</option>
+					<option>path
+						<value>$AXL_SETUPDB_DIR/test_states</value>
+					</option>
+					<option>sim
+						<value>spectre</value>
+					</option>
+					<option>state
+						<value>Af:1_state</value>
+					</option>
+					<option>view
+						<value>schematic</value>
+					</option>
+				</origoptions>
+			</test>
+		</tests>
+		<vars>
+			<var enabled="0">cdb1
+				<value>160f</value>
+				<dependentTests>
+					<dependentTest enabled="1">LoopGain</dependentTest>
+					<dependentTest enabled="1">rootlocus</dependentTest>
+					<dependentTest enabled="1">Asymptotic</dependentTest>
+					<dependentTest enabled="1">Af</dependentTest>
+				</dependentTests>
+			</var>
+			<var enabled="0">cds1
+				<value>46.01f</value>
+				<dependentTests>
+					<dependentTest enabled="1">LoopGain</dependentTest>
+					<dependentTest enabled="1">rootlocus</dependentTest>
+					<dependentTest enabled="1">Asymptotic</dependentTest>
+					<dependentTest enabled="1">Af</dependentTest>
+				</dependentTests>
+			</var>
+			<var enabled="0">cgb1
+				<value>160.37f</value>
+				<dependentTests>
+					<dependentTest enabled="1">LoopGain</dependentTest>
+					<dependentTest enabled="1">rootlocus</dependentTest>
+					<dependentTest enabled="1">Asymptotic</dependentTest>
+					<dependentTest enabled="1">Af</dependentTest>
+				</dependentTests>
+			</var>
+			<var enabled="0">cgd1
+				<value>26.40f</value>
+				<dependentTests>
+					<dependentTest enabled="1">LoopGain</dependentTest>
+					<dependentTest enabled="1">rootlocus</dependentTest>
+					<dependentTest enabled="1">Asymptotic</dependentTest>
+					<dependentTest enabled="1">Af</dependentTest>
+				</dependentTests>
+			</var>
+			<var enabled="0">cgs1
+				<value>112.78f</value>
+				<dependentTests>
+					<dependentTest enabled="1">LoopGain</dependentTest>
+					<dependentTest enabled="1">rootlocus</dependentTest>
+					<dependentTest enabled="1">Asymptotic</dependentTest>
+					<dependentTest enabled="1">Af</dependentTest>
+				</dependentTests>
+			</var>
+			<var enabled="0">gm1
+				<value>0.227m</value>
+				<dependentTests>
+					<dependentTest enabled="0">LoopGain</dependentTest>
+					<dependentTest enabled="1">rootlocus</dependentTest>
+					<dependentTest enabled="0">Asymptotic</dependentTest>
+					<dependentTest enabled="1">Af</dependentTest>
+				</dependentTests>
+			</var>
+			<var enabled="0">rds1
+				<value>23893065.17</value>
+				<dependentTests>
+					<dependentTest enabled="1">LoopGain</dependentTest>
+					<dependentTest enabled="1">rootlocus</dependentTest>
+					<dependentTest enabled="1">Asymptotic</dependentTest>
+					<dependentTest enabled="1">Af</dependentTest>
+				</dependentTests>
+			</var>
+			<var enabled="0">IT
+				<value>1</value>
+				<dependentTests>
+					<dependentTest enabled="0">LoopGain</dependentTest>
+					<dependentTest enabled="1">rootlocus</dependentTest>
+					<dependentTest enabled="0">Asymptotic</dependentTest>
+					<dependentTest enabled="0">Af</dependentTest>
+				</dependentTests>
+			</var>
+			<var enabled="0">gm
+				<value>0.227m</value>
+				<dependentTests>
+					<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+					<dependentTest enabled="1">rootlocus</dependentTest>
+					<dependentTest omitted="0">Asymptotic</dependentTest>
+					<dependentTest enabled="0">Af</dependentTest>
+				</dependentTests>
+			</var>
+			<var enabled="0">IS
+				<value>1</value>
+				<dependentTests>
+					<dependentTest enabled="0" omitted="0">LoopGain</dependentTest>
+					<dependentTest enabled="0" omitted="0">Asymptotic</dependentTest>
+					<dependentTest enabled="0" omitted="0">rootlocus</dependentTest>
+					<dependentTest enabled="0">Af</dependentTest>
+				</dependentTests>
+			</var>
+			<var enabled="0">cdb2
+				<value>36.3f</value>
+				<dependentTests>
+					<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+					<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+					<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+					<dependentTest enabled="1">Af</dependentTest>
+				</dependentTests>
+			</var>
+			<var enabled="0">cds2
+				<value>0</value>
+				<dependentTests>
+					<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+					<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+					<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+					<dependentTest enabled="1">Af</dependentTest>
+				</dependentTests>
+			</var>
+			<var enabled="0">cgb2
+				<value>36.3f</value>
+				<dependentTests>
+					<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+					<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+					<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+					<dependentTest enabled="1">Af</dependentTest>
+				</dependentTests>
+			</var>
+			<var enabled="0">cgd2
+				<value>25.6f</value>
+				<dependentTests>
+					<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+					<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+					<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+					<dependentTest enabled="1">Af</dependentTest>
+				</dependentTests>
+			</var>
+			<var enabled="0">cgs2
+				<value>28.61f</value>
+				<dependentTests>
+					<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+					<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+					<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+					<dependentTest enabled="1">Af</dependentTest>
+				</dependentTests>
+			</var>
+			<var enabled="0">gm2
+				<value>0.2291m</value>
+				<dependentTests>
+					<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+					<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+					<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+					<dependentTest enabled="1">Af</dependentTest>
+				</dependentTests>
+			</var>
+			<var enabled="0">rds2
+				<value>200823</value>
+				<dependentTests>
+					<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+					<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+					<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+					<dependentTest enabled="1">Af</dependentTest>
+				</dependentTests>
+			</var>
+			<var enabled="1">Cc
+				<value>50f</value>
+				<dependentTests>
+					<dependentTest omitted="0">rootlocus</dependentTest>
+					<dependentTest omitted="0">LoopGain</dependentTest>
+					<dependentTest omitted="0">Asymptotic</dependentTest>
+					<dependentTest enabled="1">Af</dependentTest>
+				</dependentTests>
+			</var>
+		</vars>
+		<overwritehistoryname>Interactive.0</overwritehistoryname>
+		<plottingoptions>
+			<plottingoption>plottingmode
+				<value>Replace</value>
+			</plottingoption>
+			<plottingoption>plottype
+				<value>None</value>
+			</plottingoption>
+			<plottingoption>usewaveformtemplate
+				<value>no</value>
+			</plottingoption>
+			<plottingoption>useMaestroPlottingTemplate
+				<value>yes</value>
+			</plottingoption>
+			<plottingoption>waveformtemplate
+				<value></value>
+			</plottingoption>
+			<plottingoption>allplottingtemplates
+				<value></value>
+			</plottingoption>
+			<plottingoption>defaultplottingtemplate
+				<value></value>
+			</plottingoption>
+			<plottingoption>distributedplot_enabled
+				<value>no</value>
+			</plottingoption>
+		</plottingoptions>
+		<jobpolicyname>ADE XL Default</jobpolicyname>
+		<disabledtests>
+			<test>TIA_mine:Shunt:1</test>
+			<test>Asymptotic</test>
+			<test>rootlocus</test>
+			<test>LoopGain</test>
+		</disabledtests>
+		<allvarsdisabled>0</allvarsdisabled>
+		<checksasserts netlist="0">
+			<test netlist="1" netlistscope="all">Af</test>
+			<test netlist="1" netlistscope="all">Asymptotic</test>
+			<test netlist="1" netlistscope="all">LoopGain</test>
+			<test netlist="1" netlistscope="all">rootlocus</test>
+			<test netlist="1" netlistscope="all">TIA_mine:Shunt:1</test>
+		</checksasserts>
+	</active>
+	<history>History
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.119
+			<checkpoint>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<extensions>
+					<extension>Parasitics
+						<callback>_parSetupDBExtensionCB</callback>
+						<iconvalue></iconvalue>
+						<icontype></icontype>
+					</extension>
+				</extensions>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<tests>
+					<test enabled="1">Af
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>Shunt</value>
+							</option>
+							<option>lib
+								<value>TIA_mine</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>Af_none_Interactive.119</value>
+							</option>
+						</tooloptions>
+						<origoptions>
+							<option>cell
+								<value>Series</value>
+							</option>
+							<option>lib
+								<value>DAY4</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+					<test enabled="1">Asymptotic
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>Shunt</value>
+							</option>
+							<option>lib
+								<value>TIA_mine</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Asymptotic_Af:1_state_Interactive.119</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>Series</value>
+							</option>
+							<option>lib
+								<value>DAY4</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Af:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+						<outputs></outputs>
+					</test>
+					<test enabled="1">LoopGain
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>Shunt</value>
+							</option>
+							<option>lib
+								<value>TIA_mine</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>LoopGain_Af:1_state_Interactive.119</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>Series</value>
+							</option>
+							<option>lib
+								<value>DAY4</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Af:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+						<outputs>
+							<output>AB
+								<evalType>point</evalType>
+							</output>
+							<output>Phase_AB
+								<evalType>point</evalType>
+							</output>
+						</outputs>
+					</test>
+					<test enabled="1">rootlocus
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>Shunt</value>
+							</option>
+							<option>lib
+								<value>TIA_mine</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>rootlocus_Af:1_state_Interactive.119</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>Series</value>
+							</option>
+							<option>lib
+								<value>DAY4</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Af:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+				</tests>
+				<vars>
+					<var enabled="0">cdb1
+						<value>160f</value>
+						<dependentTests>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cds1
+						<value>46.01f</value>
+						<dependentTests>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cgb1
+						<value>160.37f</value>
+						<dependentTests>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cgd1
+						<value>26.40f</value>
+						<dependentTests>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cgs1
+						<value>112.78f</value>
+						<dependentTests>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">gm1
+						<value>0.227m</value>
+						<dependentTests>
+							<dependentTest enabled="0">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">rds1
+						<value>23893065.17</value>
+						<dependentTests>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">IT
+						<value>1</value>
+						<dependentTests>
+							<dependentTest enabled="0">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="0">Asymptotic</dependentTest>
+							<dependentTest enabled="0">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">gm
+						<value>0.227m</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="0">Af</dependentTest>
+							<dependentTest omitted="0">Asymptotic</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">IS
+						<value>1</value>
+						<dependentTests>
+							<dependentTest enabled="0" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="0" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="0" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="0">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cdb2
+						<value>36.3f</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cds2
+						<value>0</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cgb2
+						<value>36.3f</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cgd2
+						<value>25.6f</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cgs2
+						<value>28.61f</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">gm2
+						<value>0.2291m</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">rds2
+						<value>200823</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var>Cc
+						<value>0</value>
+						<dependentTests>
+							<dependentTest omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest omitted="0">LoopGain</dependentTest>
+							<dependentTest omitted="0">Asymptotic</dependentTest>
+						</dependentTests>
+					</var>
+				</vars>
+				<overwritehistoryname>Interactive.0</overwritehistoryname>
+				<plottingoptions>
+					<plottingoption>plottingmode
+						<value>Replace</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>waveformtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<jobpolicyname>ADE XL Default</jobpolicyname>
+				<disabledtests>
+					<test>TIA_mine:Shunt:1</test>
+					<test>rootlocus</test>
+					<test>Af</test>
+					<test>LoopGain</test>
+				</disabledtests>
+				<allvarsdisabled>1</allvarsdisabled>
+				<checksasserts netlist="0">
+					<test netlist="1" netlistscope="all">Af</test>
+					<test netlist="1" netlistscope="all">Asymptotic</test>
+					<test netlist="1" netlistscope="all">LoopGain</test>
+					<test netlist="1" netlistscope="all">rootlocus</test>
+					<test netlist="1" netlistscope="all">TIA_mine:Shunt:1</test>
+				</checksasserts>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Jan 3 17:39:17 2026</timestamp>
+			<uuid>{0a836bb9-45ea-4eeb-93f5-bb5bde851375}</uuid>
+			<resultsname>/home/hrahimi/Desktop/Projects/TIA_mine/Shunt/adexl/results/data/Interactive.119.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.119.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/fil3601vt25_hrahimi_hrahimi_173917409</localpsfdir>
+			<psfdir>/home/hrahimi/Desktop/Projects/Sim/TIA_mine/Shunt/adexl/results/data/Interactive.119</psfdir>
+			<simdir>$AXL_PROJECT_DIR/TIA_mine/Shunt/adexl/results/data/Interactive.119</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<runlog>/home/hrahimi/Desktop/Projects/TIA_mine/Shunt/adexl/results/data/Interactive.119.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.119.log</runlogfile>
+			<schematicpoint></schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.120
+			<checkpoint>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<extensions>
+					<extension>Parasitics
+						<callback>_parSetupDBExtensionCB</callback>
+						<iconvalue></iconvalue>
+						<icontype></icontype>
+					</extension>
+				</extensions>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<tests>
+					<test enabled="1">Af
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>Shunt</value>
+							</option>
+							<option>lib
+								<value>TIA_mine</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>Af_none_Interactive.120</value>
+							</option>
+						</tooloptions>
+						<origoptions>
+							<option>cell
+								<value>Series</value>
+							</option>
+							<option>lib
+								<value>DAY4</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+					<test enabled="1">Asymptotic
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>Shunt</value>
+							</option>
+							<option>lib
+								<value>TIA_mine</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Asymptotic_Af:1_state_Interactive.120</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>Series</value>
+							</option>
+							<option>lib
+								<value>DAY4</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Af:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+						<outputs></outputs>
+					</test>
+					<test enabled="1">LoopGain
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>Shunt</value>
+							</option>
+							<option>lib
+								<value>TIA_mine</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>LoopGain_Af:1_state_Interactive.120</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>Series</value>
+							</option>
+							<option>lib
+								<value>DAY4</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Af:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+						<outputs>
+							<output>AB
+								<evalType>point</evalType>
+							</output>
+							<output>Phase_AB
+								<evalType>point</evalType>
+							</output>
+						</outputs>
+					</test>
+					<test enabled="1">rootlocus
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>Shunt</value>
+							</option>
+							<option>lib
+								<value>TIA_mine</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>rootlocus_Af:1_state_Interactive.120</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>Series</value>
+							</option>
+							<option>lib
+								<value>DAY4</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Af:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+				</tests>
+				<vars>
+					<var enabled="0">cdb1
+						<value>160f</value>
+						<dependentTests>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cds1
+						<value>46.01f</value>
+						<dependentTests>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cgb1
+						<value>160.37f</value>
+						<dependentTests>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cgd1
+						<value>26.40f</value>
+						<dependentTests>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cgs1
+						<value>112.78f</value>
+						<dependentTests>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">gm1
+						<value>0.227m</value>
+						<dependentTests>
+							<dependentTest enabled="0">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">rds1
+						<value>23893065.17</value>
+						<dependentTests>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">IT
+						<value>1</value>
+						<dependentTests>
+							<dependentTest enabled="0">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="0">Asymptotic</dependentTest>
+							<dependentTest enabled="0">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">gm
+						<value>0.227m</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="0">Af</dependentTest>
+							<dependentTest omitted="0">Asymptotic</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">IS
+						<value>1</value>
+						<dependentTests>
+							<dependentTest enabled="0" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="0" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="0" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="0">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cdb2
+						<value>36.3f</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cds2
+						<value>0</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cgb2
+						<value>36.3f</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cgd2
+						<value>25.6f</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cgs2
+						<value>28.61f</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">gm2
+						<value>0.2291m</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">rds2
+						<value>200823</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var>Cc
+						<value>0</value>
+						<dependentTests>
+							<dependentTest omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest omitted="0">LoopGain</dependentTest>
+							<dependentTest omitted="0">Asymptotic</dependentTest>
+						</dependentTests>
+					</var>
+				</vars>
+				<overwritehistoryname>Interactive.0</overwritehistoryname>
+				<plottingoptions>
+					<plottingoption>plottingmode
+						<value>Replace</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>waveformtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<jobpolicyname>ADE XL Default</jobpolicyname>
+				<disabledtests>
+					<test>TIA_mine:Shunt:1</test>
+					<test>Af</test>
+					<test>LoopGain</test>
+					<test>Asymptotic</test>
+				</disabledtests>
+				<allvarsdisabled>1</allvarsdisabled>
+				<checksasserts netlist="0">
+					<test netlist="1" netlistscope="all">Af</test>
+					<test netlist="1" netlistscope="all">Asymptotic</test>
+					<test netlist="1" netlistscope="all">LoopGain</test>
+					<test netlist="1" netlistscope="all">rootlocus</test>
+					<test netlist="1" netlistscope="all">TIA_mine:Shunt:1</test>
+				</checksasserts>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Jan 3 17:41:31 2026</timestamp>
+			<uuid>{14841e7e-26db-439e-bf8c-8e3bccb6b8bf}</uuid>
+			<resultsname>/home/hrahimi/Desktop/Projects/TIA_mine/Shunt/adexl/results/data/Interactive.120.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.120.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/fil3601vt25_hrahimi_hrahimi_174131916</localpsfdir>
+			<psfdir>/home/hrahimi/Desktop/Projects/Sim/TIA_mine/Shunt/adexl/results/data/Interactive.120</psfdir>
+			<simdir>$AXL_PROJECT_DIR/TIA_mine/Shunt/adexl/results/data/Interactive.120</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<runlog>/home/hrahimi/Desktop/Projects/TIA_mine/Shunt/adexl/results/data/Interactive.120.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.120.log</runlogfile>
+			<schematicpoint></schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.121
+			<checkpoint>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<extensions>
+					<extension>Parasitics
+						<callback>_parSetupDBExtensionCB</callback>
+						<iconvalue></iconvalue>
+						<icontype></icontype>
+					</extension>
+				</extensions>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<tests>
+					<test enabled="1">Af
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>Shunt</value>
+							</option>
+							<option>lib
+								<value>TIA_mine</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>Af_none_Interactive.121</value>
+							</option>
+						</tooloptions>
+						<origoptions>
+							<option>cell
+								<value>Series</value>
+							</option>
+							<option>lib
+								<value>DAY4</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+					<test enabled="1">Asymptotic
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>Shunt</value>
+							</option>
+							<option>lib
+								<value>TIA_mine</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Asymptotic_Af:1_state_Interactive.121</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>Series</value>
+							</option>
+							<option>lib
+								<value>DAY4</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Af:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+						<outputs></outputs>
+					</test>
+					<test enabled="1">LoopGain
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>Shunt</value>
+							</option>
+							<option>lib
+								<value>TIA_mine</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>LoopGain_Af:1_state_Interactive.121</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>Series</value>
+							</option>
+							<option>lib
+								<value>DAY4</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Af:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+						<outputs>
+							<output>AB
+								<evalType>point</evalType>
+							</output>
+							<output>Phase_AB
+								<evalType>point</evalType>
+							</output>
+						</outputs>
+					</test>
+					<test enabled="1">rootlocus
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>Shunt</value>
+							</option>
+							<option>lib
+								<value>TIA_mine</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>rootlocus_Af:1_state_Interactive.121</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>Series</value>
+							</option>
+							<option>lib
+								<value>DAY4</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Af:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+				</tests>
+				<vars>
+					<var enabled="0">cdb1
+						<value>160f</value>
+						<dependentTests>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cds1
+						<value>46.01f</value>
+						<dependentTests>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cgb1
+						<value>160.37f</value>
+						<dependentTests>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cgd1
+						<value>26.40f</value>
+						<dependentTests>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cgs1
+						<value>112.78f</value>
+						<dependentTests>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">gm1
+						<value>0.227m</value>
+						<dependentTests>
+							<dependentTest enabled="0">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">rds1
+						<value>23893065.17</value>
+						<dependentTests>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">IT
+						<value>1</value>
+						<dependentTests>
+							<dependentTest enabled="0">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="0">Asymptotic</dependentTest>
+							<dependentTest enabled="0">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">gm
+						<value>0.227m</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="0">Af</dependentTest>
+							<dependentTest omitted="0">Asymptotic</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">IS
+						<value>1</value>
+						<dependentTests>
+							<dependentTest enabled="0" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="0" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="0" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="0">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cdb2
+						<value>36.3f</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cds2
+						<value>0</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cgb2
+						<value>36.3f</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cgd2
+						<value>25.6f</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cgs2
+						<value>28.61f</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">gm2
+						<value>0.2291m</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">rds2
+						<value>200823</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">Cc
+						<value>{Inclusion List}0{Inclusion List}{From/To}Linear:0:50f:500f{From/To}</value>
+						<dependentTests>
+							<dependentTest omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest omitted="0">LoopGain</dependentTest>
+							<dependentTest omitted="0">Asymptotic</dependentTest>
+						</dependentTests>
+					</var>
+				</vars>
+				<overwritehistoryname>Interactive.0</overwritehistoryname>
+				<plottingoptions>
+					<plottingoption>plottingmode
+						<value>Replace</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>waveformtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<jobpolicyname>ADE XL Default</jobpolicyname>
+				<disabledtests>
+					<test>TIA_mine:Shunt:1</test>
+					<test>LoopGain</test>
+					<test>Asymptotic</test>
+					<test>rootlocus</test>
+				</disabledtests>
+				<allvarsdisabled>0</allvarsdisabled>
+				<checksasserts netlist="0">
+					<test netlist="1" netlistscope="all">Af</test>
+					<test netlist="1" netlistscope="all">Asymptotic</test>
+					<test netlist="1" netlistscope="all">LoopGain</test>
+					<test netlist="1" netlistscope="all">rootlocus</test>
+					<test netlist="1" netlistscope="all">TIA_mine:Shunt:1</test>
+				</checksasserts>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Jan 3 17:43:21 2026</timestamp>
+			<uuid>{403bffcd-2843-428e-84a0-dd6e4dee998f}</uuid>
+			<resultsname>/home/hrahimi/Desktop/Projects/TIA_mine/Shunt/adexl/results/data/Interactive.121.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.121.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/fil3601vt25_hrahimi_hrahimi_174321315</localpsfdir>
+			<psfdir>/home/hrahimi/Desktop/Projects/Sim/TIA_mine/Shunt/adexl/results/data/Interactive.121</psfdir>
+			<simdir>$AXL_PROJECT_DIR/TIA_mine/Shunt/adexl/results/data/Interactive.121</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<runlog>/home/hrahimi/Desktop/Projects/TIA_mine/Shunt/adexl/results/data/Interactive.121.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.121.log</runlogfile>
+			<schematicpoint></schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.122
+			<checkpoint>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<extensions>
+					<extension>Parasitics
+						<callback>_parSetupDBExtensionCB</callback>
+						<iconvalue></iconvalue>
+						<icontype></icontype>
+					</extension>
+				</extensions>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<tests>
+					<test enabled="1">Af
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>Shunt</value>
+							</option>
+							<option>lib
+								<value>TIA_mine</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>Af_none_Interactive.122</value>
+							</option>
+						</tooloptions>
+						<origoptions>
+							<option>cell
+								<value>Series</value>
+							</option>
+							<option>lib
+								<value>DAY4</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+					<test enabled="1">Asymptotic
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>Shunt</value>
+							</option>
+							<option>lib
+								<value>TIA_mine</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Asymptotic_Af:1_state_Interactive.122</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>Series</value>
+							</option>
+							<option>lib
+								<value>DAY4</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Af:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+						<outputs></outputs>
+					</test>
+					<test enabled="1">LoopGain
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>Shunt</value>
+							</option>
+							<option>lib
+								<value>TIA_mine</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>LoopGain_Af:1_state_Interactive.122</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>Series</value>
+							</option>
+							<option>lib
+								<value>DAY4</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Af:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+						<outputs>
+							<output>AB
+								<evalType>point</evalType>
+							</output>
+							<output>Phase_AB
+								<evalType>point</evalType>
+							</output>
+						</outputs>
+					</test>
+					<test enabled="1">rootlocus
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>Shunt</value>
+							</option>
+							<option>lib
+								<value>TIA_mine</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>rootlocus_Af:1_state_Interactive.122</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>Series</value>
+							</option>
+							<option>lib
+								<value>DAY4</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Af:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+				</tests>
+				<vars>
+					<var enabled="0">cdb1
+						<value>160f</value>
+						<dependentTests>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cds1
+						<value>46.01f</value>
+						<dependentTests>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cgb1
+						<value>160.37f</value>
+						<dependentTests>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cgd1
+						<value>26.40f</value>
+						<dependentTests>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cgs1
+						<value>112.78f</value>
+						<dependentTests>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">gm1
+						<value>0.227m</value>
+						<dependentTests>
+							<dependentTest enabled="0">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">rds1
+						<value>23893065.17</value>
+						<dependentTests>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">IT
+						<value>1</value>
+						<dependentTests>
+							<dependentTest enabled="0">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="0">Asymptotic</dependentTest>
+							<dependentTest enabled="0">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">gm
+						<value>0.227m</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="0">Af</dependentTest>
+							<dependentTest omitted="0">Asymptotic</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">IS
+						<value>1</value>
+						<dependentTests>
+							<dependentTest enabled="0" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="0" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="0" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="0">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cdb2
+						<value>36.3f</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cds2
+						<value>0</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cgb2
+						<value>36.3f</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cgd2
+						<value>25.6f</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cgs2
+						<value>28.61f</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">gm2
+						<value>0.2291m</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">rds2
+						<value>200823</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="1">Cc
+						<value>{Inclusion List}0{Inclusion List}{From/To}Linear:0:50f:500f{From/To}</value>
+						<dependentTests>
+							<dependentTest omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest omitted="0">LoopGain</dependentTest>
+							<dependentTest omitted="0">Asymptotic</dependentTest>
+						</dependentTests>
+					</var>
+				</vars>
+				<overwritehistoryname>Interactive.0</overwritehistoryname>
+				<plottingoptions>
+					<plottingoption>plottingmode
+						<value>Replace</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>waveformtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<jobpolicyname>ADE XL Default</jobpolicyname>
+				<disabledtests>
+					<test>TIA_mine:Shunt:1</test>
+					<test>LoopGain</test>
+					<test>Asymptotic</test>
+					<test>rootlocus</test>
+				</disabledtests>
+				<allvarsdisabled>0</allvarsdisabled>
+				<checksasserts netlist="0">
+					<test netlist="1" netlistscope="all">Af</test>
+					<test netlist="1" netlistscope="all">Asymptotic</test>
+					<test netlist="1" netlistscope="all">LoopGain</test>
+					<test netlist="1" netlistscope="all">rootlocus</test>
+					<test netlist="1" netlistscope="all">TIA_mine:Shunt:1</test>
+				</checksasserts>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Jan 3 17:43:59 2026</timestamp>
+			<uuid>{519f2807-4baf-4fa6-bf45-082da4e797f7}</uuid>
+			<resultsname>/home/hrahimi/Desktop/Projects/TIA_mine/Shunt/adexl/results/data/Interactive.122.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.122.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/fil3601vt25_hrahimi_hrahimi_174359476</localpsfdir>
+			<psfdir>/home/hrahimi/Desktop/Projects/Sim/TIA_mine/Shunt/adexl/results/data/Interactive.122</psfdir>
+			<simdir>$AXL_PROJECT_DIR/TIA_mine/Shunt/adexl/results/data/Interactive.122</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<runlog>/home/hrahimi/Desktop/Projects/TIA_mine/Shunt/adexl/results/data/Interactive.122.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.122.log</runlogfile>
+			<schematicpoint>
+				<vars>
+					<var>Cc
+						<value>0</value>
+					</var>
+				</vars>
+			</schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.123
+			<checkpoint>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<extensions>
+					<extension>Parasitics
+						<callback>_parSetupDBExtensionCB</callback>
+						<iconvalue></iconvalue>
+						<icontype></icontype>
+					</extension>
+				</extensions>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<tests>
+					<test enabled="1">Af
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>Shunt</value>
+							</option>
+							<option>lib
+								<value>TIA_mine</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>Af_none_Interactive.123</value>
+							</option>
+						</tooloptions>
+						<origoptions>
+							<option>cell
+								<value>Series</value>
+							</option>
+							<option>lib
+								<value>DAY4</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+					<test enabled="1">Asymptotic
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>Shunt</value>
+							</option>
+							<option>lib
+								<value>TIA_mine</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Asymptotic_Af:1_state_Interactive.123</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>Series</value>
+							</option>
+							<option>lib
+								<value>DAY4</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Af:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+						<outputs></outputs>
+					</test>
+					<test enabled="1">LoopGain
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>Shunt</value>
+							</option>
+							<option>lib
+								<value>TIA_mine</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>LoopGain_Af:1_state_Interactive.123</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>Series</value>
+							</option>
+							<option>lib
+								<value>DAY4</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Af:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+						<outputs>
+							<output>AB
+								<evalType>point</evalType>
+							</output>
+							<output>Phase_AB
+								<evalType>point</evalType>
+							</output>
+						</outputs>
+					</test>
+					<test enabled="1">rootlocus
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>Shunt</value>
+							</option>
+							<option>lib
+								<value>TIA_mine</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>rootlocus_Af:1_state_Interactive.123</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>Series</value>
+							</option>
+							<option>lib
+								<value>DAY4</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Af:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+				</tests>
+				<vars>
+					<var enabled="0">cdb1
+						<value>160f</value>
+						<dependentTests>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cds1
+						<value>46.01f</value>
+						<dependentTests>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cgb1
+						<value>160.37f</value>
+						<dependentTests>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cgd1
+						<value>26.40f</value>
+						<dependentTests>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cgs1
+						<value>112.78f</value>
+						<dependentTests>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">gm1
+						<value>0.227m</value>
+						<dependentTests>
+							<dependentTest enabled="0">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">rds1
+						<value>23893065.17</value>
+						<dependentTests>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">IT
+						<value>1</value>
+						<dependentTests>
+							<dependentTest enabled="0">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="0">Asymptotic</dependentTest>
+							<dependentTest enabled="0">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">gm
+						<value>0.227m</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="0">Af</dependentTest>
+							<dependentTest omitted="0">Asymptotic</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">IS
+						<value>1</value>
+						<dependentTests>
+							<dependentTest enabled="0" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="0" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="0" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="0">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cdb2
+						<value>36.3f</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cds2
+						<value>0</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cgb2
+						<value>36.3f</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cgd2
+						<value>25.6f</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cgs2
+						<value>28.61f</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">gm2
+						<value>0.2291m</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">rds2
+						<value>200823</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="1">Cc
+						<value>50f</value>
+						<dependentTests>
+							<dependentTest omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest omitted="0">LoopGain</dependentTest>
+							<dependentTest omitted="0">Asymptotic</dependentTest>
+						</dependentTests>
+					</var>
+				</vars>
+				<overwritehistoryname>Interactive.0</overwritehistoryname>
+				<plottingoptions>
+					<plottingoption>plottingmode
+						<value>Replace</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>waveformtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<jobpolicyname>ADE XL Default</jobpolicyname>
+				<disabledtests>
+					<test>TIA_mine:Shunt:1</test>
+					<test>LoopGain</test>
+					<test>Asymptotic</test>
+					<test>rootlocus</test>
+				</disabledtests>
+				<allvarsdisabled>0</allvarsdisabled>
+				<checksasserts netlist="0">
+					<test netlist="1" netlistscope="all">Af</test>
+					<test netlist="1" netlistscope="all">Asymptotic</test>
+					<test netlist="1" netlistscope="all">LoopGain</test>
+					<test netlist="1" netlistscope="all">rootlocus</test>
+					<test netlist="1" netlistscope="all">TIA_mine:Shunt:1</test>
+				</checksasserts>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Jan 3 19:00:05 2026</timestamp>
+			<uuid>{8d8aeecd-bbc5-4730-b316-b4d68fdb9d8d}</uuid>
+			<resultsname>/home/hrahimi/Desktop/Projects/TIA_mine/Shunt/adexl/results/data/Interactive.123.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.123.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/fil3601vt25_hrahimi_hrahimi_190005553</localpsfdir>
+			<psfdir>/home/hrahimi/Desktop/Projects/Sim/TIA_mine/Shunt/adexl/results/data/Interactive.123</psfdir>
+			<simdir>$AXL_PROJECT_DIR/TIA_mine/Shunt/adexl/results/data/Interactive.123</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<runlog>/home/hrahimi/Desktop/Projects/TIA_mine/Shunt/adexl/results/data/Interactive.123.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.123.log</runlogfile>
+			<schematicpoint></schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.124
+			<checkpoint>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<extensions>
+					<extension>Parasitics
+						<callback>_parSetupDBExtensionCB</callback>
+						<iconvalue></iconvalue>
+						<icontype></icontype>
+					</extension>
+				</extensions>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<tests>
+					<test enabled="1">Af
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>Shunt</value>
+							</option>
+							<option>lib
+								<value>TIA_mine</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>Af_none_Interactive.124</value>
+							</option>
+						</tooloptions>
+						<origoptions>
+							<option>cell
+								<value>Series</value>
+							</option>
+							<option>lib
+								<value>DAY4</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+					<test enabled="1">Asymptotic
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>Shunt</value>
+							</option>
+							<option>lib
+								<value>TIA_mine</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Asymptotic_Af:1_state_Interactive.124</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>Series</value>
+							</option>
+							<option>lib
+								<value>DAY4</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Af:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+						<outputs></outputs>
+					</test>
+					<test enabled="1">LoopGain
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>Shunt</value>
+							</option>
+							<option>lib
+								<value>TIA_mine</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>LoopGain_Af:1_state_Interactive.124</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>Series</value>
+							</option>
+							<option>lib
+								<value>DAY4</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Af:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+						<outputs>
+							<output>AB
+								<evalType>point</evalType>
+							</output>
+							<output>Phase_AB
+								<evalType>point</evalType>
+							</output>
+						</outputs>
+					</test>
+					<test enabled="1">rootlocus
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>Shunt</value>
+							</option>
+							<option>lib
+								<value>TIA_mine</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>rootlocus_Af:1_state_Interactive.124</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>Series</value>
+							</option>
+							<option>lib
+								<value>DAY4</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Af:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+				</tests>
+				<vars>
+					<var enabled="0">cdb1
+						<value>160f</value>
+						<dependentTests>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cds1
+						<value>46.01f</value>
+						<dependentTests>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cgb1
+						<value>160.37f</value>
+						<dependentTests>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cgd1
+						<value>26.40f</value>
+						<dependentTests>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cgs1
+						<value>112.78f</value>
+						<dependentTests>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">gm1
+						<value>0.227m</value>
+						<dependentTests>
+							<dependentTest enabled="0">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">rds1
+						<value>23893065.17</value>
+						<dependentTests>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">IT
+						<value>1</value>
+						<dependentTests>
+							<dependentTest enabled="0">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="0">Asymptotic</dependentTest>
+							<dependentTest enabled="0">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">gm
+						<value>0.227m</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="0">Af</dependentTest>
+							<dependentTest omitted="0">Asymptotic</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">IS
+						<value>1</value>
+						<dependentTests>
+							<dependentTest enabled="0" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="0" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="0" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="0">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cdb2
+						<value>36.3f</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cds2
+						<value>0</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cgb2
+						<value>36.3f</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cgd2
+						<value>25.6f</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cgs2
+						<value>28.61f</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">gm2
+						<value>0.2291m</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">rds2
+						<value>200823</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="1">Cc
+						<value>50f</value>
+						<dependentTests>
+							<dependentTest omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest omitted="0">LoopGain</dependentTest>
+							<dependentTest omitted="0">Asymptotic</dependentTest>
+						</dependentTests>
+					</var>
+				</vars>
+				<overwritehistoryname>Interactive.0</overwritehistoryname>
+				<plottingoptions>
+					<plottingoption>plottingmode
+						<value>Replace</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>waveformtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<jobpolicyname>ADE XL Default</jobpolicyname>
+				<disabledtests>
+					<test>TIA_mine:Shunt:1</test>
+					<test>LoopGain</test>
+					<test>Asymptotic</test>
+					<test>rootlocus</test>
+				</disabledtests>
+				<allvarsdisabled>0</allvarsdisabled>
+				<checksasserts netlist="0">
+					<test netlist="1" netlistscope="all">Af</test>
+					<test netlist="1" netlistscope="all">Asymptotic</test>
+					<test netlist="1" netlistscope="all">LoopGain</test>
+					<test netlist="1" netlistscope="all">rootlocus</test>
+					<test netlist="1" netlistscope="all">TIA_mine:Shunt:1</test>
+				</checksasserts>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Jan 3 19:01:30 2026</timestamp>
+			<uuid>{1791b07f-708e-4dbc-98a7-922203991871}</uuid>
+			<resultsname>/home/hrahimi/Desktop/Projects/TIA_mine/Shunt/adexl/results/data/Interactive.124.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.124.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/fil3601vt25_hrahimi_hrahimi_190130350</localpsfdir>
+			<psfdir>/home/hrahimi/Desktop/Projects/Sim/TIA_mine/Shunt/adexl/results/data/Interactive.124</psfdir>
+			<simdir>$AXL_PROJECT_DIR/TIA_mine/Shunt/adexl/results/data/Interactive.124</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<runlog>/home/hrahimi/Desktop/Projects/TIA_mine/Shunt/adexl/results/data/Interactive.124.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.124.log</runlogfile>
+			<schematicpoint></schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.125
+			<checkpoint>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<extensions>
+					<extension>Parasitics
+						<callback>_parSetupDBExtensionCB</callback>
+						<iconvalue></iconvalue>
+						<icontype></icontype>
+					</extension>
+				</extensions>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<tests>
+					<test enabled="1">Af
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>Shunt</value>
+							</option>
+							<option>lib
+								<value>TIA_mine</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>Af_none_Interactive.125</value>
+							</option>
+						</tooloptions>
+						<origoptions>
+							<option>cell
+								<value>Series</value>
+							</option>
+							<option>lib
+								<value>DAY4</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+					<test enabled="1">Asymptotic
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>Shunt</value>
+							</option>
+							<option>lib
+								<value>TIA_mine</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Asymptotic_Af:1_state_Interactive.125</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>Series</value>
+							</option>
+							<option>lib
+								<value>DAY4</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Af:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+						<outputs></outputs>
+					</test>
+					<test enabled="1">LoopGain
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>Shunt</value>
+							</option>
+							<option>lib
+								<value>TIA_mine</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>LoopGain_Af:1_state_Interactive.125</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>Series</value>
+							</option>
+							<option>lib
+								<value>DAY4</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Af:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+						<outputs>
+							<output>AB
+								<evalType>point</evalType>
+							</output>
+							<output>Phase_AB
+								<evalType>point</evalType>
+							</output>
+						</outputs>
+					</test>
+					<test enabled="1">rootlocus
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>Shunt</value>
+							</option>
+							<option>lib
+								<value>TIA_mine</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>rootlocus_Af:1_state_Interactive.125</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>Series</value>
+							</option>
+							<option>lib
+								<value>DAY4</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Af:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+				</tests>
+				<vars>
+					<var enabled="0">cdb1
+						<value>160f</value>
+						<dependentTests>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cds1
+						<value>46.01f</value>
+						<dependentTests>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cgb1
+						<value>160.37f</value>
+						<dependentTests>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cgd1
+						<value>26.40f</value>
+						<dependentTests>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cgs1
+						<value>112.78f</value>
+						<dependentTests>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">gm1
+						<value>0.227m</value>
+						<dependentTests>
+							<dependentTest enabled="0">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">rds1
+						<value>23893065.17</value>
+						<dependentTests>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">IT
+						<value>1</value>
+						<dependentTests>
+							<dependentTest enabled="0">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="0">Asymptotic</dependentTest>
+							<dependentTest enabled="0">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">gm
+						<value>0.227m</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="0">Af</dependentTest>
+							<dependentTest omitted="0">Asymptotic</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">IS
+						<value>1</value>
+						<dependentTests>
+							<dependentTest enabled="0" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="0" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="0" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="0">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cdb2
+						<value>36.3f</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cds2
+						<value>0</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cgb2
+						<value>36.3f</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cgd2
+						<value>25.6f</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cgs2
+						<value>28.61f</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">gm2
+						<value>0.2291m</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">rds2
+						<value>200823</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="1">Cc
+						<value>50f</value>
+						<dependentTests>
+							<dependentTest omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest omitted="0">LoopGain</dependentTest>
+							<dependentTest omitted="0">Asymptotic</dependentTest>
+						</dependentTests>
+					</var>
+				</vars>
+				<overwritehistoryname>Interactive.0</overwritehistoryname>
+				<plottingoptions>
+					<plottingoption>plottingmode
+						<value>Replace</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>waveformtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<jobpolicyname>ADE XL Default</jobpolicyname>
+				<disabledtests>
+					<test>TIA_mine:Shunt:1</test>
+					<test>LoopGain</test>
+					<test>Asymptotic</test>
+					<test>rootlocus</test>
+				</disabledtests>
+				<allvarsdisabled>0</allvarsdisabled>
+				<checksasserts netlist="0">
+					<test netlist="1" netlistscope="all">Af</test>
+					<test netlist="1" netlistscope="all">Asymptotic</test>
+					<test netlist="1" netlistscope="all">LoopGain</test>
+					<test netlist="1" netlistscope="all">rootlocus</test>
+					<test netlist="1" netlistscope="all">TIA_mine:Shunt:1</test>
+				</checksasserts>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Jan 3 19:16:21 2026</timestamp>
+			<uuid>{5573ce19-f6a1-4851-9047-8d761a8df59c}</uuid>
+			<resultsname>/home/hrahimi/Desktop/Projects/TIA_mine/Shunt/adexl/results/data/Interactive.125.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.125.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/fil3601vt25_hrahimi_hrahimi_191621811</localpsfdir>
+			<psfdir>/home/hrahimi/Desktop/Projects/Sim/TIA_mine/Shunt/adexl/results/data/Interactive.125</psfdir>
+			<simdir>$AXL_PROJECT_DIR/TIA_mine/Shunt/adexl/results/data/Interactive.125</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<runlog>/home/hrahimi/Desktop/Projects/TIA_mine/Shunt/adexl/results/data/Interactive.125.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.125.log</runlogfile>
+			<schematicpoint></schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.126
+			<checkpoint>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<extensions>
+					<extension>Parasitics
+						<callback>_parSetupDBExtensionCB</callback>
+						<iconvalue></iconvalue>
+						<icontype></icontype>
+					</extension>
+				</extensions>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<tests>
+					<test enabled="1">Af
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>Shunt</value>
+							</option>
+							<option>lib
+								<value>TIA_mine</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>Af_none_Interactive.126</value>
+							</option>
+						</tooloptions>
+						<origoptions>
+							<option>cell
+								<value>Series</value>
+							</option>
+							<option>lib
+								<value>DAY4</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+					<test enabled="1">Asymptotic
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>Shunt</value>
+							</option>
+							<option>lib
+								<value>TIA_mine</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Asymptotic_Af:1_state_Interactive.126</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>Series</value>
+							</option>
+							<option>lib
+								<value>DAY4</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Af:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+						<outputs></outputs>
+					</test>
+					<test enabled="1">LoopGain
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>Shunt</value>
+							</option>
+							<option>lib
+								<value>TIA_mine</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>LoopGain_Af:1_state_Interactive.126</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>Series</value>
+							</option>
+							<option>lib
+								<value>DAY4</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Af:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+						<outputs>
+							<output>AB
+								<evalType>point</evalType>
+							</output>
+							<output>Phase_AB
+								<evalType>point</evalType>
+							</output>
+						</outputs>
+					</test>
+					<test enabled="1">rootlocus
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>Shunt</value>
+							</option>
+							<option>lib
+								<value>TIA_mine</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>rootlocus_Af:1_state_Interactive.126</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>Series</value>
+							</option>
+							<option>lib
+								<value>DAY4</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Af:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+				</tests>
+				<vars>
+					<var enabled="0">cdb1
+						<value>160f</value>
+						<dependentTests>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cds1
+						<value>46.01f</value>
+						<dependentTests>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cgb1
+						<value>160.37f</value>
+						<dependentTests>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cgd1
+						<value>26.40f</value>
+						<dependentTests>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cgs1
+						<value>112.78f</value>
+						<dependentTests>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">gm1
+						<value>0.227m</value>
+						<dependentTests>
+							<dependentTest enabled="0">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">rds1
+						<value>23893065.17</value>
+						<dependentTests>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">IT
+						<value>1</value>
+						<dependentTests>
+							<dependentTest enabled="0">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="0">Asymptotic</dependentTest>
+							<dependentTest enabled="0">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">gm
+						<value>0.227m</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="0">Af</dependentTest>
+							<dependentTest omitted="0">Asymptotic</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">IS
+						<value>1</value>
+						<dependentTests>
+							<dependentTest enabled="0" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="0" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="0" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="0">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cdb2
+						<value>36.3f</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cds2
+						<value>0</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cgb2
+						<value>36.3f</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cgd2
+						<value>25.6f</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cgs2
+						<value>28.61f</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">gm2
+						<value>0.2291m</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">rds2
+						<value>200823</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="1">Cc
+						<value>50f</value>
+						<dependentTests>
+							<dependentTest omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest omitted="0">LoopGain</dependentTest>
+							<dependentTest omitted="0">Asymptotic</dependentTest>
+						</dependentTests>
+					</var>
+				</vars>
+				<overwritehistoryname>Interactive.0</overwritehistoryname>
+				<plottingoptions>
+					<plottingoption>plottingmode
+						<value>Replace</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>waveformtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<jobpolicyname>ADE XL Default</jobpolicyname>
+				<disabledtests>
+					<test>TIA_mine:Shunt:1</test>
+					<test>Asymptotic</test>
+					<test>rootlocus</test>
+					<test>Af</test>
+				</disabledtests>
+				<allvarsdisabled>0</allvarsdisabled>
+				<checksasserts netlist="0">
+					<test netlist="1" netlistscope="all">Af</test>
+					<test netlist="1" netlistscope="all">Asymptotic</test>
+					<test netlist="1" netlistscope="all">LoopGain</test>
+					<test netlist="1" netlistscope="all">rootlocus</test>
+					<test netlist="1" netlistscope="all">TIA_mine:Shunt:1</test>
+				</checksasserts>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Jan 3 19:18:04 2026</timestamp>
+			<uuid>{6ada235a-28bf-485b-952c-3fb89f7da841}</uuid>
+			<resultsname>/home/hrahimi/Desktop/Projects/TIA_mine/Shunt/adexl/results/data/Interactive.126.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.126.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/fil3601vt25_hrahimi_hrahimi_191804223</localpsfdir>
+			<psfdir>/home/hrahimi/Desktop/Projects/Sim/TIA_mine/Shunt/adexl/results/data/Interactive.126</psfdir>
+			<simdir>$AXL_PROJECT_DIR/TIA_mine/Shunt/adexl/results/data/Interactive.126</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<runlog>/home/hrahimi/Desktop/Projects/TIA_mine/Shunt/adexl/results/data/Interactive.126.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.126.log</runlogfile>
+			<schematicpoint></schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.127
+			<checkpoint>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<extensions>
+					<extension>Parasitics
+						<callback>_parSetupDBExtensionCB</callback>
+						<iconvalue></iconvalue>
+						<icontype></icontype>
+					</extension>
+				</extensions>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<tests>
+					<test enabled="1">Af
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>Shunt</value>
+							</option>
+							<option>lib
+								<value>TIA_mine</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>Af_none_Interactive.127</value>
+							</option>
+						</tooloptions>
+						<origoptions>
+							<option>cell
+								<value>Series</value>
+							</option>
+							<option>lib
+								<value>DAY4</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+					<test enabled="1">Asymptotic
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>Shunt</value>
+							</option>
+							<option>lib
+								<value>TIA_mine</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Asymptotic_Af:1_state_Interactive.127</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>Series</value>
+							</option>
+							<option>lib
+								<value>DAY4</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Af:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+						<outputs></outputs>
+					</test>
+					<test enabled="1">LoopGain
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>Shunt</value>
+							</option>
+							<option>lib
+								<value>TIA_mine</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>LoopGain_Af:1_state_Interactive.127</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>Series</value>
+							</option>
+							<option>lib
+								<value>DAY4</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Af:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+						<outputs>
+							<output>AB
+								<evalType>point</evalType>
+							</output>
+							<output>Phase_AB
+								<evalType>point</evalType>
+							</output>
+						</outputs>
+					</test>
+					<test enabled="1">rootlocus
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>Shunt</value>
+							</option>
+							<option>lib
+								<value>TIA_mine</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>rootlocus_Af:1_state_Interactive.127</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>Series</value>
+							</option>
+							<option>lib
+								<value>DAY4</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Af:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+				</tests>
+				<vars>
+					<var enabled="0">cdb1
+						<value>160f</value>
+						<dependentTests>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cds1
+						<value>46.01f</value>
+						<dependentTests>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cgb1
+						<value>160.37f</value>
+						<dependentTests>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cgd1
+						<value>26.40f</value>
+						<dependentTests>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cgs1
+						<value>112.78f</value>
+						<dependentTests>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">gm1
+						<value>0.227m</value>
+						<dependentTests>
+							<dependentTest enabled="0">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">rds1
+						<value>23893065.17</value>
+						<dependentTests>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">IT
+						<value>1</value>
+						<dependentTests>
+							<dependentTest enabled="0">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="0">Asymptotic</dependentTest>
+							<dependentTest enabled="0">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">gm
+						<value>0.227m</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="0">Af</dependentTest>
+							<dependentTest omitted="0">Asymptotic</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">IS
+						<value>1</value>
+						<dependentTests>
+							<dependentTest enabled="0" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="0" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="0" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="0">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cdb2
+						<value>36.3f</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cds2
+						<value>0</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cgb2
+						<value>36.3f</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cgd2
+						<value>25.6f</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cgs2
+						<value>28.61f</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">gm2
+						<value>0.2291m</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">rds2
+						<value>200823</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="1">Cc
+						<value>50f</value>
+						<dependentTests>
+							<dependentTest omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+							<dependentTest omitted="0">LoopGain</dependentTest>
+							<dependentTest omitted="0">Asymptotic</dependentTest>
+						</dependentTests>
+					</var>
+				</vars>
+				<overwritehistoryname>Interactive.0</overwritehistoryname>
+				<plottingoptions>
+					<plottingoption>plottingmode
+						<value>Replace</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>waveformtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<jobpolicyname>ADE XL Default</jobpolicyname>
+				<disabledtests>
+					<test>TIA_mine:Shunt:1</test>
+					<test>Asymptotic</test>
+					<test>rootlocus</test>
+					<test>LoopGain</test>
+				</disabledtests>
+				<allvarsdisabled>0</allvarsdisabled>
+				<checksasserts netlist="0">
+					<test netlist="1" netlistscope="all">Af</test>
+					<test netlist="1" netlistscope="all">Asymptotic</test>
+					<test netlist="1" netlistscope="all">LoopGain</test>
+					<test netlist="1" netlistscope="all">rootlocus</test>
+					<test netlist="1" netlistscope="all">TIA_mine:Shunt:1</test>
+				</checksasserts>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Jan 3 19:18:43 2026</timestamp>
+			<uuid>{cfda7d25-0b61-495b-8b61-2dae112490d3}</uuid>
+			<resultsname>/home/hrahimi/Desktop/Projects/TIA_mine/Shunt/adexl/results/data/Interactive.127.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.127.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/fil3601vt25_hrahimi_hrahimi_191843449</localpsfdir>
+			<psfdir>/home/hrahimi/Desktop/Projects/Sim/TIA_mine/Shunt/adexl/results/data/Interactive.127</psfdir>
+			<simdir>$AXL_PROJECT_DIR/TIA_mine/Shunt/adexl/results/data/Interactive.127</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<runlog>/home/hrahimi/Desktop/Projects/TIA_mine/Shunt/adexl/results/data/Interactive.127.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.127.log</runlogfile>
+			<schematicpoint></schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.128
+			<checkpoint>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<extensions>
+					<extension>Parasitics
+						<callback>_parSetupDBExtensionCB</callback>
+						<iconvalue></iconvalue>
+						<icontype></icontype>
+					</extension>
+				</extensions>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<tests>
+					<test enabled="1">Af
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>Shunt</value>
+							</option>
+							<option>lib
+								<value>TIA_mine</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>Af_none_Interactive.128</value>
+							</option>
+						</tooloptions>
+						<origoptions>
+							<option>cell
+								<value>Series</value>
+							</option>
+							<option>lib
+								<value>DAY4</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+					<test enabled="1">Asymptotic
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>Shunt</value>
+							</option>
+							<option>lib
+								<value>TIA_mine</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Asymptotic_Af:1_state_Interactive.128</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>Series</value>
+							</option>
+							<option>lib
+								<value>DAY4</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Af:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+						<outputs></outputs>
+					</test>
+					<test enabled="1">LoopGain
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>Shunt</value>
+							</option>
+							<option>lib
+								<value>TIA_mine</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>LoopGain_Af:1_state_Interactive.128</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>Series</value>
+							</option>
+							<option>lib
+								<value>DAY4</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Af:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+						<outputs>
+							<output>AB
+								<evalType>point</evalType>
+							</output>
+							<output>Phase_AB
+								<evalType>point</evalType>
+							</output>
+						</outputs>
+					</test>
+					<test enabled="1">rootlocus
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>Shunt</value>
+							</option>
+							<option>lib
+								<value>TIA_mine</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>rootlocus_Af:1_state_Interactive.128</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>Series</value>
+							</option>
+							<option>lib
+								<value>DAY4</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>Af:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+				</tests>
+				<vars>
+					<var enabled="0">cdb1
+						<value>160f</value>
+						<dependentTests>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cds1
+						<value>46.01f</value>
+						<dependentTests>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cgb1
+						<value>160.37f</value>
+						<dependentTests>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cgd1
+						<value>26.40f</value>
+						<dependentTests>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cgs1
+						<value>112.78f</value>
+						<dependentTests>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">gm1
+						<value>0.227m</value>
+						<dependentTests>
+							<dependentTest enabled="0">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">rds1
+						<value>23893065.17</value>
+						<dependentTests>
+							<dependentTest enabled="1">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="1">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">IT
+						<value>1</value>
+						<dependentTests>
+							<dependentTest enabled="0">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest enabled="0">Asymptotic</dependentTest>
+							<dependentTest enabled="0">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">gm
+						<value>0.227m</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1">rootlocus</dependentTest>
+							<dependentTest omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="0">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">IS
+						<value>1</value>
+						<dependentTests>
+							<dependentTest enabled="0" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="0" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="0" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="0">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cdb2
+						<value>36.3f</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cds2
+						<value>0</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cgb2
+						<value>36.3f</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cgd2
+						<value>25.6f</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">cgs2
+						<value>28.61f</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">gm2
+						<value>0.2291m</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">rds2
+						<value>200823</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1" omitted="0">LoopGain</dependentTest>
+							<dependentTest enabled="1" omitted="0">rootlocus</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="1">Cc
+						<value>50f</value>
+						<dependentTests>
+							<dependentTest omitted="0">rootlocus</dependentTest>
+							<dependentTest omitted="0">LoopGain</dependentTest>
+							<dependentTest omitted="0">Asymptotic</dependentTest>
+							<dependentTest enabled="1">Af</dependentTest>
+						</dependentTests>
+					</var>
+				</vars>
+				<overwritehistoryname>Interactive.0</overwritehistoryname>
+				<plottingoptions>
+					<plottingoption>plottingmode
+						<value>Replace</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>waveformtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<jobpolicyname>ADE XL Default</jobpolicyname>
+				<disabledtests>
+					<test>TIA_mine:Shunt:1</test>
+					<test>Asymptotic</test>
+					<test>rootlocus</test>
+					<test>LoopGain</test>
+				</disabledtests>
+				<allvarsdisabled>0</allvarsdisabled>
+				<checksasserts netlist="0">
+					<test netlist="1" netlistscope="all">Af</test>
+					<test netlist="1" netlistscope="all">Asymptotic</test>
+					<test netlist="1" netlistscope="all">LoopGain</test>
+					<test netlist="1" netlistscope="all">rootlocus</test>
+					<test netlist="1" netlistscope="all">TIA_mine:Shunt:1</test>
+				</checksasserts>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Jan 3 19:21:41 2026</timestamp>
+			<uuid>{e4b868a0-0893-4afe-955c-2ce1b9106d68}</uuid>
+			<resultsname>/home/hrahimi/Desktop/Projects/TIA_mine/Shunt/adexl/results/data/Interactive.128.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.128.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/fil3601vt25_hrahimi_hrahimi_192141402</localpsfdir>
+			<psfdir>/home/hrahimi/Desktop/Projects/Sim/TIA_mine/Shunt/adexl/results/data/Interactive.128</psfdir>
+			<simdir>$AXL_PROJECT_DIR/TIA_mine/Shunt/adexl/results/data/Interactive.128</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<runlog>/home/hrahimi/Desktop/Projects/TIA_mine/Shunt/adexl/results/data/Interactive.128.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.128.log</runlogfile>
+			<schematicpoint></schematicpoint>
+			<test>all</test>
+		</historyentry>
+	</history>
+</setupdb>

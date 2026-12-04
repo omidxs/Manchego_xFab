@@ -1,0 +1,8 @@
+CADENCE IHNL11140
+$model
+Tutorial_Flow/EMIR/schematic EMIR
+$endmodel
+$net
+$endnet
+$param
+$endparam

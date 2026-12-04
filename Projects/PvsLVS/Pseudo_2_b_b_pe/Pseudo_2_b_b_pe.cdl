@@ -1,0 +1,36 @@
+************************************************************************
+* auCdl Netlist:
+* 
+* Library Name:  Resistor_test_bulk
+* Top Cell Name: Pseudo_2_b_b_pe
+* View Name:     schematic
+* Netlisted on:  Aug 11 11:40:32 2026
+************************************************************************
+
+*.BIPOLAR
+*.RESI = 2000 
+*.RESVAL
+*.CAPVAL
+*.DIOPERI
+*.DIOAREA
+*.EQUATION
+*.LDD
+*.SCALE METER
+.PARAM
+
+
+
+************************************************************************
+* Library Name: Resistor_test_bulk
+* Cell Name:    Pseudo_2_b_b_pe
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT Pseudo_2_b_b_pe Vbot Vin gnda
+*.PININFO Vbot:B Vin:B gnda:B
+MM1 net1 net1 Vin Vin PE W=1u L=2u M=1.0 AD=4.8e-13 AS=4.8e-13 PD=2.96e-06 
++ PS=2.96e-06 NRD=0.27 NRS=0.27
+MM2 net1 net1 Vbot Vbot PE W=1u L=2u M=1.0 AD=4.8e-13 AS=4.8e-13 PD=2.96e-06 
++ PS=2.96e-06 NRD=0.27 NRS=0.27
+.ENDS
+

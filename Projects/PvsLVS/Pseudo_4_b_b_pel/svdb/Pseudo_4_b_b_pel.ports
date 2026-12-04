@@ -1,0 +1,7 @@
+# SVDB: Port Table (ports)
+# SVDB: Layout Primary Pseudo_4_b_b_pel
+Vin 6 Vin 1620 11460 m1trm
+Vin 6 Vin 1645 11455 m1trm
+Vbot 3 Vbot 1685 120 m1trm
+gnda 4 gnda 4725 -405 m1trm
+gnda 4 gnda 4750 -375 m1trm

@@ -1,0 +1,30 @@
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+* CDL Netlist:                                              *
+*                                                           *
+* Cell Name  : Pseudo_2_forward                             *
+* Netlisted  : Wed Aug 12 07:45:25 2026                     *
+* PVS Version: 24.11-s045 Mon Jan 27 22:18:54 PST 2025      *
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+*.LDD
+*.DEVTMPLT 0 MP(pe) pe pdiff(D) p1trm(G) pdiff(S) nwtrm(B)
+*.DEVTMPLT 1 D(p_dnw) p_dnw bulk(POS) nwtrm(NEG)
+
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+* Sub cell: pe_CDNS_786520720110                            *
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+.subckt pe_CDNS_786520720110 1 2
+*.DEVICECLIMB
+** N=3 EP=2 FDC=1
+M0 2 2 1 1 pe L=3.5e-07 W=2e-06 AD=9.6e-13 AS=9.6e-13 PD=4.96e-06 PS=4.96e-06 $X=0 $Y=0 $dt=0
+.ends pe_CDNS_786520720110
+
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+* Sub cell: Pseudo_2_forward                                *
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+.subckt Pseudo_2_forward Vbot Vin gnda
+** N=4 EP=3 FDC=4
+X4 2 Vbot pe_CDNS_786520720110 $T=1555 9195 0 270 $X=1125 $Y=7935
+X5 Vin 2 pe_CDNS_786520720110 $T=1555 12765 0 270 $X=1125 $Y=11505
+D0 gnda 2 p_dnw AREA=9.32015e-12 PJ=1.293e-05 perimeter=1.293e-05 $X=1125 $Y=7935 $dt=1
+D1 gnda Vin p_dnw AREA=9.32015e-12 PJ=1.293e-05 perimeter=1.293e-05 $X=1125 $Y=11505 $dt=1
+.ends Pseudo_2_forward

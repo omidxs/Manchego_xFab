@@ -1,0 +1,35 @@
+##############################################################################################################
+#####  
+#####                                         PVS LVS COMPARISON
+#####  
+#####  Version                       :   24.11-s045
+#####  NVN Run Start                 :   Thu Feb 26 07:07:43 2026
+#####  ERC Summary File              :   opamp1.sum
+#####  Extraction Report File        :   opamp1_lvs.sum
+#####  Comparison Report File        :   opamp1_lvs.sum.cls
+#####  Top Cell                      :   opamp1  <vs>  opamp1
+#####  
+#####  Run Result                    :   MATCH
+#####  
+#####  Run Summary                   :   [INFO]  ERC Results: Empty
+#####                                :   [INFO]  Extraction Clean
+#####  
+#####  Layout Design                 :   Tutorial_Flow opamp1 layout
+#####  Schematic File                :   /home/hrahimi/Desktop/Projects/PvsLVS/opamp1/opamp1.cdl (cdl)
+#####  Rules File                    :   /home/hrahimi/Desktop/Projects/PvsLVS/opamp1/.config.rul
+#####                                :   /home/hrahimi/Desktop/Projects/PvsLVS/opamp1/.technology.rul
+#####  Pin Swap File                 :   opamp1_lvs.sum.cps
+#####  
+#####  Extraction CPU Time           :   0h 0m 1s - (1s)
+#####  Extraction Exec Time          :   0h 0m 1s - (1s)
+#####  Extraction Peak Memory Usage  :   40.00MB
+#####  NVN CPU Time                  :   0h 0m 0s - (0s)                 
+#####  NVN Exec Time                 :   0h 0m 1s - (1s)                 
+#####  NVN Peak Memory Usage         :   271.14MB
+#####  LVS Total CPU Time            :   0h 0m 1s - (1s)                 
+#####  LVS Total Exec Time           :   0h 0m 2s - (2s)                 
+#####  LVS Total Peak Memory Usage   :   271.14MB
+#####  
+##############################################################################################################
+
+

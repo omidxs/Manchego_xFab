@@ -1,0 +1,8 @@
+CADENCE IHNL11140
+$model
+Resistor_test_bulk/Pseudo_2_b_b_pe/schematic Pseudo_2_b_b_pe
+$endmodel
+$net
+$endnet
+$param
+$endparam

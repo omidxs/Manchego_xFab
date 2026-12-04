@@ -1,0 +1,7 @@
+cell: "Pseudo_4_b_b_pei"
+selected net: "3"
+rejected nets: "2" 
+contact layer:  "dntap"
+lower layer: "dnwtrm"
+upper layer:  "ndiff"
+command:  "sconnect ndiff dnwtrm -by dntap"

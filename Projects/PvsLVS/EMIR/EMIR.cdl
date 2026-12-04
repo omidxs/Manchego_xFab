@@ -1,0 +1,35 @@
+************************************************************************
+* auCdl Netlist:
+* 
+* Library Name:  Tutorial_Flow
+* Top Cell Name: EMIR
+* View Name:     schematic
+* Netlisted on:  Feb 26 07:34:15 2026
+************************************************************************
+
+*.BIPOLAR
+*.RESI = 2000 
+*.RESVAL
+*.CAPVAL
+*.DIOPERI
+*.DIOAREA
+*.EQUATION
+*.LDD
+*.SCALE METER
+.PARAM
+
+
+
+************************************************************************
+* Library Name: Tutorial_Flow
+* Cell Name:    EMIR
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT EMIR gnda vdd
+*.PININFO gnda:B vdd:B
+RR2 vdd gnda 5.03108K $SUB=gnda $[RPP1K1_3] $W=2u $L=10u M=1
+RR1 vdd gnda 5.03108K $SUB=gnda $[RPP1K1_3] $W=2u $L=10u M=1
+RR0 vdd gnda 5.03108K $SUB=gnda $[RPP1K1_3] $W=2u $L=10u M=1
+.ENDS
+

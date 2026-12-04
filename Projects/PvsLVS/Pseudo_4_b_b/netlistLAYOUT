@@ -1,0 +1,11 @@
+** Layout Netlist, pvs precompare
+** 
+
+.subckt Pseudo_4_b_b Vin gnda 
+MX4/M0 1 1 gnda 1 PE L=2e-06 W=1e-06 AD=4.8e-13 AS=4.8e-13 PD=2.96e-06 PS=2.96e-06 m=1 
+MX5/M0 1 5 5 1 PE L=2e-06 W=1e-06 AD=4.8e-13 AS=4.8e-13 PD=2.96e-06 PS=2.96e-06 m=1 
+MX6/M0 2 5 5 2 PE L=2e-06 W=1e-06 AD=4.8e-13 AS=4.8e-13 PD=2.96e-06 PS=2.96e-06 m=1 
+MX7/M0 2 2 Vin 2 PE L=2e-06 W=1e-06 AD=4.8e-13 AS=4.8e-13 PD=2.96e-06 PS=2.96e-06 m=1 
+.ends
+
+

@@ -1,0 +1,52 @@
+# File Created by  at Wed Oct 21 09:06:48 2026
+# assisted by CdsLibEditor
+# ------------------------------------------------------------------------------
+# XKIT library definition files
+#   xh018.lib:
+#     - contains X-FAB XH018 Cadence library definitions 
+# 	 and must not be changed, exept with tkit -m|--modules
+#     - tkit -m|--modules overwrites this file, any changes will be lost.
+#   cds.lib:
+#     - includes xh018.lib
+#     - can contain customer specific library definitions
+#     xkit -m|--modules does NOT change an existing cds.lib.
+# ------------------------------------------------------------------------------
+
+
+# ------------------------------------------------------------------------------
+# XH018 Cadence library definitions
+
+# X-FAB library definitions
+INCLUDE ./xh018.lib
+
+# Library Manager Combine/Display Definitions
+INCLUDE ./xh018_combine.lib
+
+# ------------------------------------------------------------------------------
+# Add user specific libraries below this line 
+DEFINE Test1_291025 ./Test1_291025
+DEFINE Test2_291025 ./Test2_291025
+DEFINE LAB1 ./LAB1
+DEFINE LAB2 ./LAB2
+DEFINE LAB3 ./LAB3
+DEFINE Project_IL2242_VA ./Project_IL2242_VA
+DEFINE LAB4 ./LAB4
+DEFINE Day8 ./Day8
+DEFINE Project_IL2242_VA_Final_version ./Project_IL2242_VA_Final_version
+DEFINE TIA_mine ./TIA_mine
+DEFINE TIA_EC ./TIA_EC
+DEFINE Tutorial_Flow ./Tutorial_Flow
+DEFINE Opamp_Saul ./Opamp_Saul
+DEFINE Verilog_custom ./Verilog_custom
+DEFINE Verilog /home/hrahimi/Desktop/Projects/Verilog
+DEFINE COUNTER_JI3 ./COUNTER_JI3
+DEFINE INV_HV ./INV_HV
+DEFINE INV_LP ./INV_LP
+DEFINE ALL_TESTS ./ALL_TESTS
+DEFINE IORING ./IORING
+DEFINE TOP ./TOP
+DEFINE TIA_mine2 ./TIA_mine2
+DEFINE Resistor_test ./Resistor_test
+DEFINE Resistor_test_bulk ./Resistor_test_bulk
+DEFINE Resistor_test_bulk_diff ./Resistor_test_bulk_diff
+DEFINE Opamp_test ./Opamp_test

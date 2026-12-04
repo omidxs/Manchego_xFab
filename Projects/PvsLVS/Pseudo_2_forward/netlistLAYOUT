@@ -1,0 +1,9 @@
+** Layout Netlist, pvs precompare
+** 
+
+.subckt Pseudo_2_forward Vbot Vin gnda 
+MX4/M0 Vbot Vbot 2 2 PE L=3.5e-07 W=2e-06 AD=9.6e-13 AS=9.6e-13 PD=4.96e-06 PS=4.96e-06 m=1 
+MX5/M0 2 2 Vin Vin PE L=3.5e-07 W=2e-06 AD=9.6e-13 AS=9.6e-13 PD=4.96e-06 PS=4.96e-06 m=1 
+.ends
+
+

@@ -1,0 +1,81 @@
+# This PVS File Index Registry was created automatically
+# Do not attempt to modify this file as any change may lead
+# to PVS Debug Environment malfunction.
+# 
+"Run Directory" internal none /home/hrahimi/Desktop/Projects/PvsLVS/EMIR
+"Current Directory" internal none /home/hrahimi/Desktop/Projects
+"Cadence Directory" internal none /home/hrahimi/Desktop/Projects/.cadence/
+"Job Signature" internal none IPVS_1772091252_1652842
+"PVS Job Mode" internal none lvs
+"GUI Flow" internal none virtuoso6
+"GUI Preset" internal none /home/hrahimi/Desktop/Projects/PvsLVS/EMIR/.preset.autosave
+"Technology Name" internal none "XH018_1143"
+"Technology RuleSet" internal none "default"
+"Technology Mapping File" internal none /home/hrahimi/Desktop/Projects/pvtech.lib
+"Technology Rule File" internal none /home/hrahimi/Desktop/Projects/PvsLVS/EMIR/.technology.rul
+"PVS Version" internal none 24.11-s045
+"Binary Name" internal none pvsgui
+"PVS Build Date" internal none "Mon Jan 27 22:18:54 PST 2025"
+"PVS Job Time" internal none 1772091253
+"DFII version" internal none 6.1.8.0
+"Rule File" input text /home/hrahimi/Desktop/Projects/PvsLVS/EMIR/.config.rul
+"Rule File" input text /home/hrahimi/Desktop/Projects/PvsLVS/EMIR/.technology.rul
+"Layout Scale" internal none 0.001
+"Layout TechLib" internal none TECH_XH018
+"Layout Library Name" internal none Tutorial_Flow
+"Layout Cell Name" internal none EMIR
+"Layout View Name" internal none layout
+"Layout Layermap" internal text /home/hrahimi/Desktop/Projects/.xkit/setup/xh018/cadence/PDK/TECH_XH018_1143/strmInOut.layertable
+"Layout ObjectMap" internal text /home/hrahimi/Desktop/Projects/.xkit/setup/xh018/cadence/PDK/TECH_XH018_1143/strmOutObjects.map
+"Layout ConvertPin" internal text geometryAndText
+"Layout HierDepth" internal none 32
+"Layout MaxVertices" internal none 2048
+"Layout Top Cell" internal none EMIR
+"Layout GDSII" input none /home/hrahimi/Desktop/Projects/PvsLVS/EMIR/EMIR.gds
+"Intermediate GDSII File" output none /home/hrahimi/Desktop/Projects/PvsLVS/EMIR/EMIR.gds
+"Intermediate GDSII File creation Errors" output none /home/hrahimi/Desktop/Projects/PvsLVS/EMIR/PIPO1.LOG
+"Intermediate OASIS File creation Errors" output none /home/hrahimi/Desktop/Projects/PvsLVS/EMIR/PIPO1.LOG
+"Layout ReplaceBusBitChar" input none nil
+"Layout NoConvertHalfWidthPath" input none nil
+"Layout FlattenPCells" input none nil
+"Schematic Library Name" internal none Tutorial_Flow
+"Schematic Cell Name" internal none EMIR
+"Schematic View Name" internal none schematic
+"Schematic Top Cell" internal none EMIR
+"Schematic Netlist" output text /home/hrahimi/Desktop/Projects/PvsLVS/EMIR/EMIR.cdl
+"Extracted Spice File" output text /home/hrahimi/Desktop/Projects/PvsLVS/EMIR/EMIR.spi
+"Do not check rules files before run" internal none ENABLED
+"Control File" input text /home/hrahimi/Desktop/Projects/PvsLVS/EMIR/pvslvsctl
+"CDL Out Stop List" internal text auCdl
+"CDL Out View List" internal text auCdl schematic cmos_sch
+"CDL Out Display Pin Information" internal none ENABLED
+"PVS Job Log" log text /home/hrahimi/Desktop/Projects/PvsLVS/EMIR/pvsuilvs.log
+"PIPO Setup File I" internal text /home/hrahimi/Desktop/Projects/PvsLVS/EMIR/pipo1.setup
+"PIPO Log I" log text /home/hrahimi/Desktop/Projects/PvsLVS/EMIR/PIPO1.LOG
+"PIPO Output I" internal text /home/hrahimi/Desktop/Projects/PvsLVS/EMIR/PIPO1.OUT
+"SI Setup File" internal text /home/hrahimi/Desktop/Projects/PvsLVS/EMIR/si.env
+"SI Log" log text /home/hrahimi/Desktop/Projects/PvsLVS/EMIR/SI.LOG
+"SI Output" log text /home/hrahimi/Desktop/Projects/PvsLVS/EMIR/SI.OUT
+"SI OSS Directory" internal none /home/hrahimi/Desktop/Projects/PvsLVS/EMIR/
+"Simulator Mode" internal none auCdl
+"Input Layout" input none OA: Tutorial_Flow EMIR layout
+"Input Schematic" input none OA: Tutorial_Flow EMIR schematic
+"Output Layout Cellmap I" internal text /home/hrahimi/Desktop/Projects/PvsLVS/EMIR/lay_cellMap.txt
+"Binary Name" internal none pvsvirt
+"Comparison Report" output cls /home/hrahimi/Desktop/Projects/PvsLVS/EMIR/EMIR_lvs.sum.cls
+"Extraction Report" output erc /home/hrahimi/Desktop/Projects/PvsLVS/EMIR/EMIR_lvs.sum
+"LVS Report Options" internal none -none
+"ERC Summary" output text /home/hrahimi/Desktop/Projects/PvsLVS/EMIR/EMIR.sum
+"Extraction Result" internal none CLEAN
+"ERC Result" internal none EMPTY
+"UI Data" internal none ENABLED
+"Lvs Replicate Devices" internal none ENABLED
+"PVS Mode Info" internal none CHCELFECAJCIPJPFBLJOBLHGCFPMMPPK
+"Report MaxResults" internal none 1000
+"Binary Name" internal none pvs
+"Comparison Result" internal none MISMATCH
+"LVS Run Name" internal none EMIR_lvs.sum
+"PVS Version" internal none 24.11-s045
+"Binary Name" internal none pvsnvn
+"PVS Build Date" internal none "Mon Jan 27 22:18:54 PST 2025"
+"PVS Job Time" internal none 1772091260

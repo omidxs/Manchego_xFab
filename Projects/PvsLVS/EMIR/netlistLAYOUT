@@ -1,0 +1,10 @@
+** Layout Netlist, pvs precompare
+** 
+
+.subckt EMIR 
+RX0/R0 2 3 RPP1K1_3 L=1e-05 W=2e-06 m=1 $SUB=1 
+RX1/R0 2 3 RPP1K1_3 L=1e-05 W=2e-06 m=1 $SUB=1 
+RX2/R0 2 3 RPP1K1_3 L=1e-05 W=2e-06 m=1 $SUB=1 
+.ends
+
+

@@ -1,0 +1,11 @@
+# Placement Hierarchy File (lph)
+# 
+# 
+# 
+% pel_CDNS_786448785160 3
+M0 MP 4
+% Pseudo_2_b_b_pel 3
+X2 pel_CDNS_786448785160 3
+X3 pel_CDNS_786448785160 3
+D0 D 2
+D1 D 2

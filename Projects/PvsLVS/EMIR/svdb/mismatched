@@ -1,0 +1,42 @@
+##############################################################################################################
+#####  
+#####                                         PVS LVS COMPARISON
+#####  
+#####  Version                       :   24.11-s045
+#####  NVN Run Start                 :   Thu Feb 26 07:34:20 2026
+#####  ERC Summary File              :   EMIR.sum
+#####  Extraction Report File        :   EMIR_lvs.sum
+#####  Comparison Report File        :   EMIR_lvs.sum.cls
+#####  Top Cell                      :   EMIR  <vs>  EMIR
+#####  
+#####                                :      @     @
+#####                                :       @   @ 
+#####                                :        @ @  
+#####  Run Result                    :     MISMATCH
+#####                                :        @ @  
+#####                                :       @   @ 
+#####                                :      @     @
+#####  
+#####  Run Summary                   :   [ERROR] Connectivity Mismatches
+#####                                :   [INFO]  ERC Results: Empty
+#####                                :   [INFO]  Extraction Clean
+#####  
+#####  Layout Design                 :   Tutorial_Flow EMIR layout
+#####  Schematic File                :   /home/hrahimi/Desktop/Projects/PvsLVS/EMIR/EMIR.cdl (cdl)
+#####  Rules File                    :   /home/hrahimi/Desktop/Projects/PvsLVS/EMIR/.config.rul
+#####                                :   /home/hrahimi/Desktop/Projects/PvsLVS/EMIR/.technology.rul
+#####  Pin Swap File                 :   EMIR_lvs.sum.cps
+#####  
+#####  Extraction CPU Time           :   0h 0m 1s - (1s)
+#####  Extraction Exec Time          :   0h 0m 1s - (1s)
+#####  Extraction Peak Memory Usage  :   40.00MB
+#####  NVN CPU Time                  :   0h 0m 0s - (0s)                 
+#####  NVN Exec Time                 :   0h 0m 1s - (1s)                 
+#####  NVN Peak Memory Usage         :   263.23MB
+#####  LVS Total CPU Time            :   0h 0m 1s - (1s)                 
+#####  LVS Total Exec Time           :   0h 0m 2s - (2s)                 
+#####  LVS Total Peak Memory Usage   :   263.23MB
+#####  
+##############################################################################################################
+
+

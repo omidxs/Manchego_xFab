@@ -1,0 +1,28 @@
+// VerilogA for Verilog, switch_prac, veriloga
+
+`include "constants.vams"
+`include "disciplines.vams"
+
+module switch_prac(in,out,vctrl);
+input in;
+output out;
+electrical in,out,vctrl;
+parameter real vdd=1.8;
+
+real aux=0;
+
+analog begin
+
+@(cross(V(vctrl)-0.5*vdd))
+;
+
+if (V(vctrl)>0.5*vdd)
+	aux = V(in);
+
+V(out) <+ transition(aux,0,1n);
+
+end
+
+
+
+endmodule

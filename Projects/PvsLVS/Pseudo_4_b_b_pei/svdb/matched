@@ -1,0 +1,35 @@
+##############################################################################################################
+#####  
+#####                                         PVS LVS COMPARISON
+#####  
+#####  Version                       :   24.11-s045
+#####  NVN Run Start                 :   Mon Aug 10 12:52:22 2026
+#####  ERC Summary File              :   Pseudo_4_b_b_pei.sum
+#####  Extraction Report File        :   Pseudo_4_b_b_pei_lvs.sum
+#####  Comparison Report File        :   Pseudo_4_b_b_pei_lvs.sum.cls
+#####  Top Cell                      :   Pseudo_4_b_b_pei  <vs>  Pseudo_4_b_b_pei
+#####  
+#####  Run Result                    :   MATCH
+#####  
+#####  Run Summary                   :   [INFO]  ERC Results: Empty
+#####                                :   [INFO]  Extraction Clean
+#####  
+#####  Layout Design                 :   Resistor_test Pseudo_4_b_b_pei layout
+#####  Schematic File                :   /home/hrahimi/Desktop/Projects/PvsLVS/Pseudo_4_b_b_pei/Pseudo_4_b_b_pei.cdl (cdl)
+#####  Rules File                    :   /home/hrahimi/Desktop/Projects/PvsLVS/Pseudo_4_b_b_pei/.config.rul
+#####                                :   /home/hrahimi/Desktop/Projects/PvsLVS/Pseudo_4_b_b_pei/.technology.rul
+#####  Pin Swap File                 :   Pseudo_4_b_b_pei_lvs.sum.cps
+#####  
+#####  Extraction CPU Time           :   0h 0m 1s - (1s)
+#####  Extraction Exec Time          :   0h 0m 1s - (1s)
+#####  Extraction Peak Memory Usage  :   40.00MB
+#####  NVN CPU Time                  :   0h 0m 0s - (0s)                 
+#####  NVN Exec Time                 :   0h 0m 0s - (0s)                 
+#####  NVN Peak Memory Usage         :   274.09MB
+#####  LVS Total CPU Time            :   0h 0m 1s - (1s)                 
+#####  LVS Total Exec Time           :   0h 0m 1s - (1s)                 
+#####  LVS Total Peak Memory Usage   :   274.09MB
+#####  
+##############################################################################################################
+
+

@@ -1,0 +1,11 @@
+#4                               
+MP: MP
+= D D
+= G G
+= S S
+= B B
+#3                               
+Pseudo_2_b_b_pel: Pseudo_2_b_b_pel
+= net1 3
+= Vin Vin
+= gnda gnda

@@ -1,0 +1,3 @@
+;| version 1
+element mos[pei] pei pdiff[D] p1trm[G] pdiff[S] dnwtrm[B]
+element diode[p_ddnwmv] p_0ddnwmv bulk[POS] dnwtrm[NEG]

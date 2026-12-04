@@ -1,0 +1,11 @@
+** Schematic Netlist, pvs precompare
+** 
+
+.subckt Pseudo_4_b_b_pe Vin gnda Vbot 
+MMM8 net2 net2 Vbot net2 PE W=1e-06 L=2e-06 m=1 AD=4.8e-13 AS=4.8e-13 PD=2.96e-06 PS=2.96e-06 
+MMM7 net3 net3 Vin net3 PE W=1e-06 L=2e-06 m=1 AD=4.8e-13 AS=4.8e-13 PD=2.96e-06 PS=2.96e-06 
+MMM6 net1 net1 net3 net3 PE W=1e-06 L=2e-06 m=1 AD=4.8e-13 AS=4.8e-13 PD=2.96e-06 PS=2.96e-06 
+MMM5 net1 net1 net2 net2 PE W=1e-06 L=2e-06 m=1 AD=4.8e-13 AS=4.8e-13 PD=2.96e-06 PS=2.96e-06 
+.ends
+
+

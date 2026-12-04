@@ -1,0 +1,14 @@
+
+
+vuipreRcxFormTable = '(
+	runName  "Pseudo_4_forward_Lmin"
+	runDir  "/home/hrahimi/Desktop/Projects/PvsLVS/Pseudo_4_forward_Lmin/svdb"
+	assuraTech  "/home/hrahimi/Desktop/Projects/pvtech.lib"
+	tech  "XH018_1143"
+	mapFile  ""
+	netProp  5
+	instProp  6
+	devProp  7
+)
+
+

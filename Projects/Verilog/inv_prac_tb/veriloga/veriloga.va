@@ -1,0 +1,9 @@
+// VerilogA for Verilog, inv_prac_tb, veriloga
+
+`include "constants.vams"
+`include "disciplines.vams"
+
+module inv_prac_tb;
+
+
+endmodule

@@ -1,0 +1,8 @@
+CADENCE IHNL11140
+$model
+Tutorial_Flow/opamp1/schematic opamp1
+$endmodel
+$net
+$endnet
+$param
+$endparam

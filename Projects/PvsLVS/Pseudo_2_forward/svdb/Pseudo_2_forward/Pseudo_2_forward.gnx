@@ -1,0 +1,12 @@
+#4                               
+MP: MP
+= D D
+= G G
+= S S
+= B B
+#4                               
+Pseudo_2_forward: Pseudo_2_forward
+= net15 2
+= Vbot Vbot
+= Vin Vin
+= gnda gnda

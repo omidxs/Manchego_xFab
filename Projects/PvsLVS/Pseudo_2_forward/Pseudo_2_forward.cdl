@@ -1,0 +1,36 @@
+************************************************************************
+* auCdl Netlist:
+* 
+* Library Name:  Resistor_test_bulk
+* Top Cell Name: Pseudo_2_forward
+* View Name:     schematic
+* Netlisted on:  Aug 12 07:45:21 2026
+************************************************************************
+
+*.BIPOLAR
+*.RESI = 2000 
+*.RESVAL
+*.CAPVAL
+*.DIOPERI
+*.DIOAREA
+*.EQUATION
+*.LDD
+*.SCALE METER
+.PARAM
+
+
+
+************************************************************************
+* Library Name: Resistor_test_bulk
+* Cell Name:    Pseudo_2_forward
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT Pseudo_2_forward Vbot Vin gnda
+*.PININFO Vbot:B Vin:B gnda:B
+MM7 net15 net15 Vin Vin PE W=2u L=350.0n M=1.0 AD=9.6e-13 AS=9.6e-13 
++ PD=4.96e-06 PS=4.96e-06 NRD=0.135 NRS=0.135
+MM6 Vbot Vbot net15 net15 PE W=2u L=350.0n M=1.0 AD=9.6e-13 AS=9.6e-13 
++ PD=4.96e-06 PS=4.96e-06 NRD=0.135 NRS=0.135
+.ENDS
+

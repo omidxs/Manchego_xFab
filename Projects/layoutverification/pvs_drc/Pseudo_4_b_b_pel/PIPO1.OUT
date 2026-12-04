@@ -1,0 +1,84 @@
+Virtuoso Framework License (111) was checked out successfully. Total checkout time was 0.02s.
+********************************************************************************
+Product   : Virtuoso(R) XStream Out
+Program   : @(#)$CDS: strmout version 6.1.8-64b 09/03/2024 18:58 (sjfhw317) $
+          : sub-version  IC6.1.8-64b.500.36 
+Started at: 11-Aug-2026  11:34:09
+User Name : hrahimi
+Host Name : fil3601vt25_hrahimi
+Directory : /home/hrahimi/Desktop/Projects
+CADENCE Design Systems, Inc.
+********************************************************************************
+Info: Cellview Rev Num:99,  Tech Rev Num:59
+
+*WARNING* The directory: '/home/hrahimi/Desktop/Projects/Verilog_custom' does not exist
+	but was defined in libFile '/home/hrahimi/Desktop/Projects/cds.lib' for Lib 'Verilog_custom'.
+INFO (XSTRM-217): Reading the layer map file, /home/hrahimi/Desktop/Projects/.xkit/setup/xh018/cadence/PDK/TECH_XH018_1143/strmInOut.layertable
+INFO (XSTRM-217): Reading the object map file, /home/hrahimi/Desktop/Projects/.xkit/setup/xh018/cadence/PDK/TECH_XH018_1143/strmOutObjects.map
+INFO (XSTRM-162): You have not used the '-viaMap' option. If the OpenAccess design has native oaVia instances, use the '-viaMap' option for preserving oaVia instances in a XStream Out - XStream In round trip. Using the '-viaMap' option improves performance and VM usage of applications using the Streamed-In design.
+
+Summary of Options :
+library                                 Resistor_test_bulk
+strmFile                                /home/hrahimi/Desktop/Projects/layoutverification/pvs_drc/Pseudo_4_b_b_pel/Pseudo_4_b_b_pel.gds
+topCell                                 Pseudo_4_b_b_pel
+view                                    layout
+runDir                                  /home/hrahimi/Desktop/Projects/layoutverification/pvs_drc/Pseudo_4_b_b_pel
+logFile                                 /home/hrahimi/Desktop/Projects/layoutverification/pvs_drc/Pseudo_4_b_b_pel/PIPO1.LOG
+techLib                                 TECH_XH018
+hierDepth                               32
+maxVertices                             2048
+layerMap                                /home/hrahimi/Desktop/Projects/.xkit/setup/xh018/cadence/PDK/TECH_XH018_1143/strmInOut.layertable
+objectMap                                /home/hrahimi/Desktop/Projects/.xkit/setup/xh018/cadence/PDK/TECH_XH018_1143/strmOutObjects.map
+userSkillFile                           /home/hrahimi/Desktop/Projects/layoutverification/pvs_drc/Pseudo_4_b_b_pel/strmout.il
+labelDepth                              32
+case                                    Preserve
+convertDot                              node
+convertPin                              geometryAndText
+
+** Info: PDK loadpath is "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/PDK/IC61/v10_0_3"
+Loading XfSktTools.cxt
+Loading XfMenu.cxt
+Loading XfTechXh018.cxt
+Loading XfPcellCore.cxt
+function ansiSpicePrintProperties_subcircuit redefined
+Loading XfSkillExt.cxt
+Initializing library.
+Finished Initializing Library .
+    Generic PcellKit: 'production' loaded.
+    Generic Pcell Skill Tools: 'production' loaded.
+Loading Circuit Prospector Setup (XfCircuitProspSetup.il)
+INFO (XSTRM-223): 1. Translating stdVia TECH_XH018/P1_C/layout as STRUCTURE P1_C_CDNS_786448049020.
+INFO (XSTRM-223): 2. Translating stdVia TECH_XH018/ND_C/layout as STRUCTURE ND_C_CDNS_786448049021.
+INFO (XSTRM-223): 3. Translating stdVia TECH_XH018/P1_C/layout as STRUCTURE P1_C_CDNS_786448049022.
+INFO (XSTRM-223): 4. Translating cellView PRIMLIB/pel/layout as STRUCTURE pel_CDNS_786448049020.
+INFO (XSTRM-223): 5. Translating cellView Resistor_test_bulk/Pseudo_4_b_b_pel/layout as STRUCTURE Pseudo_4_b_b_pel.
+WARNING (XSTRM-154): The object map file does not contain any mapping for the OpenAccess object 'Marker' and the sub-object 'warning'. Therefore, these objects in the design will not be translated. To enable the translation of these objects in the Stream file, provide a valid mapping in the object map file.
+WARNING (XSTRM-154): The object map file does not contain any mapping for the OpenAccess object 'Marker' and the sub-object 'annotation'. Therefore, these objects in the design will not be translated. To enable the translation of these objects in the Stream file, provide a valid mapping in the object map file.
+
+Summary of Objects Translated:
+	Scalar Instances:                       4
+	Array Instances:                        0
+	Polygons:                               0
+	Paths:                                  5
+	Rectangles:                             110
+	Lines:                                  0
+	Arcs:                                   0
+	Donuts:                                 0
+	Dots:                                   0
+	Ellipses:                               0
+	Boundaries:                             1
+	Area Blockages:                         0
+	Layer Blockages:                        0
+	Area Halos:                             0
+	Markers:                                0
+	Rows:                                   0
+	Standard Vias                           5
+	Custom Vias:                            0
+	CdsGen Vias:                            0
+	Pathsegs:                               11
+	Text:                                   3
+	TextDisplay:                            1
+	Cells:                                  5
+
+Elapsed Time: 0.5s   User Time: 0.2s   CPU Time: 0.2s   Peak VM: 15412KB
+INFO (XSTRM-234): Translation completed. '0' error(s) and '2' warning(s) found.

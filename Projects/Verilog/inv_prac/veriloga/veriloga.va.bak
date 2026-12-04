@@ -1,0 +1,41 @@
+// VerilogA for Verilog, inv_prac, veriloga
+
+`include "constants.vams"
+`include "disciplines.vams"
+
+
+
+module inv_prac(inp,inn,outp,outn);
+
+electrical inp,inn,outp,outn;
+
+parameter real vdd = 3.3;
+
+real aux= 1;
+
+analog begin
+
+@(cross(V(inp,inn) - 0.5*vdd))
+	;
+
+if (V(inp,inn) > vdd/2)
+	V(outp,outn) <+ 0;
+else
+	V(outp,outn) <+ transition(aux, 0, 1n);
+
+
+/*
+if (V(inp,inn) > vdd/2)
+	aux=0;
+else
+	aux= vdd;
+
+
+V(outp,outn) <+ transition(aux, 0, 1n); //smooths the output
+*/
+end
+
+endmodule
+
+
+

@@ -1,0 +1,14 @@
+#4                               
+MP: MP
+= D D
+= G G
+= S S
+= B B
+#6                               
+Pseudo_4_b_b_pe: Pseudo_4_b_b_pe
+= net2 1
+= net3 2
+= net1 5
+= Vin Vin
+= gnda gnda
+= Vbot Vbot

@@ -1,0 +1,127 @@
+Pseudo_4_forward_DNW 1000
+E1WMP1
+2 2 3 Aug 11 11:17:12 2026
+Rule File Pathname: /home/hrahimi/Desktop/Projects/layoutverification/pvs_drc/Pseudo_4_forward_DNW/.config.rul
+Rule File Title:  " XH018 PVS DRC/LVS File v10.0.1 : MET4 / METMID / METTHK "
+"Minimum DNWELLMV enclosure of POLY1 ... 2.0"
+p 1 4
+8225 -14465
+10200 -14780
+10200 -13730
+8225 -14045
+p 2 4
+5850 -14887
+7805 -14465
+7805 -14045
+5850 -13623
+B1GA
+4 4 5 Aug 11 11:17:12 2026
+Rule File Pathname: /home/hrahimi/Desktop/Projects/layoutverification/pvs_drc/Pseudo_4_forward_DNW/.config.rul
+Rule File Title:  " XH018 PVS DRC/LVS File v10.0.1 : MET4 / METMID / METTHK "
+"90 degree bent GATE is not allowed"
+"Note:" 
+"only valid for POLY1 over DIFF or for DIFF over POLY1 structures with > 4 vertices"
+p 1 3
+8225 -14045
+8200 -14045
+8225 -14085
+p 2 3
+7805 -14085
+7845 -14045
+7805 -14045
+p 3 3
+8200 -14045
+8225 -14045
+8200 -14005
+p 4 3
+7850 -14005
+7810 -14045
+7850 -14045
+B1CTGA
+1 1 3 Aug 11 11:17:12 2026
+Rule File Pathname: /home/hrahimi/Desktop/Projects/layoutverification/pvs_drc/Pseudo_4_forward_DNW/.config.rul
+Rule File Title:  " XH018 PVS DRC/LVS File v10.0.1 : MET4 / METMID / METTHK "
+"CONT overlap of GATE is not allowed"
+p 1 4
+7905 -14245
+8125 -14245
+8125 -14145
+7905 -14145
+S1CT
+2 2 3 Aug 11 11:17:12 2026
+Rule File Pathname: /home/hrahimi/Desktop/Projects/layoutverification/pvs_drc/Pseudo_4_forward_DNW/.config.rul
+Rule File Title:  " XH018 PVS DRC/LVS File v10.0.1 : MET4 / METMID / METTHK "
+"Minimum CONT spacing ... 0.25"
+p 1 4
+8125 -14230
+8360 -14145
+8360 -14060
+8125 -14145
+p 2 4
+7690 -14145
+7905 -14273
+7905 -14145
+7690 -14017
+E1DFCT
+1 1 3 Aug 11 11:17:12 2026
+Rule File Pathname: /home/hrahimi/Desktop/Projects/layoutverification/pvs_drc/Pseudo_4_forward_DNW/.config.rul
+Rule File Title:  " XH018 PVS DRC/LVS File v10.0.1 : MET4 / METMID / METTHK "
+"Minimum DIFF enclosure of CONT ... 0.1"
+p 1 4
+7905 -14245
+8125 -14245
+8125 -14241
+7905 -14241
+S1CTP1
+2 2 3 Aug 11 11:17:12 2026
+Rule File Pathname: /home/hrahimi/Desktop/Projects/layoutverification/pvs_drc/Pseudo_4_forward_DNW/.config.rul
+Rule File Title:  " XH018 PVS DRC/LVS File v10.0.1 : MET4 / METMID / METTHK "
+"Minimum CONT spacing to POLY1 ... 0.16"
+p 1 4
+8225 -14231
+8360 -14145
+8360 -13959
+8225 -14045
+p 2 4
+7690 -14145
+7805 -14256
+7805 -14045
+7690 -13934
+S1CTDF
+2 2 3 Aug 11 11:17:12 2026
+Rule File Pathname: /home/hrahimi/Desktop/Projects/layoutverification/pvs_drc/Pseudo_4_forward_DNW/.config.rul
+Rule File Title:  " XH018 PVS DRC/LVS File v10.0.1 : MET4 / METMID / METTHK "
+"Minimum CONT spacing to DIFF ... 0.2"
+p 1 3
+8125 -14365
+8325 -14245
+8125 -14245
+p 2 3
+7905 -14245
+7705 -14245
+7905 -14365
+S1M1
+1 1 3 Aug 11 11:17:12 2026
+Rule File Pathname: /home/hrahimi/Desktop/Projects/layoutverification/pvs_drc/Pseudo_4_forward_DNW/.config.rul
+Rule File Title:  " XH018 PVS DRC/LVS File v10.0.1 : MET4 / METMID / METTHK "
+"Minimum MET1 spacing/notch ... 0.23"
+p 1 4
+8185 -14404
+8300 -14205
+8300 -13886
+8185 -14085
+W3DF
+2 2 3 Aug 11 11:17:12 2026
+Rule File Pathname: /home/hrahimi/Desktop/Projects/layoutverification/pvs_drc/Pseudo_4_forward_DNW/.config.rul
+Rule File Title:  " XH018 PVS DRC/LVS File v10.0.1 : MET4 / METMID / METTHK "
+"Minimum GATE width ... 0.22"
+p 1 4
+8200 -14045
+8108 -14245
+8225 -14245
+8225 -14045
+p 2 4
+7805 -14245
+7942 -14245
+7850 -14045
+7805 -14045

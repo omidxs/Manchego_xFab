@@ -1,0 +1,42 @@
+Device_Table 1000
+0 0 1 Mon Aug 10 12:52:21 2026
+2
+Device Entry 0
+0 0 20 Mon Aug 10 12:52:21 2026
+pei
+MOS
+MP
+pei
+XM
+(null)
+4
+G p1trm 0
+S pdiff 1
+D pdiff 1
+B dnwtrm 0
+1
+pdif2
+6
+w
+l
+as
+ad
+ps
+pd
+Device Entry 1
+0 0 15 Mon Aug 10 12:52:21 2026
+p_ddnwmv
+DIODE
+D
+p_ddnwmv
+XD_
+ddnwmv
+2
+POS bulk 0
+NEG dnwtrm 0
+1
+anwell
+3
+A
+P
+PERIMETER

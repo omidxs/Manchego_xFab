@@ -1,0 +1,32 @@
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+* CDL Netlist:                                              *
+*                                                           *
+* Cell Name  : Pseudo_4_b_b_pei                             *
+* Netlisted  : Mon Aug 10 12:52:21 2026                     *
+* PVS Version: 24.11-s045 Mon Jan 27 22:18:54 PST 2025      *
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+*.LDD
+*.DEVTMPLT 0 MP(pei) pei pdiff(D) p1trm(G) pdiff(S) dnwtrm(B)
+*.DEVTMPLT 1 D(p_ddnwmv) p_ddnwmv bulk(POS) dnwtrm(NEG)
+
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+* Sub cell: pei_CDNS_786366335730                           *
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+.subckt pei_CDNS_786366335730 1 2 3
+*.DEVICECLIMB
+** N=4 EP=3 FDC=1
+M0 2 2 1 3 pei L=2e-06 W=1e-06 AD=4.8e-13 AS=4.8e-13 PD=2.96e-06 PS=2.96e-06 $X=0 $Y=0 $dt=0
+.ends pei_CDNS_786366335730
+
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+* Sub cell: Pseudo_4_b_b_pei                                *
+* +++++++++++++++++++++++++++++++++++++++++++++++++++++++++ *
+.subckt Pseudo_4_b_b_pei Vin gnda
+** N=5 EP=2 FDC=6
+X6 gnda 3 3 pei_CDNS_786366335730 $T=10585 5505 0 0 $X=8585 $Y=3285
+X7 3 1 3 pei_CDNS_786366335730 $T=12585 8945 1 180 $X=8585 $Y=6725
+X8 2 1 2 pei_CDNS_786366335730 $T=12585 20385 1 180 $X=8585 $Y=18165
+X9 Vin 2 2 pei_CDNS_786366335730 $T=10585 23825 0 0 $X=8585 $Y=21605
+D0 gnda 3 p_ddnwmv AREA=5.628e-11 PJ=3.076e-05 perimeter=3.076e-05 $X=8585 $Y=3285 $dt=1
+D1 gnda 2 p_ddnwmv AREA=5.628e-11 PJ=3.076e-05 perimeter=3.076e-05 $X=8585 $Y=17665 $dt=1
+.ends Pseudo_4_b_b_pei

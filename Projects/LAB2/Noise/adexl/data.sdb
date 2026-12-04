@@ -1,0 +1,1532 @@
+<?xml version="1.0"?>
+<setupdb version="6">data
+	<active>Active Setup
+		<tests>
+			<test enabled="1">NoiseVoltage
+				<tool>ADE</tool>
+				<tooloptions>
+					<option>cell
+						<value>Noise</value>
+					</option>
+					<option>lib
+						<value>LAB2</value>
+					</option>
+					<option>sim
+						<value>spectre</value>
+					</option>
+					<option>view
+						<value>schematic</value>
+					</option>
+					<option>path
+						<value>$AXL_SETUPDB_DIR/test_states</value>
+					</option>
+					<option>state
+						<value>NoiseVoltage_import</value>
+					</option>
+				</tooloptions>
+				<origoptions>
+					<option>cell
+						<value>Noise</value>
+					</option>
+					<option>lib
+						<value>LAB2</value>
+					</option>
+					<option>sim
+						<value>spectre</value>
+					</option>
+					<option>view
+						<value>schematic</value>
+					</option>
+				</origoptions>
+			</test>
+			<test enabled="1">NoiseCurrent
+				<tool>ADE</tool>
+				<tooloptions>
+					<option>cell
+						<value>Noise</value>
+					</option>
+					<option>lib
+						<value>LAB2</value>
+					</option>
+					<option>sim
+						<value>spectre</value>
+					</option>
+					<option>view
+						<value>schematic</value>
+					</option>
+					<option>path
+						<value>$AXL_SETUPDB_DIR/test_states</value>
+					</option>
+					<option>state
+						<value>NoiseCurrent_import</value>
+					</option>
+				</tooloptions>
+				<origoptions>
+					<option>cell
+						<value>Noise</value>
+					</option>
+					<option>lib
+						<value>LAB2</value>
+					</option>
+					<option>sim
+						<value>spectre</value>
+					</option>
+					<option>view
+						<value>schematic</value>
+					</option>
+				</origoptions>
+			</test>
+		</tests>
+		<vars>
+			<var enabled="0">IDS
+				<value>{Inclusion List}10u{Inclusion List}{From/To}Decade:100n:10:10m{From/To}</value>
+				<dependentTests>
+					<dependentTest enabled="0" omitted="0">NoiseVoltage</dependentTest>
+					<dependentTest enabled="0">NoiseCurrent</dependentTest>
+				</dependentTests>
+			</var>
+			<var enabled="0">L
+				<value>180n</value>
+				<dependentTests>
+					<dependentTest enabled="0" omitted="0">NoiseVoltage</dependentTest>
+					<dependentTest enabled="0">NoiseCurrent</dependentTest>
+				</dependentTests>
+			</var>
+			<var enabled="0">NF
+				<value>1</value>
+				<dependentTests>
+					<dependentTest enabled="0" omitted="0">NoiseVoltage</dependentTest>
+					<dependentTest enabled="1">NoiseCurrent</dependentTest>
+				</dependentTests>
+			</var>
+			<var enabled="0">VDS
+				<value>0.9</value>
+				<dependentTests>
+					<dependentTest enabled="0" omitted="0">NoiseVoltage</dependentTest>
+					<dependentTest enabled="1">NoiseCurrent</dependentTest>
+				</dependentTests>
+			</var>
+			<var enabled="0">W
+				<value>10u</value>
+				<dependentTests>
+					<dependentTest omitted="0">NoiseVoltage</dependentTest>
+					<dependentTest enabled="1">NoiseCurrent</dependentTest>
+				</dependentTests>
+			</var>
+		</vars>
+		<jobpolicyname>ADE XL Default</jobpolicyname>
+		<allvarsdisabled>1</allvarsdisabled>
+		<corners>
+			<corner enabled="1">_default</corner>
+		</corners>
+		<currentmode>Single Run, Sweeps and Corners</currentmode>
+		<overwritehistory>0</overwritehistory>
+		<overwritehistoryname>Interactive.0</overwritehistoryname>
+		<plottingoptions>
+			<plottingoption>plottingmode
+				<value>Replace</value>
+			</plottingoption>
+			<plottingoption>plottype
+				<value>None</value>
+			</plottingoption>
+			<plottingoption>usewaveformtemplate
+				<value>no</value>
+			</plottingoption>
+			<plottingoption>useMaestroPlottingTemplate
+				<value>yes</value>
+			</plottingoption>
+			<plottingoption>waveformtemplate
+				<value></value>
+			</plottingoption>
+			<plottingoption>allplottingtemplates
+				<value></value>
+			</plottingoption>
+			<plottingoption>defaultplottingtemplate
+				<value></value>
+			</plottingoption>
+			<plottingoption>distributedplot_enabled
+				<value>no</value>
+			</plottingoption>
+		</plottingoptions>
+		<disabledtests></disabledtests>
+		<extensions>
+			<extension>Parasitics
+				<callback>_parSetupDBExtensionCB</callback>
+				<iconvalue></iconvalue>
+				<icontype></icontype>
+			</extension>
+		</extensions>
+	</active>
+	<history>History
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Ocean.24
+			<checkpoint>
+				<tests>
+					<test>NoiseVoltage
+						<tool>OCEAN</tool>
+						<tooloptions>
+							<option>cell
+								<value>Noise</value>
+							</option>
+							<option>lib
+								<value>LAB2</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>NoiseVoltage_NoiseVoltage_Mar__9_12_58_09_2026_Ocean.24</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<origoptions>
+							<option>cell
+								<value>Noise</value>
+							</option>
+							<option>lib
+								<value>LAB2</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>NoiseVoltage_Mar__9_12_58_09_2026</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+				</tests>
+				<vars>
+					<var enabled="0">IDS
+						<value>{Inclusion List}10u{Inclusion List}{From/To}Decade:100n:10:10m{From/To}</value>
+						<dependentTests>
+							<dependentTest omitted="0">NoiseVoltage</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">L
+						<value>180n</value>
+						<dependentTests>
+							<dependentTest omitted="0">NoiseVoltage</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">NF
+						<value>1</value>
+						<dependentTests>
+							<dependentTest omitted="0">NoiseVoltage</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">VDS
+						<value>0.9</value>
+						<dependentTests>
+							<dependentTest omitted="0">NoiseVoltage</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">W
+						<value>10u</value>
+						<dependentTests>
+							<dependentTest omitted="0">NoiseVoltage</dependentTest>
+						</dependentTests>
+					</var>
+				</vars>
+				<checksasserts netlist="0"></checksasserts>
+				<jobpolicyname></jobpolicyname>
+				<allvarsdisabled>1</allvarsdisabled>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<allcornersenabled>1</allcornersenabled>
+				<allsweepsenabled>1</allsweepsenabled>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<overwritehistoryname>Ocean.24</overwritehistoryname>
+				<plottingoptions>
+					<plottingoption>plottingmode
+						<value>Replace</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>waveformtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Mar 9 12:58:13 2026</timestamp>
+			<uuid>{b50933c0-3a4f-49df-849f-cc373f98655c}</uuid>
+			<resultsname>/home/hrahimi/Desktop/Projects/LAB2/Noise/adexl/results/data/Ocean.24.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Ocean.24.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/fil3601vt25_hrahimi_hrahimi_125813941</localpsfdir>
+			<psfdir>/home/hrahimi/Desktop/Projects/Sim/LAB2/Noise/adexl/results/data/Ocean.24</psfdir>
+			<simdir>$AXL_PROJECT_DIR/LAB2/Noise/adexl/results/data/Ocean.24</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<runlog>/home/hrahimi/Desktop/Projects/LAB2/Noise/adexl/results/data/Ocean.24.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Ocean.24.log</runlogfile>
+			<schematicpoint></schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Ocean.25
+			<checkpoint>
+				<tests>
+					<test>NoiseVoltage
+						<tool>OCEAN</tool>
+						<tooloptions>
+							<option>cell
+								<value>Noise</value>
+							</option>
+							<option>lib
+								<value>LAB2</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>NoiseVoltage_NoiseVoltage_Mar__9_13_04_27_2026_Ocean.25</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<origoptions>
+							<option>cell
+								<value>Noise</value>
+							</option>
+							<option>lib
+								<value>LAB2</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>NoiseVoltage_Mar__9_13_04_27_2026</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+				</tests>
+				<vars>
+					<var enabled="0">IDS
+						<value>{Inclusion List}10u{Inclusion List}{From/To}Decade:100n:10:10m{From/To}</value>
+						<dependentTests>
+							<dependentTest omitted="0">NoiseVoltage</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">L
+						<value>180n</value>
+						<dependentTests>
+							<dependentTest omitted="0">NoiseVoltage</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">NF
+						<value>1</value>
+						<dependentTests>
+							<dependentTest omitted="0">NoiseVoltage</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">VDS
+						<value>0.9</value>
+						<dependentTests>
+							<dependentTest omitted="0">NoiseVoltage</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">W
+						<value>10u</value>
+						<dependentTests>
+							<dependentTest omitted="0">NoiseVoltage</dependentTest>
+						</dependentTests>
+					</var>
+				</vars>
+				<checksasserts netlist="0"></checksasserts>
+				<jobpolicyname></jobpolicyname>
+				<allvarsdisabled>1</allvarsdisabled>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<allcornersenabled>1</allcornersenabled>
+				<allsweepsenabled>1</allsweepsenabled>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<overwritehistoryname>Ocean.25</overwritehistoryname>
+				<plottingoptions>
+					<plottingoption>plottingmode
+						<value>Replace</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>waveformtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Mar 9 13:04:31 2026</timestamp>
+			<uuid>{24ace120-0db1-487d-8d47-859c3c8fd1d3}</uuid>
+			<resultsname>/home/hrahimi/Desktop/Projects/LAB2/Noise/adexl/results/data/Ocean.25.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Ocean.25.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/fil3601vt25_hrahimi_hrahimi_130431226</localpsfdir>
+			<psfdir>/home/hrahimi/Desktop/Projects/Sim/LAB2/Noise/adexl/results/data/Ocean.25</psfdir>
+			<simdir>$AXL_PROJECT_DIR/LAB2/Noise/adexl/results/data/Ocean.25</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<runlog>/home/hrahimi/Desktop/Projects/LAB2/Noise/adexl/results/data/Ocean.25.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Ocean.25.log</runlogfile>
+			<schematicpoint></schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Ocean.26
+			<checkpoint>
+				<tests>
+					<test>NoiseVoltage
+						<tool>OCEAN</tool>
+						<tooloptions>
+							<option>cell
+								<value>Noise</value>
+							</option>
+							<option>lib
+								<value>LAB2</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>NoiseVoltage_NoiseVoltage_Mar__9_13_05_06_2026_Ocean.26</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<origoptions>
+							<option>cell
+								<value>Noise</value>
+							</option>
+							<option>lib
+								<value>LAB2</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>NoiseVoltage_Mar__9_13_05_06_2026</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+				</tests>
+				<vars>
+					<var enabled="0">IDS
+						<value>{Inclusion List}10u{Inclusion List}{From/To}Decade:100n:10:10m{From/To}</value>
+						<dependentTests>
+							<dependentTest omitted="0">NoiseVoltage</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">L
+						<value>180n</value>
+						<dependentTests>
+							<dependentTest omitted="0">NoiseVoltage</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">NF
+						<value>1</value>
+						<dependentTests>
+							<dependentTest omitted="0">NoiseVoltage</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">VDS
+						<value>0.9</value>
+						<dependentTests>
+							<dependentTest omitted="0">NoiseVoltage</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">W
+						<value>10u</value>
+						<dependentTests>
+							<dependentTest omitted="0">NoiseVoltage</dependentTest>
+						</dependentTests>
+					</var>
+				</vars>
+				<checksasserts netlist="0"></checksasserts>
+				<jobpolicyname></jobpolicyname>
+				<allvarsdisabled>1</allvarsdisabled>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<allcornersenabled>1</allcornersenabled>
+				<allsweepsenabled>1</allsweepsenabled>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<overwritehistoryname>Ocean.26</overwritehistoryname>
+				<plottingoptions>
+					<plottingoption>plottingmode
+						<value>Replace</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>waveformtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Mar 9 13:05:10 2026</timestamp>
+			<uuid>{a8d0a14d-cc3a-483c-90e3-b7067cf9a760}</uuid>
+			<resultsname>/home/hrahimi/Desktop/Projects/LAB2/Noise/adexl/results/data/Ocean.26.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Ocean.26.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/fil3601vt25_hrahimi_hrahimi_130510663</localpsfdir>
+			<psfdir>/home/hrahimi/Desktop/Projects/Sim/LAB2/Noise/adexl/results/data/Ocean.26</psfdir>
+			<simdir>$AXL_PROJECT_DIR/LAB2/Noise/adexl/results/data/Ocean.26</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<runlog>/home/hrahimi/Desktop/Projects/LAB2/Noise/adexl/results/data/Ocean.26.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Ocean.26.log</runlogfile>
+			<schematicpoint></schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Ocean.27
+			<checkpoint>
+				<tests>
+					<test>NoiseVoltage
+						<tool>OCEAN</tool>
+						<tooloptions>
+							<option>cell
+								<value>Noise</value>
+							</option>
+							<option>lib
+								<value>LAB2</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>NoiseVoltage_NoiseVoltage_Nov_12_08_40_05_2026_Ocean.27</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<origoptions>
+							<option>cell
+								<value>Noise</value>
+							</option>
+							<option>lib
+								<value>LAB2</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>NoiseVoltage_Nov_12_08_40_05_2026</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+				</tests>
+				<vars>
+					<var enabled="0">IDS
+						<value>{Inclusion List}10u{Inclusion List}{From/To}Decade:100n:10:10m{From/To}</value>
+						<dependentTests>
+							<dependentTest omitted="0">NoiseVoltage</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">L
+						<value>180n</value>
+						<dependentTests>
+							<dependentTest omitted="0">NoiseVoltage</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">NF
+						<value>1</value>
+						<dependentTests>
+							<dependentTest omitted="0">NoiseVoltage</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">VDS
+						<value>0.9</value>
+						<dependentTests>
+							<dependentTest omitted="0">NoiseVoltage</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">W
+						<value>10u</value>
+						<dependentTests>
+							<dependentTest omitted="0">NoiseVoltage</dependentTest>
+						</dependentTests>
+					</var>
+				</vars>
+				<checksasserts netlist="0"></checksasserts>
+				<jobpolicyname></jobpolicyname>
+				<allvarsdisabled>1</allvarsdisabled>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<allcornersenabled>1</allcornersenabled>
+				<allsweepsenabled>1</allsweepsenabled>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<overwritehistoryname>Ocean.27</overwritehistoryname>
+				<plottingoptions>
+					<plottingoption>plottingmode
+						<value>Replace</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>waveformtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Nov 12 08:40:08 2026</timestamp>
+			<uuid>{7301ccdd-fb06-44ad-9028-5fa25f7bba17}</uuid>
+			<resultsname>/home/hrahimi/fil3601/Desktop/Projects/LAB2/Noise/adexl/results/data/Ocean.27.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Ocean.27.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/ees_research_hrahimi_hrahimi_084008861</localpsfdir>
+			<psfdir>/home/hrahimi/fil3601/Desktop/Projects/Sim/LAB2/Noise/adexl/results/data/Ocean.27</psfdir>
+			<simdir>$AXL_PROJECT_DIR/LAB2/Noise/adexl/results/data/Ocean.27</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<runlog>/home/hrahimi/fil3601/Desktop/Projects/LAB2/Noise/adexl/results/data/Ocean.27.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Ocean.27.log</runlogfile>
+			<schematicpoint></schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Ocean.28
+			<checkpoint>
+				<tests>
+					<test>NoiseVoltage
+						<tool>OCEAN</tool>
+						<tooloptions>
+							<option>cell
+								<value>Noise</value>
+							</option>
+							<option>lib
+								<value>LAB2</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>NoiseVoltage_NoiseVoltage_Nov_12_09_18_58_2026_Ocean.28</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<origoptions>
+							<option>cell
+								<value>Noise</value>
+							</option>
+							<option>lib
+								<value>LAB2</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>NoiseVoltage_Nov_12_09_18_58_2026</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+				</tests>
+				<vars>
+					<var enabled="0">IDS
+						<value>{Inclusion List}10u{Inclusion List}{From/To}Decade:100n:10:10m{From/To}</value>
+						<dependentTests>
+							<dependentTest omitted="0">NoiseVoltage</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">L
+						<value>180n</value>
+						<dependentTests>
+							<dependentTest omitted="0">NoiseVoltage</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">NF
+						<value>1</value>
+						<dependentTests>
+							<dependentTest omitted="0">NoiseVoltage</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">VDS
+						<value>0.9</value>
+						<dependentTests>
+							<dependentTest omitted="0">NoiseVoltage</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">W
+						<value>10u</value>
+						<dependentTests>
+							<dependentTest omitted="0">NoiseVoltage</dependentTest>
+						</dependentTests>
+					</var>
+				</vars>
+				<checksasserts netlist="0"></checksasserts>
+				<jobpolicyname></jobpolicyname>
+				<allvarsdisabled>1</allvarsdisabled>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<allcornersenabled>1</allcornersenabled>
+				<allsweepsenabled>1</allsweepsenabled>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<overwritehistoryname>Ocean.28</overwritehistoryname>
+				<plottingoptions>
+					<plottingoption>plottingmode
+						<value>Replace</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>waveformtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Nov 12 09:19:00 2026</timestamp>
+			<uuid>{e3cd2ab9-43d1-4a07-82d8-4d847fa808f3}</uuid>
+			<resultsname>/home/hrahimi/fil3601/Desktop/Projects/LAB2/Noise/adexl/results/data/Ocean.28.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Ocean.28.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/ees_research_hrahimi_hrahimi_091900141</localpsfdir>
+			<psfdir>/home/hrahimi/fil3601/Desktop/Projects/Sim/LAB2/Noise/adexl/results/data/Ocean.28</psfdir>
+			<simdir>$AXL_PROJECT_DIR/LAB2/Noise/adexl/results/data/Ocean.28</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<runlog>/home/hrahimi/fil3601/Desktop/Projects/LAB2/Noise/adexl/results/data/Ocean.28.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Ocean.28.log</runlogfile>
+			<schematicpoint></schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Ocean.29
+			<checkpoint>
+				<tests>
+					<test>NoiseVoltage
+						<tool>OCEAN</tool>
+						<tooloptions>
+							<option>cell
+								<value>Noise</value>
+							</option>
+							<option>lib
+								<value>LAB2</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>NoiseVoltage_NoiseVoltage_Nov_12_09_39_31_2026_Ocean.29</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<origoptions>
+							<option>cell
+								<value>Noise</value>
+							</option>
+							<option>lib
+								<value>LAB2</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>NoiseVoltage_Nov_12_09_39_31_2026</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+				</tests>
+				<vars>
+					<var enabled="0">IDS
+						<value>{Inclusion List}10u{Inclusion List}{From/To}Decade:100n:10:10m{From/To}</value>
+						<dependentTests>
+							<dependentTest omitted="0">NoiseVoltage</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">L
+						<value>180n</value>
+						<dependentTests>
+							<dependentTest omitted="0">NoiseVoltage</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">NF
+						<value>1</value>
+						<dependentTests>
+							<dependentTest omitted="0">NoiseVoltage</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">VDS
+						<value>0.9</value>
+						<dependentTests>
+							<dependentTest omitted="0">NoiseVoltage</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">W
+						<value>10u</value>
+						<dependentTests>
+							<dependentTest omitted="0">NoiseVoltage</dependentTest>
+						</dependentTests>
+					</var>
+				</vars>
+				<checksasserts netlist="0"></checksasserts>
+				<jobpolicyname></jobpolicyname>
+				<allvarsdisabled>1</allvarsdisabled>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<allcornersenabled>1</allcornersenabled>
+				<allsweepsenabled>1</allsweepsenabled>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<overwritehistoryname>Ocean.29</overwritehistoryname>
+				<plottingoptions>
+					<plottingoption>plottingmode
+						<value>Replace</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>waveformtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Nov 12 09:39:34 2026</timestamp>
+			<uuid>{5ffe1b11-ca0d-4a36-8c59-94c835eda4ea}</uuid>
+			<resultsname>/home/hrahimi/fil3601/Desktop/Projects/LAB2/Noise/adexl/results/data/Ocean.29.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Ocean.29.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/ees_research_hrahimi_hrahimi_093934254</localpsfdir>
+			<psfdir>/home/hrahimi/fil3601/Desktop/Projects/Sim/LAB2/Noise/adexl/results/data/Ocean.29</psfdir>
+			<simdir>$AXL_PROJECT_DIR/LAB2/Noise/adexl/results/data/Ocean.29</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<runlog>/home/hrahimi/fil3601/Desktop/Projects/LAB2/Noise/adexl/results/data/Ocean.29.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Ocean.29.log</runlogfile>
+			<schematicpoint></schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Ocean.30
+			<checkpoint>
+				<tests>
+					<test>NoiseVoltage
+						<tool>OCEAN</tool>
+						<tooloptions>
+							<option>cell
+								<value>Noise</value>
+							</option>
+							<option>lib
+								<value>LAB2</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>NoiseVoltage_NoiseVoltage_Nov_12_10_03_32_2026_Ocean.30</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<origoptions>
+							<option>cell
+								<value>Noise</value>
+							</option>
+							<option>lib
+								<value>LAB2</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>NoiseVoltage_Nov_12_10_03_32_2026</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+				</tests>
+				<vars>
+					<var enabled="0">IDS
+						<value>{Inclusion List}10u{Inclusion List}{From/To}Decade:100n:10:10m{From/To}</value>
+						<dependentTests>
+							<dependentTest omitted="0">NoiseVoltage</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">L
+						<value>180n</value>
+						<dependentTests>
+							<dependentTest omitted="0">NoiseVoltage</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">NF
+						<value>1</value>
+						<dependentTests>
+							<dependentTest omitted="0">NoiseVoltage</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">VDS
+						<value>0.9</value>
+						<dependentTests>
+							<dependentTest omitted="0">NoiseVoltage</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">W
+						<value>10u</value>
+						<dependentTests>
+							<dependentTest omitted="0">NoiseVoltage</dependentTest>
+						</dependentTests>
+					</var>
+				</vars>
+				<checksasserts netlist="0"></checksasserts>
+				<jobpolicyname></jobpolicyname>
+				<allvarsdisabled>1</allvarsdisabled>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<allcornersenabled>1</allcornersenabled>
+				<allsweepsenabled>1</allsweepsenabled>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<overwritehistoryname>Ocean.30</overwritehistoryname>
+				<plottingoptions>
+					<plottingoption>plottingmode
+						<value>Replace</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>waveformtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Nov 12 10:03:34 2026</timestamp>
+			<uuid>{5ae802e6-2cec-47d0-8bfc-2a558e158d5e}</uuid>
+			<resultsname>/home/hrahimi/fil3601/Desktop/Projects/LAB2/Noise/adexl/results/data/Ocean.30.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Ocean.30.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/ees_research_hrahimi_hrahimi_100334512</localpsfdir>
+			<psfdir>/home/hrahimi/fil3601/Desktop/Projects/Sim/LAB2/Noise/adexl/results/data/Ocean.30</psfdir>
+			<simdir>$AXL_PROJECT_DIR/LAB2/Noise/adexl/results/data/Ocean.30</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<runlog>/home/hrahimi/fil3601/Desktop/Projects/LAB2/Noise/adexl/results/data/Ocean.30.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Ocean.30.log</runlogfile>
+			<schematicpoint></schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Ocean.31
+			<checkpoint>
+				<tests>
+					<test>NoiseVoltage
+						<tool>OCEAN</tool>
+						<tooloptions>
+							<option>cell
+								<value>Noise</value>
+							</option>
+							<option>lib
+								<value>LAB2</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>NoiseVoltage_NoiseVoltage_Nov_12_12_08_26_2026_Ocean.31</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<origoptions>
+							<option>cell
+								<value>Noise</value>
+							</option>
+							<option>lib
+								<value>LAB2</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>NoiseVoltage_Nov_12_12_08_26_2026</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+				</tests>
+				<vars>
+					<var enabled="0">IDS
+						<value>{Inclusion List}10u{Inclusion List}{From/To}Decade:100n:10:10m{From/To}</value>
+						<dependentTests>
+							<dependentTest omitted="0">NoiseVoltage</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">L
+						<value>180n</value>
+						<dependentTests>
+							<dependentTest omitted="0">NoiseVoltage</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">NF
+						<value>1</value>
+						<dependentTests>
+							<dependentTest omitted="0">NoiseVoltage</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">VDS
+						<value>0.9</value>
+						<dependentTests>
+							<dependentTest omitted="0">NoiseVoltage</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">W
+						<value>10u</value>
+						<dependentTests>
+							<dependentTest omitted="0">NoiseVoltage</dependentTest>
+						</dependentTests>
+					</var>
+				</vars>
+				<checksasserts netlist="0"></checksasserts>
+				<jobpolicyname></jobpolicyname>
+				<allvarsdisabled>1</allvarsdisabled>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<allcornersenabled>1</allcornersenabled>
+				<allsweepsenabled>1</allsweepsenabled>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<overwritehistoryname>Ocean.31</overwritehistoryname>
+				<plottingoptions>
+					<plottingoption>plottingmode
+						<value>Replace</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>waveformtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Nov 12 12:08:28 2026</timestamp>
+			<uuid>{bfb8e271-d664-49f7-a47c-f8a1bf0495f5}</uuid>
+			<resultsname>/home/hrahimi/fil3601/Desktop/Projects/LAB2/Noise/adexl/results/data/Ocean.31.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Ocean.31.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/ees_research_hrahimi_hrahimi_120828477</localpsfdir>
+			<psfdir>/home/hrahimi/fil3601/Desktop/Projects/Sim/LAB2/Noise/adexl/results/data/Ocean.31</psfdir>
+			<simdir>$AXL_PROJECT_DIR/LAB2/Noise/adexl/results/data/Ocean.31</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<runlog>/home/hrahimi/fil3601/Desktop/Projects/LAB2/Noise/adexl/results/data/Ocean.31.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Ocean.31.log</runlogfile>
+			<schematicpoint></schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Ocean.32
+			<checkpoint>
+				<tests>
+					<test>NoiseVoltage
+						<tool>OCEAN</tool>
+						<tooloptions>
+							<option>cell
+								<value>Noise</value>
+							</option>
+							<option>lib
+								<value>LAB2</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>NoiseVoltage_NoiseVoltage_Nov_12_12_12_11_2026_Ocean.32</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<origoptions>
+							<option>cell
+								<value>Noise</value>
+							</option>
+							<option>lib
+								<value>LAB2</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>NoiseVoltage_Nov_12_12_12_11_2026</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+				</tests>
+				<vars>
+					<var enabled="0">IDS
+						<value>{Inclusion List}10u{Inclusion List}{From/To}Decade:100n:10:10m{From/To}</value>
+						<dependentTests>
+							<dependentTest omitted="0">NoiseVoltage</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">L
+						<value>180n</value>
+						<dependentTests>
+							<dependentTest omitted="0">NoiseVoltage</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">NF
+						<value>1</value>
+						<dependentTests>
+							<dependentTest omitted="0">NoiseVoltage</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">VDS
+						<value>0.9</value>
+						<dependentTests>
+							<dependentTest omitted="0">NoiseVoltage</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">W
+						<value>10u</value>
+						<dependentTests>
+							<dependentTest omitted="0">NoiseVoltage</dependentTest>
+						</dependentTests>
+					</var>
+				</vars>
+				<checksasserts netlist="0"></checksasserts>
+				<jobpolicyname></jobpolicyname>
+				<allvarsdisabled>1</allvarsdisabled>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<allcornersenabled>1</allcornersenabled>
+				<allsweepsenabled>1</allsweepsenabled>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<overwritehistoryname>Ocean.32</overwritehistoryname>
+				<plottingoptions>
+					<plottingoption>plottingmode
+						<value>Replace</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>waveformtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Nov 12 12:12:15 2026</timestamp>
+			<uuid>{7e31cf3d-df9a-4bc6-8620-98b424e88115}</uuid>
+			<resultsname>/home/hrahimi/fil3601/Desktop/Projects/LAB2/Noise/adexl/results/data/Ocean.32.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Ocean.32.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/ees_research_hrahimi_hrahimi_121215099</localpsfdir>
+			<psfdir>/home/hrahimi/fil3601/Desktop/Projects/Sim/LAB2/Noise/adexl/results/data/Ocean.32</psfdir>
+			<simdir>$AXL_PROJECT_DIR/LAB2/Noise/adexl/results/data/Ocean.32</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<runlog>/home/hrahimi/fil3601/Desktop/Projects/LAB2/Noise/adexl/results/data/Ocean.32.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Ocean.32.log</runlogfile>
+			<schematicpoint></schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Ocean.33
+			<checkpoint>
+				<tests>
+					<test>NoiseVoltage
+						<tool>OCEAN</tool>
+						<tooloptions>
+							<option>cell
+								<value>Noise</value>
+							</option>
+							<option>lib
+								<value>LAB2</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>NoiseVoltage_NoiseVoltage_Nov_12_12_22_15_2026_Ocean.33</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<origoptions>
+							<option>cell
+								<value>Noise</value>
+							</option>
+							<option>lib
+								<value>LAB2</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>NoiseVoltage_Nov_12_12_22_15_2026</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+				</tests>
+				<vars>
+					<var enabled="0">IDS
+						<value>{Inclusion List}10u{Inclusion List}{From/To}Decade:100n:10:10m{From/To}</value>
+						<dependentTests>
+							<dependentTest omitted="0">NoiseVoltage</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">L
+						<value>180n</value>
+						<dependentTests>
+							<dependentTest omitted="0">NoiseVoltage</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">NF
+						<value>1</value>
+						<dependentTests>
+							<dependentTest omitted="0">NoiseVoltage</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">VDS
+						<value>0.9</value>
+						<dependentTests>
+							<dependentTest omitted="0">NoiseVoltage</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">W
+						<value>10u</value>
+						<dependentTests>
+							<dependentTest omitted="0">NoiseVoltage</dependentTest>
+						</dependentTests>
+					</var>
+				</vars>
+				<checksasserts netlist="0"></checksasserts>
+				<jobpolicyname></jobpolicyname>
+				<allvarsdisabled>1</allvarsdisabled>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<allcornersenabled>1</allcornersenabled>
+				<allsweepsenabled>1</allsweepsenabled>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<overwritehistoryname>Ocean.33</overwritehistoryname>
+				<plottingoptions>
+					<plottingoption>plottingmode
+						<value>Replace</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>waveformtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Nov 12 12:22:18 2026</timestamp>
+			<uuid>{202fc436-25b1-475e-a697-d60115d9ceb5}</uuid>
+			<resultsname>/home/hrahimi/fil3601/Desktop/Projects/LAB2/Noise/adexl/results/data/Ocean.33.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Ocean.33.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/ees_research_hrahimi_hrahimi_122218854</localpsfdir>
+			<psfdir>/home/hrahimi/fil3601/Desktop/Projects/Sim/LAB2/Noise/adexl/results/data/Ocean.33</psfdir>
+			<simdir>$AXL_PROJECT_DIR/LAB2/Noise/adexl/results/data/Ocean.33</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<runlog>/home/hrahimi/fil3601/Desktop/Projects/LAB2/Noise/adexl/results/data/Ocean.33.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Ocean.33.log</runlogfile>
+			<schematicpoint></schematicpoint>
+			<test>all</test>
+		</historyentry>
+	</history>
+</setupdb>

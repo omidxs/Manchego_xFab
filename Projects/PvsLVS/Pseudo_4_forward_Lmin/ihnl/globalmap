@@ -1,0 +1,8 @@
+CADENCE IHNL11140
+$model
+Resistor_test_bulk/Pseudo_4_forward_Lmin/schematic Pseudo_4_forward_Lmin
+$endmodel
+$net
+$endnet
+$param
+$endparam

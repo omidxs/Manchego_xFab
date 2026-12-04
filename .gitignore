@@ -1,0 +1,11 @@
+Sim/
+*.rdb
+ASSURA_LVS/
+
+**/maestro/results/
+logs_*/
+simulation/
+*.log
+*.msg.db
+*.cdslck*
+

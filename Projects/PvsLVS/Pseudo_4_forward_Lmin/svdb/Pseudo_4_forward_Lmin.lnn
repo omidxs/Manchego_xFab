@@ -1,0 +1,9 @@
+# SVDB: Layout Netlist Names (lnn)
+# SVDB: Layout Primary Pseudo_4_forward_Lmin
+% P1_C_CDNS_786532826570 1
+% ND_C_CDNS_786532826571 1
+% pe_CDNS_786532826570 3
+% Pseudo_4_forward_Lmin 3
+1 Vbot
+5 Vin
+6 gnda

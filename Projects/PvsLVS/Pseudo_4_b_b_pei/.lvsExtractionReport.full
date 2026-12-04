@@ -1,0 +1,41 @@
+			*****************************************************
+			**                                                 **
+			**                L V S  R E P O R T               **
+			**                                                 **
+			*****************************************************
+
+
+Report File Name         : Pseudo_4_b_b_pei_lvs.sum
+ERC Summary File         : Pseudo_4_b_b_pei.sum
+LVS Comparison Report    : Pseudo_4_b_b_pei_lvs.sum.cls
+LVS Softchk Report       : Pseudo_4_b_b_pei.softchk
+Layout Name              : /home/hrahimi/Desktop/Projects/PvsLVS/Pseudo_4_b_b_pei/Pseudo_4_b_b_pei.gds ("Pseudo_4_b_b_pei")
+User Name                : hrahimi
+Creation Time            : Mon Aug 10 12:52:20 2026
+Current directory        : /home/hrahimi/Desktop/Projects/PvsLVS/Pseudo_4_b_b_pei
+PVS Version              : 24.11-s045 Mon Jan 27 22:18:54 PST 2025
+
+
+			*****************************************************
+			**                                                 **
+			**            D E V E X T  R E P O R T             **
+			**                                                 **
+			*****************************************************
+
+
+    LVS_SOFTCHK nwtrm -TYPE CONTACT   Total Result        0 (       0)
+    LVS_SOFTCHK dnwtrm -TYPE CONTACT   Total Result        0 (       0)
+    LVS_SOFTCHK hvnwtrm -TYPE CONTACT   Total Result        0 (       0)
+    LVS_SOFTCHK ndftrm -TYPE CONTACT   Total Result        0 (       0)
+    LVS_SOFTCHK hnw -TYPE CONTACT   Total Result        0 (       0)
+    LVS_SOFTCHK catdiff -TYPE CONTACT   Total Result        0 (       0)
+    LVS_SOFTCHK anodiff -TYPE CONTACT   Total Result        0 (       0)
+    LVS_SOFTCHK pwitrm -TYPE CONTACT   Total Result        0 (       0)
+    LVS_SOFTCHK pdf -TYPE CONTACT   Total Result        0 (       0)
+    LVS_SOFTCHK bulk -TYPE CONTACT   Total Result        0 (       0)
+
+Clean cell list (added by extraction report parser )
+ for cell "ND_C_CDNS_786366335731"
+ for cell "P1_C_CDNS_786366335730"
+ for cell "Pseudo_4_b_b_pei"
+ for cell "pei_CDNS_786366335730"

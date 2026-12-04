@@ -1,0 +1,59 @@
+			*****************************************************
+			**                                                 **
+			**                L V S  R E P O R T               **
+			**                                                 **
+			*****************************************************
+
+
+Report File Name         : opamp1_lvs.sum
+ERC Summary File         : opamp1.sum
+LVS Comparison Report    : opamp1_lvs.sum.cls
+LVS Softchk Report       : opamp1.softchk
+Layout Name              : /home/hrahimi/Desktop/Projects/PvsLVS/opamp1/opamp1.gds ("opamp1")
+User Name                : hrahimi
+Creation Time            : Thu Feb 26 07:07:40 2026
+Current directory        : /home/hrahimi/Desktop/Projects/PvsLVS/opamp1
+PVS Version              : 24.11-s045 Mon Jan 27 22:18:54 PST 2025
+
+
+			*****************************************************
+			**                                                 **
+			**            D E V E X T  R E P O R T             **
+			**                                                 **
+			*****************************************************
+
+
+    LVS_SOFTCHK nwtrm -TYPE CONTACT   Total Result        0 (       0)
+    LVS_SOFTCHK dnwtrm -TYPE CONTACT   Total Result        0 (       0)
+    LVS_SOFTCHK hvnwtrm -TYPE CONTACT   Total Result        0 (       0)
+    LVS_SOFTCHK ndftrm -TYPE CONTACT   Total Result        0 (       0)
+    LVS_SOFTCHK hnw -TYPE CONTACT   Total Result        0 (       0)
+    LVS_SOFTCHK catdiff -TYPE CONTACT   Total Result        0 (       0)
+    LVS_SOFTCHK anodiff -TYPE CONTACT   Total Result        0 (       0)
+    LVS_SOFTCHK pwitrm -TYPE CONTACT   Total Result        0 (       0)
+    LVS_SOFTCHK pdf -TYPE CONTACT   Total Result        0 (       0)
+    LVS_SOFTCHK bulk -TYPE CONTACT   Total Result        0 (       0)
+
+Clean cell list (added by extraction report parser )
+ for cell "MOSVC"
+ for cell "P1_C_CDNS_772089655458"
+ for cell "VIA1_C_CDNS_772089655450"
+ for cell "VIA1_C_CDNS_772089655451"
+ for cell "VIA1_C_CDNS_7720896554513"
+ for cell "VIA1_C_CDNS_772089655453"
+ for cell "VIA1_C_CDNS_772089655459"
+ for cell "VIA2_C_CDNS_772089655452"
+ for cell "VIA2_C_CDNS_772089655454"
+ for cell "VIA2_C_CDNS_772089655456"
+ for cell "VIA2_C_CDNS_772089655457"
+ for cell "mosvc_CDNS_772089655455"
+ for cell "mosvc_CDNS_772089655456"
+ for cell "nel_CDNS_772089655451"
+ for cell "nel_CDNS_7720896554510"
+ for cell "nel_CDNS_772089655452"
+ for cell "nel_CDNS_772089655457"
+ for cell "nel_CDNS_772089655459"
+ for cell "opamp1"
+ for cell "pel_CDNS_772089655454"
+ for cell "pel_CDNS_772089655458"
+ for cell "rpp1k1_3_CDNS_772089655450"

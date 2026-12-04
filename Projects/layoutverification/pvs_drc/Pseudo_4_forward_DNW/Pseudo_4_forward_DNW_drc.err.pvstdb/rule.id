@@ -1,0 +1,58 @@
+1786447036
+1 E1WMP1 5
+Rule File Pathname: /home/hrahimi/Desktop/Projects/layoutverification/pvs_drc/Ps$$PVS$$
+$$PVS$$eudo_4_forward_DNW/.config.rul
+Rule File Title:  " XH018 PVS DRC/LVS File v10.0.$$PVS$$
+$$PVS$$1 : MET4 / METMID / METTHK "
+"Minimum DNWELLMV enclosure of POLY1 ... 2.0"
+2 B1GA 8
+Rule File Pathname: /home/hrahimi/Desktop/Projects/layoutverification/pvs_drc/Ps$$PVS$$
+$$PVS$$eudo_4_forward_DNW/.config.rul
+Rule File Title:  " XH018 PVS DRC/LVS File v10.0.$$PVS$$
+$$PVS$$1 : MET4 / METMID / METTHK "
+"90 degree bent GATE is not allowed"
+"Note:" 
+"only$$PVS$$
+$$PVS$$ valid for POLY1 over DIFF or for DIFF over POLY1 structures with > 4 vertices"
+3 B1CTGA 5
+Rule File Pathname: /home/hrahimi/Desktop/Projects/layoutverification/pvs_drc/Ps$$PVS$$
+$$PVS$$eudo_4_forward_DNW/.config.rul
+Rule File Title:  " XH018 PVS DRC/LVS File v10.0.$$PVS$$
+$$PVS$$1 : MET4 / METMID / METTHK "
+"CONT overlap of GATE is not allowed"
+4 S1CT 5
+Rule File Pathname: /home/hrahimi/Desktop/Projects/layoutverification/pvs_drc/Ps$$PVS$$
+$$PVS$$eudo_4_forward_DNW/.config.rul
+Rule File Title:  " XH018 PVS DRC/LVS File v10.0.$$PVS$$
+$$PVS$$1 : MET4 / METMID / METTHK "
+"Minimum CONT spacing ... 0.25"
+5 E1DFCT 5
+Rule File Pathname: /home/hrahimi/Desktop/Projects/layoutverification/pvs_drc/Ps$$PVS$$
+$$PVS$$eudo_4_forward_DNW/.config.rul
+Rule File Title:  " XH018 PVS DRC/LVS File v10.0.$$PVS$$
+$$PVS$$1 : MET4 / METMID / METTHK "
+"Minimum DIFF enclosure of CONT ... 0.1"
+6 S1CTP1 5
+Rule File Pathname: /home/hrahimi/Desktop/Projects/layoutverification/pvs_drc/Ps$$PVS$$
+$$PVS$$eudo_4_forward_DNW/.config.rul
+Rule File Title:  " XH018 PVS DRC/LVS File v10.0.$$PVS$$
+$$PVS$$1 : MET4 / METMID / METTHK "
+"Minimum CONT spacing to POLY1 ... 0.16"
+7 S1CTDF 5
+Rule File Pathname: /home/hrahimi/Desktop/Projects/layoutverification/pvs_drc/Ps$$PVS$$
+$$PVS$$eudo_4_forward_DNW/.config.rul
+Rule File Title:  " XH018 PVS DRC/LVS File v10.0.$$PVS$$
+$$PVS$$1 : MET4 / METMID / METTHK "
+"Minimum CONT spacing to DIFF ... 0.2"
+8 S1M1 5
+Rule File Pathname: /home/hrahimi/Desktop/Projects/layoutverification/pvs_drc/Ps$$PVS$$
+$$PVS$$eudo_4_forward_DNW/.config.rul
+Rule File Title:  " XH018 PVS DRC/LVS File v10.0.$$PVS$$
+$$PVS$$1 : MET4 / METMID / METTHK "
+"Minimum MET1 spacing/notch ... 0.23"
+9 W3DF 5
+Rule File Pathname: /home/hrahimi/Desktop/Projects/layoutverification/pvs_drc/Ps$$PVS$$
+$$PVS$$eudo_4_forward_DNW/.config.rul
+Rule File Title:  " XH018 PVS DRC/LVS File v10.0.$$PVS$$
+$$PVS$$1 : MET4 / METMID / METTHK "
+"Minimum GATE width ... 0.22"

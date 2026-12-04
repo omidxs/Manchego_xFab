@@ -1,0 +1,13 @@
+# Placement Hierarchy File (lph)
+# 
+# 
+# 
+% pe_CDNS_786352974420 4
+M0 MP 4
+% Pseudo_4_b_b 2
+X4 pe_CDNS_786352974420 4
+X5 pe_CDNS_786352974420 4
+X6 pe_CDNS_786352974420 4
+X7 pe_CDNS_786352974420 4
+D0 D 2
+D1 D 2

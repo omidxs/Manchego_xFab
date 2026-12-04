@@ -1,0 +1,35 @@
+			*****************************************************
+			**                                                 **
+			**                L V S  R E P O R T               **
+			**                                                 **
+			*****************************************************
+
+
+Report File Name         : Pseudo_2_b_b_pel_lvs.sum
+ERC Summary File         : Pseudo_2_b_b_pel.sum
+LVS Comparison Report    : Pseudo_2_b_b_pel_lvs.sum.cls
+LVS Softchk Report       : Pseudo_2_b_b_pel.softchk
+Layout Name              : /home/hrahimi/Desktop/Projects/PvsLVS/Pseudo_2_b_b_pel/Pseudo_2_b_b_pel.gds ("Pseudo_2_b_b_pel")
+User Name                : hrahimi
+Creation Time            : Tue Aug 11 11:46:30 2026
+Current directory        : /home/hrahimi/Desktop/Projects/PvsLVS/Pseudo_2_b_b_pel
+PVS Version              : 24.11-s045 Mon Jan 27 22:18:54 PST 2025
+
+
+			*****************************************************
+			**                                                 **
+			**            D E V E X T  R E P O R T             **
+			**                                                 **
+			*****************************************************
+
+
+    LVS_SOFTCHK nwtrm -TYPE CONTACT   Total Result        0 (       0)
+    LVS_SOFTCHK dnwtrm -TYPE CONTACT   Total Result        0 (       0)
+    LVS_SOFTCHK hvnwtrm -TYPE CONTACT   Total Result        0 (       0)
+    LVS_SOFTCHK ndftrm -TYPE CONTACT   Total Result        0 (       0)
+    LVS_SOFTCHK hnw -TYPE CONTACT   Total Result        0 (       0)
+    LVS_SOFTCHK catdiff -TYPE CONTACT   Total Result        0 (       0)
+    LVS_SOFTCHK anodiff -TYPE CONTACT   Total Result        0 (       0)
+    LVS_SOFTCHK pwitrm -TYPE CONTACT   Total Result        0 (       0)
+    LVS_SOFTCHK pdf -TYPE CONTACT   Total Result        0 (       0)
+    LVS_SOFTCHK bulk -TYPE CONTACT   Total Result        0 (       0)

@@ -1,0 +1,10 @@
+** Schematic Netlist, pvs precompare
+** 
+
+.subckt EMIR gnda vdd 
+RRR2 vdd gnda RPP1K1_3 W=2e-06 L=1e-05 m=1 R=5031.08 $SUB=gnda 
+RRR1 vdd gnda RPP1K1_3 W=2e-06 L=1e-05 m=1 R=5031.08 $SUB=gnda 
+RRR0 vdd gnda RPP1K1_3 W=2e-06 L=1e-05 m=1 R=5031.08 $SUB=gnda 
+.ends
+
+

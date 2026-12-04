@@ -1,0 +1,180 @@
+*
+*
+*
+*                       LINUX           Tue Aug 11 11:35:08 2026
+*
+*
+*
+*  PROGRAM  advgen
+*
+*  Name           : advgen - Quantus - (64-bit)
+*  Version        : 24.1.0-p089
+*  Build Date     : Wed Dec 18 09:06:09 PST 2024
+*
+*  HSPICE LIBRARY
+*
+* GLOBAL_TEMPERATURE 27
+*  OPERATING_TEMPERATURE 27
+*  QRC_TECH_DIR /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/QRC_pvs/v10_0_1/XH018_1143/QRC-Typ 
+*
+*!LENGTH_UNITS METERS
+*
+*
+*
+
+*
+.SUBCKT Pseudo_4_b_b_pel Vbot Vin gnda
+*
+*
+*  caps2d version: 10
+*
+*
+*       TRANSISTOR CARDS
+*
+*
+MMM7	net3#6	net3#2	Vin#1	net3#4	pel	L=2e-06	W=1e-06
++ AD=4.8e-13	AS=4.8e-13	PD=2.96e-06	PS=2.96e-06
++ NRD=0.173	NRS=0.173
+MMM6	net1#4	net1	net3#3	net3#4	pel	L=2e-06	W=1e-06
++ AD=4.8e-13	AS=4.8e-13	PD=2.96e-06	PS=2.96e-06
++ NRD=0.173	NRS=0.173
+MMM5	net1#6	net1#3	net2#3	net2#4	pel	L=2e-06	W=1e-06
++ AD=4.8e-13	AS=4.8e-13	PD=2.96e-06	PS=2.96e-06
++ NRD=0.173	NRS=0.173
+MMM8	net2#7	net2	Vbot#1	net2#4	pel	L=2e-06	W=1e-06
++ AD=4.8e-13	AS=4.8e-13	PD=2.96e-06	PS=2.96e-06
++ NRD=0.173	NRS=0.173
+*
+*
+*       RESISTOR AND CAP/DIODE CARDS
+*
+Rf1	Vin	Vin#1	4.094094	$MET1	$X=1.635 $Y=10.97
+Rf2	Vbot	Vbot#1	4.030328	$MET1	$X=1.635 $Y=0.4725
+Rf3	net1#4	net1#5	4.118818	$MET1	$X=1.635 $Y=6.363
+Rf4	net1#5	net1#6	4.154912	$MET1	$X=1.635 $Y=5.0225
+Rf5	net1#5	net1#2	3.992734	$MET1	$X=2.255 $Y=5.73
+Rf6	net3#3	net3#5	4.045348	$MET1	$X=4.175 $Y=8.0895
+Rf7	net3#5	net3#7	0.292942	$MET1	$X=4.175 $Y=9.225
+Rf8	net3#7	net3	4.253507	$MET1	$X=4.175 $Y=11.0345
+Rf9	net3#4	net3#5	3.750000	$MET1	$X=4.125 $Y=8.66
+Rf10	net3#6	net3#7	3.750000	$MET1	$X=4.175 $Y=10.025
+Rf11	net2#3	net2#5	4.056093	$MET1	$X=4.175 $Y=3.218
+Rf12	net2#5	net2#2	4.032329	$MET1	$X=3.4425 $Y=2.6375
+Rf13	net2#5	net2#7	4.051280	$MET1	$X=4.175 $Y=2.0825
+Rf14	net2#4	net2#5	3.750000	$MET1	$X=4.145 $Y=2.645
+Rf15	gnda	gnda#1	0.066379	$MET1	$X=4.7325 $Y=-0.53
+Rf16	gnda#1	gnda#3	0.434893	$MET1	$X=3.816 $Y=-0.825
+Rf17	gnda#3	gnda#4	1.607738	$MET1	$X=0.285 $Y=0.148
+Rf18	gnda#4	gnda#5	1.653695	$MET1	$X=0.285 $Y=6.8355
+Rf19	gnda#5	gnda#6	1.101824	$MET1	$X=0.285 $Y=11.423
+Rf20	gnda#6	gnda#7	1.143331	$MET1	$X=5.525 $Y=11.333
+Rf21	gnda#7	gnda#8	1.651289	$MET1	$X=5.525 $Y=6.6645
+Rf22	gnda#8	gnda#9	1.029459	$MET1	$X=5.525 $Y=1.2045
+Rf23	gnda#9	gnda#1	0.087013	$MET1	$X=4.905 $Y=-0.825
+Rf24	gnda#2	gnda#3	0.833333	$MET1	$X=2.9025 $Y=-0.825
+Rf25	gnda#2	gnda#4	0.441176	$MET1	$X=0.285 $Y=3.4
+Rf26	gnda#2	gnda#5	0.833333	$MET1	$X=0.285 $Y=10.2725
+Rf27	gnda#2	gnda#6	0.833333	$MET1	$X=2.9075 $Y=12.39
+Rf28	gnda#2	gnda#7	0.750000	$MET1	$X=5.525 $Y=10.095
+Rf29	gnda#2	gnda#8	0.441176	$MET1	$X=5.525 $Y=3.2325
+Rg1	net2	net2#2	12.508782	$POLY1	$X=2.975 $Y=2.2125
+Rg2	net1	net1#2	17.577681	$POLY1	$X=2.9325 $Y=6.3255
+Rg3	net1#2	net1#3	17.742516	$POLY1	$X=2.9325 $Y=4.99
+Rg4	net3	net3#2	11.817993	$POLY1	$X=2.99 $Y=10.895
+*
+*       CAP/DIODE CARDS
+*
+*
+DD0_unmatched	gnda#2	net2#4	p_dnw	1.7572e-11	1.684e-05 
++  perimeter=1.684e-05  model=dnw
+DD1_unmatched	gnda#2	net3#4	p_dnw	1.7572e-11	1.684e-05 
++  perimeter=1.684e-05  model=dnw
+*
+*
+*       CAPACITOR CARDS
+*
+*
+C1	Vin#1	net3#4	1.3745e-17	$X=1.7625 $Y=10.0625
+C2	net2#7	net2#4	9.3618e-18	$X=4.135 $Y=1.4355
+C3	net1#6	gnda#2	5.96613e-17	$X=1.6495 $Y=4.1585
+C4	net1#5	net1#2	3.87906e-17	$X=2.083 $Y=5.6805
+C5	Vbot	gnda#2	1.13726e-16	$X=1.6345 $Y=0.178
+C6	Vbot	net2#4	7.64148e-18	$X=1.659 $Y=0.2075
+C7	net1#4	net3#4	1.53036e-17	$X=1.7615 $Y=7.2505
+C8	gnda#2	Vbot#1	4.93704e-17	$X=1.6495 $Y=1.1965
+C9	Vin	gnda#2	1.15027e-16	$X=1.6345 $Y=11.324
+C10	Vin	net3#6	1.014e-18	$X=2.09 $Y=11.099
+C11	gnda#1	net2#7	3.38519e-17	$X=4.393 $Y=0.497
+C12	net1#5	gnda#2	1.06713e-16	$X=1.6345 $Y=5.6925
+C13	Vin#1	net3#6	2.28881e-17	$X=2.82 $Y=10.113
+C14	net1#6	net2#4	1.57618e-17	$X=1.765 $Y=4.073
+C15	Vbot#1	net2#4	1.24567e-17	$X=1.758 $Y=1.273
+C16	net1#4	net3#3	1.69622e-17	$X=2.931 $Y=7.2715
+C17	gnda#2	net3#2	5.80331e-17	$X=2.9895 $Y=10.099
+C18	net3#2	net3#4	2.22463e-16	$X=3.096 $Y=9.88
+C19	net2#2	net1#3	6.74448e-17	$X=2.876 $Y=2.9765
+C20	net1#2	net1#3	8.07358e-18	$X=2.9305 $Y=5.238
+C21	net3#6	net3#2	6.37295e-17	$X=3.84 $Y=10.0825
+C22	net1#6	net2#3	1.69622e-17	$X=2.9475 $Y=4.044
+C23	net1#3	gnda#2	4.74269e-17	$X=2.932 $Y=4.1465
+C24	net1#3	net2#4	2.20579e-16	$X=3.0505 $Y=3.915
+C25	Vin#1	net3#2	5.09582e-17	$X=1.98 $Y=10.134
+C26	gnda#1	gnda#2	2.99179e-16	$X=4.732 $Y=-0.7625
+C27	net1#2	net2#2	3.46128e-18	$X=2.8915 $Y=4.026
+C28	Vbot#1	net2#7	1.69622e-17	$X=2.9075 $Y=1.2825
+C29	gnda#2	net2#2	2.13303e-17	$X=2.857 $Y=2.5775
+C30	net2#3	net1#3	5.21796e-17	$X=3.872 $Y=3.986
+C31	net1#2	gnda#2	1.74218e-16	$X=2.9305 $Y=5.6585
+C32	net2#2	net2#4	1.37284e-16	$X=2.9065 $Y=2.5815
+C33	net1#6	net1#3	5.56282e-17	$X=1.965 $Y=4.1555
+C34	net1#2	net2#4	3.66802e-18	$X=2.981 $Y=5.4605
+C35	net3#4	gnda#2	5.19589e-17	$X=3.693 $Y=8.655
+C36	net2#4	gnda#2	5.38489e-17	$X=3.703 $Y=2.651
+C37	net1#5	net1#3	9.90029e-18	$X=1.854 $Y=5.4305
+C38	net3#6	gnda#2	6.78003e-17	$X=4.1595 $Y=10.076
+C39	net3#3	gnda#2	4.90682e-17	$X=4.1595 $Y=7.37
+C40	net3#6	net3#4	2.52984e-17	$X=4.13 $Y=9.987
+C41	net2#3	gnda#2	4.91627e-17	$X=4.1595 $Y=3.9375
+C42	net3#3	net3#4	1.19335e-17	$X=4.1345 $Y=7.438
+C43	net2#7	gnda#2	3.15156e-17	$X=4.1595 $Y=1.3685
+C44	Vin#1	gnda#2	5.49296e-17	$X=1.6495 $Y=10.145
+C45	net2#3	net2#4	1.2097e-17	$X=4.135 $Y=3.869
+C46	gnda#2	net1#4	5.35253e-17	$X=1.6495 $Y=7.1685
+C47	net2	gnda#2	7.87793e-17	$X=2.9745 $Y=1.3875
+C48	net1	net3#4	2.43495e-16	$X=3.049 $Y=7.395
+C49	net2	net2#4	1.61187e-16	$X=3.0855 $Y=1.5805
+C50	net3#2	net3	6.77493e-17	$X=3.262 $Y=10.898
+C51	net1#4	net1	5.47351e-17	$X=1.959 $Y=7.168
+C52	net2	net1#3	1.1065e-17	$X=2.953 $Y=2.7595
+C53	Vbot#1	net2	5.21796e-17	$X=1.962 $Y=1.2415
+C54	net3	gnda#2	3.02876e-16	$X=3.3705 $Y=11.214
+C55	Vin	net3	4.20837e-17	$X=1.934 $Y=11.3055
+C56	net1	net3#2	3.61151e-17	$X=2.961 $Y=8.647
+C57	Vin#1	net3	1.00898e-18	$X=2.4285 $Y=10.6295
+C58	net3	net3#4	1.90985e-17	$X=3.3915 $Y=11.045
+C59	net3#3	net1	5.21796e-17	$X=3.8725 $Y=7.322
+C60	gnda#1	net2	1.64862e-17	$X=4.1905 $Y=-0.1005
+C61	gnda	gnda#2	6.17018e-17	$X=4.732 $Y=-0.357
+C62	net1#2	net1	9.36682e-18	$X=2.9305 $Y=6.077
+C63	gnda	gnda#1	3.4392e-17	$X=4.732 $Y=-0.391
+C64	net2	net2#2	4.43756e-17	$X=2.887 $Y=2.272
+C65	net2#7	net2	5.2288e-17	$X=3.8805 $Y=1.3725
+C66	net1	gnda#2	4.69542e-17	$X=2.932 $Y=7.1645
+C67	net1#3	net1	1.09942e-17	$X=2.932 $Y=5.656
+C68	net1#5	net1	1.21899e-17	$X=1.854 $Y=5.9415
+C69	net3	net3#6	9.20282e-18	$X=3.7755 $Y=10.6295
+C70	net3#4	gnda	6.84671e-19	$X=4.724 $Y=-0.292
+C71	net2#4	gnda	4.4478e-19	$X=4.7245 $Y=-0.3355
+C72	net3#6	gnda	7.49428e-20	$X=4.6755 $Y=0.664
+C73	net3#3	gnda	7.49428e-20	$X=4.6655 $Y=0.535
+C74	net2#3	gnda	7.49428e-20	$X=4.6655 $Y=0.138
+C75	net2#7	gnda	7.49428e-20	$X=4.6655 $Y=-0.1575
+C76	Vin#1	gnda	8.44495e-18	$X=4.3915 $Y=0.802
+C77	net1#4	gnda	8.49352e-18	$X=4.389 $Y=0.4795
+C78	net1#6	gnda	8.92063e-18	$X=4.397 $Y=0.1325
+C79	Vbot#1	gnda	8.92063e-18	$X=4.3765 $Y=-0.178
+C80	net1#5	gnda	1.12945e-18	$X=4.225 $Y=0.6315
+*
+*
+.ENDS Pseudo_4_b_b_pel
+*

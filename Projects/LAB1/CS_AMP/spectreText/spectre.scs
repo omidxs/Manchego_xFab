@@ -1,0 +1,8 @@
+// "spectre" description for "LAB1", "CS_AMP", "spectreText" 
+
+
+simulator lang=spectre
+
+subckt CS_AMP
+
+ends CS_AMP

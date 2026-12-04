@@ -1,0 +1,15 @@
+# XXXX: Net Cross Reference (nxf) (File format 1)
+# XXXX: Layout Primary Pseudo_4_b_b_pel
+# XXXX: End of header.
+% MP 4 MP 4 
+0 D 0 D
+0 G 0 G
+0 S 0 S
+0 B 0 B
+% Pseudo_4_b_b_pel 3 Pseudo_4_b_b_pel 3 
+0 1 0 net2
+0 2 0 net3
+0 5 0 net1
+0 Vbot 0 Vbot
+0 Vin 0 Vin
+0 gnda 0 gnda

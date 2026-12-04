@@ -1,0 +1,14 @@
+( ( nil
+  version "2.1"
+  mapType "incremental"
+  blockName "Pseudo_2_b_b_pe"
+  repList "auCdl schematic cmos_sch"
+  stopList "auCdl"
+  hierDelim "."
+  netlistDir "/home/hrahimi/Desktop/Projects/PvsLVS/Pseudo_2_b_b_pe/"
+ )
+( model
+( "Resistor_test_bulk/Pseudo_2_b_b_pe/schematic" "Pseudo_2_b_b_pe" )
+ )
+( "Pseudo_2_b_b_pe" "ihnl/cds0/map" )
+ )

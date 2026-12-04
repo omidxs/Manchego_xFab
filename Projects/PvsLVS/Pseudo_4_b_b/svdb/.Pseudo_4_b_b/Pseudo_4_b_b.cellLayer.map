@@ -1,0 +1,4 @@
+pel_CDNS_786352331850 pel,pdiff,bulk,p1trm,cont,m1trm,nwtrm NULL
+P1_C_CDNS_786352331850 p1trm,cont,m1trm NULL
+Pseudo_4_b_b pdiff,ptap,bulk,ntap,p1trm,cont,m1trm,nwtrm,p_dnw pel,ndiff
+ND_C_CDNS_786352331851 ndiff,cont,m1trm NULL

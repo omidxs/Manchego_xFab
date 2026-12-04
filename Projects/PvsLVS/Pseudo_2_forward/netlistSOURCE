@@ -1,0 +1,9 @@
+** Schematic Netlist, pvs precompare
+** 
+
+.subckt Pseudo_2_forward Vbot Vin gnda 
+MMM7 net15 net15 Vin Vin PE W=2e-06 L=3.5e-07 m=1 AD=9.6e-13 AS=9.6e-13 PD=4.96e-06 PS=4.96e-06 
+MMM6 Vbot Vbot net15 net15 PE W=2e-06 L=3.5e-07 m=1 AD=9.6e-13 AS=9.6e-13 PD=4.96e-06 PS=4.96e-06 
+.ends
+
+

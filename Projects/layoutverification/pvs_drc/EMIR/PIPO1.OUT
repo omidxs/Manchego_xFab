@@ -1,0 +1,78 @@
+Virtuoso Framework License (111) was checked out successfully. Total checkout time was 0.02s.
+********************************************************************************
+Product   : Virtuoso(R) XStream Out
+Program   : @(#)$CDS: strmout version 6.1.8-64b 09/03/2024 18:58 (sjfhw317) $
+          : sub-version  IC6.1.8-64b.500.36 
+Started at: 26-Feb-2026  07:28:34
+User Name : hrahimi
+Host Name : fil3601vt25_hrahimi
+Directory : /home/hrahimi/Desktop/Projects
+CADENCE Design Systems, Inc.
+********************************************************************************
+Info: Cellview Rev Num:99,  Tech Rev Num:59
+
+INFO (XSTRM-217): Reading the layer map file, /home/hrahimi/Desktop/Projects/.xkit/setup/xh018/cadence/PDK/TECH_XH018_1143/strmInOut.layertable
+INFO (XSTRM-217): Reading the object map file, /home/hrahimi/Desktop/Projects/.xkit/setup/xh018/cadence/PDK/TECH_XH018_1143/strmOutObjects.map
+INFO (XSTRM-162): You have not used the '-viaMap' option. If the OpenAccess design has native oaVia instances, use the '-viaMap' option for preserving oaVia instances in a XStream Out - XStream In round trip. Using the '-viaMap' option improves performance and VM usage of applications using the Streamed-In design.
+
+Summary of Options :
+library                                 Tutorial_Flow
+strmFile                                /home/hrahimi/Desktop/Projects/layoutverification/pvs_drc/EMIR/EMIR.gds
+topCell                                 EMIR
+view                                    layout
+runDir                                  /home/hrahimi/Desktop/Projects/layoutverification/pvs_drc/EMIR
+logFile                                 /home/hrahimi/Desktop/Projects/layoutverification/pvs_drc/EMIR/PIPO1.LOG
+techLib                                 TECH_XH018
+hierDepth                               32
+maxVertices                             2048
+layerMap                                /home/hrahimi/Desktop/Projects/.xkit/setup/xh018/cadence/PDK/TECH_XH018_1143/strmInOut.layertable
+objectMap                                /home/hrahimi/Desktop/Projects/.xkit/setup/xh018/cadence/PDK/TECH_XH018_1143/strmOutObjects.map
+userSkillFile                           /home/hrahimi/Desktop/Projects/layoutverification/pvs_drc/EMIR/strmout.il
+labelDepth                              32
+case                                    Preserve
+convertDot                              node
+convertPin                              geometryAndText
+
+** Info: PDK loadpath is "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/PDK/IC61/v10_0_3"
+Loading XfSktTools.cxt
+Loading XfMenu.cxt
+Loading XfTechXh018.cxt
+Loading XfPcellCore.cxt
+function ansiSpicePrintProperties_subcircuit redefined
+Loading XfSkillExt.cxt
+Initializing library.
+Finished Initializing Library .
+    Generic PcellKit: 'production' loaded.
+    Generic Pcell Skill Tools: 'production' loaded.
+Loading Circuit Prospector Setup (XfCircuitProspSetup.il)
+INFO (XSTRM-223): 1. Translating cellView PRIMLIB/rpp1k1_3/layout as STRUCTURE rpp1k1_3_CDNS_772090914080.
+INFO (XSTRM-223): 2. Translating cellView Tutorial_Flow/EMIR/layout as STRUCTURE EMIR.
+WARNING (XSTRM-35): The objects in the layer-purpose pair 'POLY1:pin' are ignored. This is because the layer-purpose pair used in the design is not specified in the layer map file. Specify the layer-purpose pair in the layer map file and try again.
+
+Summary of Objects Translated:
+	Scalar Instances:                       3
+	Array Instances:                        0
+	Polygons:                               0
+	Paths:                                  0
+	Rectangles:                             21
+	Lines:                                  0
+	Arcs:                                   0
+	Donuts:                                 0
+	Dots:                                   0
+	Ellipses:                               0
+	Boundaries:                             1
+	Area Blockages:                         0
+	Layer Blockages:                        0
+	Area Halos:                             0
+	Markers:                                0
+	Rows:                                   0
+	Standard Vias                           0
+	Custom Vias:                            0
+	CdsGen Vias:                            0
+	Pathsegs:                               12
+	Text:                                   2
+	TextDisplay:                            2
+	Cells:                                  2
+
+Elapsed Time: 0.4s   User Time: 0.2s   CPU Time: 0.1s   Peak VM: 15000KB
+INFO (XSTRM-234): Translation completed. '0' error(s) and '1' warning(s) found.

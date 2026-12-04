@@ -1,0 +1,9 @@
+// VerilogA for Verilog, DAC_Prac, veriloga
+
+`include "constants.vams"
+`include "disciplines.vams"
+
+module DAC_Prac;
+
+
+endmodule

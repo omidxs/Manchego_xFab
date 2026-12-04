@@ -1,0 +1,105 @@
+;NMOS1_Final
+;VDS1= 500m	
+;IDS1= 1.1m	
+;L1= 400n
+;NF1= 30
+;W1=10u	
+
+;NMOS1_new
+VDS1= 600m	
+IDS1= 0.5m	
+L1= 600n
+NF1= 30
+W1=10u
+
+;NMOS1_new
+VDS1= 600m	
+IDS1= 1u	
+L1= 1u
+NF1= 20
+W1=10u
+
+;NMOS1_OTA
+VDS1= 600m	
+IDS1= 1u	
+L1= 1u
+NF1= 20
+W1=10u
+
+;NMOS1_course
+VDS1= 500m	
+IDS1= 10u	
+L1= 0.18u
+NF1= 4
+W1=8u
+
+;NMOS1_lab2_noise_opti
+VDS1= 900m	
+IDS1= 100u	
+L1= 1u
+NF1= 10
+W1=8u
+
+;NMOS1_lab3
+VDS1= 900m	
+IDS1= 10u	
+L1= 1u
+NF1= 10
+W1=8u
+
+;VDS1= 412m
+;IDS1= 1m	
+;L1= 1u
+;NF1= 30
+;W1=10u
+
+	
+;PMOS1
+VDSP1= 800m	
+IDSP1= 1.3m	
+LP1= 250n	
+NFP1= 20
+WP1= 10u	
+
+;PMOS1_new
+VDSP1= 800m	
+IDSP1= 10u	
+LP1= 500n	
+NFP1= 20
+WP1= 10u	
+
+;PMOS1_course
+VDSP1= 600m	
+IDSP1= 15u	
+LP1= 250n	
+NFP1= 20
+WP1= 10u	
+
+;PMOS1_lab3
+VDSP1= 900m	
+IDSP1= 10u	
+LP1= 250n	
+NFP1= 10
+WP1= 8u	
+
+;PMOS1
+;VDSP1= 800m
+;IDSP1= 1u	
+;LP1= 1u	
+;NFP1= 20
+;WP1= 10u	
+
+
+
+
+;VDSP1= 325m
+;IDSP1= 1.1m	
+;LP1= 2u	
+;NFP1= 100
+;WP1= 20u	
+
+;VDSP1= 660m
+;IDSP1= 18u
+;LP1= 1u	
+;NFP1= 10
+;WP1= 5u	

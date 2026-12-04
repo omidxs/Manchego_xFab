@@ -1,0 +1,15 @@
+
+Device    Param    Noise Contribution    % Of Total
+
+/R0       rn       0.00128769            51.63     
+/M0/m1    id       0.00114917            41.12     
+/R1       rn       0.000407203           5.16      
+/M0/m1    fn       0.000258639           2.08      
+/M0/m1    rs       1.08026e-05           0.00      
+/M0/m1    rd       6.15551e-08           0.00      
+
+Integrated Noise Summary (in V) Sorted By Noise Contributors
+Total Summarized Noise = 0.00179208
+Total Input Referred Noise = 1.79164e-09
+The above noise summary info is for noise-noise data
+

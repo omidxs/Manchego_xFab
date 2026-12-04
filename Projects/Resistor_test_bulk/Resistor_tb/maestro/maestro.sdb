@@ -1,0 +1,1499 @@
+<?xml version="1.0"?>
+<setupdb version="6">maestro
+	<active>Active Setup
+		<jobcontrolmode>LSCS</jobcontrolmode>
+		<corners>
+			<corner enabled="1">_default</corner>
+		</corners>
+		<sharedvarinfo></sharedvarinfo>
+		<extensions>
+			<extension>Parasitics
+				<callback>_parSetupDBExtensionCB</callback>
+				<iconvalue></iconvalue>
+				<icontype></icontype>
+			</extension>
+		</extensions>
+		<currentmode>Single Run, Sweeps and Corners</currentmode>
+		<overwritehistory>0</overwritehistory>
+		<tests>
+			<test enabled="1">Resistor_test_bulk_Resistor_tb_1
+				<tool>ADE</tool>
+				<tooloptions>
+					<option>cell
+						<value>Resistor_tb</value>
+					</option>
+					<option>lib
+						<value>Resistor_test_bulk</value>
+					</option>
+					<option>sim
+						<value>spectre</value>
+					</option>
+					<option>view
+						<value>config</value>
+					</option>
+					<option>path
+						<value>$AXL_SETUPDB_DIR</value>
+					</option>
+					<option>state
+						<value>active</value>
+					</option>
+				</tooloptions>
+				<vars>
+					<var>Vdc
+						<value>1</value>
+					</var>
+				</vars>
+				<outputs>
+					<output>pv("I2.D2_unmatched.rs" "i" ?result "dcOpInfo")
+						<evalType>point</evalType>
+					</output>
+					<output>pv("I2.D1_unmatched.rs" "i" ?result "dcOpInfo")
+						<evalType>point</evalType>
+					</output>
+					<output>pv("I2.D3_unmatched.rs" "i" ?result "dcOpInfo")
+						<evalType>point</evalType>
+					</output>
+					<output>pv("I2.D2_unmatched.rs" "res" ?result "dcOpInfo")
+						<evalType>point</evalType>
+					</output>
+					<output>pv("I2.D1_unmatched.rs" "res" ?result "dcOpInfo")
+						<evalType>point</evalType>
+					</output>
+					<output>pv("I2.D3_unmatched.rs" "res" ?result "dcOpInfo")
+						<evalType>point</evalType>
+					</output>
+					<output>pv("I2.D0_unmatched.rs" "res" ?result "dcOpInfo")
+						<evalType>point</evalType>
+					</output>
+					<output>((VS("/vin") - VS("/Vbot")) / IS("/V0/MINUS"))
+						<evalType>point</evalType>
+					</output>
+				</outputs>
+			</test>
+		</tests>
+		<disabledtests></disabledtests>
+		<checksasserts netlist="0">
+			<test netlist="0" netlistscope="all">Resistor_test_bulk_Resistor_tb_1</test>
+		</checksasserts>
+		<plottingoptions>
+			<plottingoption>waveformtemplate
+				<value>(None)</value>
+			</plottingoption>
+			<plottingoption>plottingmode
+				<value>Append</value>
+			</plottingoption>
+			<plottingoption>plottype
+				<value>None</value>
+			</plottingoption>
+			<plottingoption>usewaveformtemplate
+				<value>no</value>
+			</plottingoption>
+			<plottingoption>useMaestroPlottingTemplate
+				<value>yes</value>
+			</plottingoption>
+			<plottingoption>allplottingtemplates
+				<value></value>
+			</plottingoption>
+			<plottingoption>defaultplottingtemplate
+				<value></value>
+			</plottingoption>
+			<plottingoption>distributedplot_enabled
+				<value>no</value>
+			</plottingoption>
+		</plottingoptions>
+		<exploreroptions>
+			<exploreroption>waveformtemplate
+				<value>(None)</value>
+			</exploreroption>
+		</exploreroptions>
+		<incrementalsimulationoptions>
+			<incrementalSimulation>0</incrementalSimulation>
+		</incrementalsimulationoptions>
+		<overwritehistoryname>Interactive.0</overwritehistoryname>
+		<allcornersenabled>0</allcornersenabled>
+	</active>
+	<history>History
+		<historyentry assemblerOrExplorer="assembler" roOrView="view" runningOrFinished="finished">Interactive.20
+			<checkpoint>
+				<jobcontrolmode>LSCS</jobcontrolmode>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<sharedvarinfo></sharedvarinfo>
+				<extensions>
+					<extension>Parasitics
+						<callback>_parSetupDBExtensionCB</callback>
+						<iconvalue></iconvalue>
+						<icontype></icontype>
+					</extension>
+				</extensions>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<tests>
+					<test enabled="1">Resistor_test_bulk_Resistor_tb_1
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>Resistor_tb</value>
+							</option>
+							<option>lib
+								<value>Resistor_test_bulk</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>config</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>Interactive.20</value>
+							</option>
+						</tooloptions>
+						<vars>
+							<var>Vdc
+								<value>1</value>
+							</var>
+						</vars>
+						<outputs>
+							<output>pv("I2.D2_unmatched.rs" "i" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>pv("I2.D1_unmatched.rs" "i" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>pv("I2.D3_unmatched.rs" "i" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>pv("I2.D2_unmatched.rs" "res" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>pv("I2.D1_unmatched.rs" "res" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>pv("I2.D3_unmatched.rs" "res" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>pv("I2.D0_unmatched.rs" "res" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>((VS("/vin") - VS("/Vbot")) / IS("/V0/MINUS"))
+								<evalType>point</evalType>
+							</output>
+						</outputs>
+					</test>
+				</tests>
+				<disabledtests></disabledtests>
+				<checksasserts netlist="0">
+					<test netlist="0" netlistscope="all">Resistor_test_bulk_Resistor_tb_1</test>
+				</checksasserts>
+				<plottingoptions>
+					<plottingoption>waveformtemplate
+						<value>(None)</value>
+					</plottingoption>
+					<plottingoption>plottingmode
+						<value>Replace</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<exploreroptions>
+					<exploreroption>waveformtemplate
+						<value>(None)</value>
+					</exploreroption>
+				</exploreroptions>
+				<incrementalsimulationoptions>
+					<incrementalSimulation>0</incrementalSimulation>
+				</incrementalsimulationoptions>
+				<overwritehistoryname>Interactive.0</overwritehistoryname>
+				<allcornersenabled>0</allcornersenabled>
+				<sortVariableValues>0</sortVariableValues>
+				<waveglobalsetups>
+					<waveglobals>
+						<waveglobal>algorithm
+							<value>Asymmetrical</value>
+						</waveglobal>
+					</waveglobals>
+				</waveglobalsetups>
+			</checkpoint>
+			<timestamp>Aug 12 12:47:56 2026</timestamp>
+			<uuid>{f1307b8f-e7e8-49c9-9b50-e873ef9c93ac}</uuid>
+			<resultsname>/home/hrahimi/Desktop/Projects/Resistor_test_bulk/Resistor_tb/maestro/results/maestro/Interactive.20.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/Interactive.20.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/fil3601vt25_hrahimi_hrahimi_124756568</localpsfdir>
+			<psfdir>/home/hrahimi/Desktop/Projects/Sim/Resistor_test_bulk/Resistor_tb/maestro/results/maestro/Interactive.20</psfdir>
+			<simdir>$AXL_PROJECT_DIR/Resistor_test_bulk/Resistor_tb/maestro/results/maestro/Interactive.20</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<loggingdatabasedir>/home/hrahimi/Desktop/Projects/Resistor_test_bulk/Resistor_tb/maestro/results/maestro</loggingdatabasedir>
+			<runlog>/home/hrahimi/Desktop/Projects/Resistor_test_bulk/Resistor_tb/maestro/results/maestro/Interactive.20.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/Interactive.20.log</runlogfile>
+			<schematicpoint></schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="assembler" roOrView="view" runningOrFinished="finished">Interactive.21
+			<checkpoint>
+				<jobcontrolmode>LSCS</jobcontrolmode>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<sharedvarinfo></sharedvarinfo>
+				<extensions>
+					<extension>Parasitics
+						<callback>_parSetupDBExtensionCB</callback>
+						<iconvalue></iconvalue>
+						<icontype></icontype>
+					</extension>
+				</extensions>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<tests>
+					<test enabled="1">Resistor_test_bulk_Resistor_tb_1
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>Resistor_tb</value>
+							</option>
+							<option>lib
+								<value>Resistor_test_bulk</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>config</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>Interactive.21</value>
+							</option>
+						</tooloptions>
+						<vars>
+							<var>Vdc
+								<value>1</value>
+							</var>
+						</vars>
+						<outputs>
+							<output>pv("I2.D2_unmatched.rs" "i" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>pv("I2.D1_unmatched.rs" "i" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>pv("I2.D3_unmatched.rs" "i" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>pv("I2.D2_unmatched.rs" "res" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>pv("I2.D1_unmatched.rs" "res" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>pv("I2.D3_unmatched.rs" "res" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>pv("I2.D0_unmatched.rs" "res" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>((VS("/vin") - VS("/Vbot")) / IS("/V0/MINUS"))
+								<evalType>point</evalType>
+							</output>
+						</outputs>
+					</test>
+				</tests>
+				<disabledtests></disabledtests>
+				<checksasserts netlist="0">
+					<test netlist="0" netlistscope="all">Resistor_test_bulk_Resistor_tb_1</test>
+				</checksasserts>
+				<plottingoptions>
+					<plottingoption>waveformtemplate
+						<value>(None)</value>
+					</plottingoption>
+					<plottingoption>plottingmode
+						<value>Append</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<exploreroptions>
+					<exploreroption>waveformtemplate
+						<value>(None)</value>
+					</exploreroption>
+				</exploreroptions>
+				<incrementalsimulationoptions>
+					<incrementalSimulation>0</incrementalSimulation>
+				</incrementalsimulationoptions>
+				<overwritehistoryname>Interactive.0</overwritehistoryname>
+				<allcornersenabled>0</allcornersenabled>
+				<sortVariableValues>0</sortVariableValues>
+				<waveglobalsetups>
+					<waveglobals>
+						<waveglobal>algorithm
+							<value>Asymmetrical</value>
+						</waveglobal>
+					</waveglobals>
+				</waveglobalsetups>
+			</checkpoint>
+			<timestamp>Aug 12 12:48:36 2026</timestamp>
+			<uuid>{9d128938-68b1-4468-bd35-a2533224751c}</uuid>
+			<resultsname>/home/hrahimi/Desktop/Projects/Resistor_test_bulk/Resistor_tb/maestro/results/maestro/Interactive.21.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/Interactive.21.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/fil3601vt25_hrahimi_hrahimi_124836538</localpsfdir>
+			<psfdir>/home/hrahimi/Desktop/Projects/Sim/Resistor_test_bulk/Resistor_tb/maestro/results/maestro/Interactive.21</psfdir>
+			<simdir>$AXL_PROJECT_DIR/Resistor_test_bulk/Resistor_tb/maestro/results/maestro/Interactive.21</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<loggingdatabasedir>/home/hrahimi/Desktop/Projects/Resistor_test_bulk/Resistor_tb/maestro/results/maestro</loggingdatabasedir>
+			<runlog>/home/hrahimi/Desktop/Projects/Resistor_test_bulk/Resistor_tb/maestro/results/maestro/Interactive.21.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/Interactive.21.log</runlogfile>
+			<schematicpoint></schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="assembler" roOrView="view" runningOrFinished="finished">Interactive.22
+			<checkpoint>
+				<jobcontrolmode>LSCS</jobcontrolmode>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<sharedvarinfo></sharedvarinfo>
+				<extensions>
+					<extension>Parasitics
+						<callback>_parSetupDBExtensionCB</callback>
+						<iconvalue></iconvalue>
+						<icontype></icontype>
+					</extension>
+				</extensions>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<tests>
+					<test enabled="1">Resistor_test_bulk_Resistor_tb_1
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>Resistor_tb</value>
+							</option>
+							<option>lib
+								<value>Resistor_test_bulk</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>config</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>Interactive.22</value>
+							</option>
+						</tooloptions>
+						<vars>
+							<var>Vdc
+								<value>1</value>
+							</var>
+						</vars>
+						<outputs>
+							<output>pv("I2.D2_unmatched.rs" "i" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>pv("I2.D1_unmatched.rs" "i" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>pv("I2.D3_unmatched.rs" "i" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>pv("I2.D2_unmatched.rs" "res" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>pv("I2.D1_unmatched.rs" "res" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>pv("I2.D3_unmatched.rs" "res" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>pv("I2.D0_unmatched.rs" "res" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>((VS("/vin") - VS("/Vbot")) / IS("/V0/MINUS"))
+								<evalType>point</evalType>
+							</output>
+						</outputs>
+					</test>
+				</tests>
+				<disabledtests></disabledtests>
+				<checksasserts netlist="0">
+					<test netlist="0" netlistscope="all">Resistor_test_bulk_Resistor_tb_1</test>
+				</checksasserts>
+				<plottingoptions>
+					<plottingoption>waveformtemplate
+						<value>(None)</value>
+					</plottingoption>
+					<plottingoption>plottingmode
+						<value>Append</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<exploreroptions>
+					<exploreroption>waveformtemplate
+						<value>(None)</value>
+					</exploreroption>
+				</exploreroptions>
+				<incrementalsimulationoptions>
+					<incrementalSimulation>0</incrementalSimulation>
+				</incrementalsimulationoptions>
+				<overwritehistoryname>Interactive.0</overwritehistoryname>
+				<allcornersenabled>0</allcornersenabled>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Aug 12 12:51:15 2026</timestamp>
+			<uuid>{0a52daed-c95d-4625-8747-20a1a21ab37f}</uuid>
+			<resultsname>/home/hrahimi/Desktop/Projects/Resistor_test_bulk/Resistor_tb/maestro/results/maestro/Interactive.22.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/Interactive.22.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/fil3601vt25_hrahimi_hrahimi_125115140</localpsfdir>
+			<psfdir>/home/hrahimi/Desktop/Projects/Sim/Resistor_test_bulk/Resistor_tb/maestro/results/maestro/Interactive.22</psfdir>
+			<simdir>$AXL_PROJECT_DIR/Resistor_test_bulk/Resistor_tb/maestro/results/maestro/Interactive.22</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<loggingdatabasedir>/home/hrahimi/Desktop/Projects/Resistor_test_bulk/Resistor_tb/maestro/results/maestro</loggingdatabasedir>
+			<runlog>/home/hrahimi/Desktop/Projects/Resistor_test_bulk/Resistor_tb/maestro/results/maestro/Interactive.22.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/Interactive.22.log</runlogfile>
+			<schematicpoint></schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="assembler" roOrView="view" runningOrFinished="finished">Interactive.23
+			<checkpoint>
+				<jobcontrolmode>LSCS</jobcontrolmode>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<sharedvarinfo></sharedvarinfo>
+				<extensions>
+					<extension>Parasitics
+						<callback>_parSetupDBExtensionCB</callback>
+						<iconvalue></iconvalue>
+						<icontype></icontype>
+					</extension>
+				</extensions>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<tests>
+					<test enabled="1">Resistor_test_bulk_Resistor_tb_1
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>Resistor_tb</value>
+							</option>
+							<option>lib
+								<value>Resistor_test_bulk</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>config</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>Interactive.23</value>
+							</option>
+						</tooloptions>
+						<vars>
+							<var>Vdc
+								<value>1</value>
+							</var>
+						</vars>
+						<outputs>
+							<output>pv("I2.D2_unmatched.rs" "i" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>pv("I2.D1_unmatched.rs" "i" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>pv("I2.D3_unmatched.rs" "i" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>pv("I2.D2_unmatched.rs" "res" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>pv("I2.D1_unmatched.rs" "res" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>pv("I2.D3_unmatched.rs" "res" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>pv("I2.D0_unmatched.rs" "res" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>((VS("/vin") - VS("/Vbot")) / IS("/V0/MINUS"))
+								<evalType>point</evalType>
+							</output>
+						</outputs>
+					</test>
+				</tests>
+				<disabledtests></disabledtests>
+				<checksasserts netlist="0">
+					<test netlist="0" netlistscope="all">Resistor_test_bulk_Resistor_tb_1</test>
+				</checksasserts>
+				<plottingoptions>
+					<plottingoption>waveformtemplate
+						<value>(None)</value>
+					</plottingoption>
+					<plottingoption>plottingmode
+						<value>Append</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<exploreroptions>
+					<exploreroption>waveformtemplate
+						<value>(None)</value>
+					</exploreroption>
+				</exploreroptions>
+				<incrementalsimulationoptions>
+					<incrementalSimulation>0</incrementalSimulation>
+				</incrementalsimulationoptions>
+				<overwritehistoryname>Interactive.0</overwritehistoryname>
+				<allcornersenabled>0</allcornersenabled>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Aug 12 12:51:59 2026</timestamp>
+			<uuid>{e78e122a-6505-4dc0-b8d5-30c1650dbeb7}</uuid>
+			<resultsname>/home/hrahimi/Desktop/Projects/Resistor_test_bulk/Resistor_tb/maestro/results/maestro/Interactive.23.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/Interactive.23.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/fil3601vt25_hrahimi_hrahimi_125159674</localpsfdir>
+			<psfdir>/home/hrahimi/Desktop/Projects/Sim/Resistor_test_bulk/Resistor_tb/maestro/results/maestro/Interactive.23</psfdir>
+			<simdir>$AXL_PROJECT_DIR/Resistor_test_bulk/Resistor_tb/maestro/results/maestro/Interactive.23</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<loggingdatabasedir>/home/hrahimi/Desktop/Projects/Resistor_test_bulk/Resistor_tb/maestro/results/maestro</loggingdatabasedir>
+			<runlog>/home/hrahimi/Desktop/Projects/Resistor_test_bulk/Resistor_tb/maestro/results/maestro/Interactive.23.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/Interactive.23.log</runlogfile>
+			<schematicpoint></schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="assembler" roOrView="view" runningOrFinished="finished">Interactive.24
+			<checkpoint>
+				<jobcontrolmode>LSCS</jobcontrolmode>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<sharedvarinfo></sharedvarinfo>
+				<extensions>
+					<extension>Parasitics
+						<callback>_parSetupDBExtensionCB</callback>
+						<iconvalue></iconvalue>
+						<icontype></icontype>
+					</extension>
+				</extensions>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<tests>
+					<test enabled="1">Resistor_test_bulk_Resistor_tb_1
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>Resistor_tb</value>
+							</option>
+							<option>lib
+								<value>Resistor_test_bulk</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>config</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>Interactive.24</value>
+							</option>
+						</tooloptions>
+						<vars>
+							<var>Vdc
+								<value>1</value>
+							</var>
+						</vars>
+						<outputs>
+							<output>pv("I2.D2_unmatched.rs" "i" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>pv("I2.D1_unmatched.rs" "i" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>pv("I2.D3_unmatched.rs" "i" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>pv("I2.D2_unmatched.rs" "res" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>pv("I2.D1_unmatched.rs" "res" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>pv("I2.D3_unmatched.rs" "res" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>pv("I2.D0_unmatched.rs" "res" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>((VS("/vin") - VS("/Vbot")) / IS("/V0/MINUS"))
+								<evalType>point</evalType>
+							</output>
+						</outputs>
+					</test>
+				</tests>
+				<disabledtests></disabledtests>
+				<checksasserts netlist="0">
+					<test netlist="0" netlistscope="all">Resistor_test_bulk_Resistor_tb_1</test>
+				</checksasserts>
+				<plottingoptions>
+					<plottingoption>waveformtemplate
+						<value>(None)</value>
+					</plottingoption>
+					<plottingoption>plottingmode
+						<value>Append</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<exploreroptions>
+					<exploreroption>waveformtemplate
+						<value>(None)</value>
+					</exploreroption>
+				</exploreroptions>
+				<incrementalsimulationoptions>
+					<incrementalSimulation>0</incrementalSimulation>
+				</incrementalsimulationoptions>
+				<overwritehistoryname>Interactive.0</overwritehistoryname>
+				<allcornersenabled>0</allcornersenabled>
+				<sortVariableValues>0</sortVariableValues>
+				<waveglobalsetups>
+					<waveglobals>
+						<waveglobal>algorithm
+							<value>Asymmetrical</value>
+						</waveglobal>
+					</waveglobals>
+				</waveglobalsetups>
+			</checkpoint>
+			<timestamp>Aug 12 12:52:43 2026</timestamp>
+			<uuid>{1e8a6c6a-aeaa-48e6-9c00-e5ca13a652de}</uuid>
+			<resultsname>/home/hrahimi/Desktop/Projects/Resistor_test_bulk/Resistor_tb/maestro/results/maestro/Interactive.24.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/Interactive.24.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/fil3601vt25_hrahimi_hrahimi_125243474</localpsfdir>
+			<psfdir>/home/hrahimi/Desktop/Projects/Sim/Resistor_test_bulk/Resistor_tb/maestro/results/maestro/Interactive.24</psfdir>
+			<simdir>$AXL_PROJECT_DIR/Resistor_test_bulk/Resistor_tb/maestro/results/maestro/Interactive.24</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<loggingdatabasedir>/home/hrahimi/Desktop/Projects/Resistor_test_bulk/Resistor_tb/maestro/results/maestro</loggingdatabasedir>
+			<runlog>/home/hrahimi/Desktop/Projects/Resistor_test_bulk/Resistor_tb/maestro/results/maestro/Interactive.24.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/Interactive.24.log</runlogfile>
+			<schematicpoint></schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="assembler" roOrView="view" runningOrFinished="finished">Interactive.25
+			<checkpoint>
+				<jobcontrolmode>LSCS</jobcontrolmode>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<sharedvarinfo></sharedvarinfo>
+				<extensions>
+					<extension>Parasitics
+						<callback>_parSetupDBExtensionCB</callback>
+						<iconvalue></iconvalue>
+						<icontype></icontype>
+					</extension>
+				</extensions>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<tests>
+					<test enabled="1">Resistor_test_bulk_Resistor_tb_1
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>Resistor_tb</value>
+							</option>
+							<option>lib
+								<value>Resistor_test_bulk</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>config</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>Interactive.25</value>
+							</option>
+						</tooloptions>
+						<vars>
+							<var>Vdc
+								<value>1</value>
+							</var>
+						</vars>
+						<outputs>
+							<output>pv("I2.D2_unmatched.rs" "i" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>pv("I2.D1_unmatched.rs" "i" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>pv("I2.D3_unmatched.rs" "i" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>pv("I2.D2_unmatched.rs" "res" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>pv("I2.D1_unmatched.rs" "res" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>pv("I2.D3_unmatched.rs" "res" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>pv("I2.D0_unmatched.rs" "res" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>((VS("/vin") - VS("/Vbot")) / IS("/V0/MINUS"))
+								<evalType>point</evalType>
+							</output>
+						</outputs>
+					</test>
+				</tests>
+				<disabledtests></disabledtests>
+				<checksasserts netlist="0">
+					<test netlist="0" netlistscope="all">Resistor_test_bulk_Resistor_tb_1</test>
+				</checksasserts>
+				<plottingoptions>
+					<plottingoption>waveformtemplate
+						<value>(None)</value>
+					</plottingoption>
+					<plottingoption>plottingmode
+						<value>Append</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<exploreroptions>
+					<exploreroption>waveformtemplate
+						<value>(None)</value>
+					</exploreroption>
+				</exploreroptions>
+				<incrementalsimulationoptions>
+					<incrementalSimulation>0</incrementalSimulation>
+				</incrementalsimulationoptions>
+				<overwritehistoryname>Interactive.0</overwritehistoryname>
+				<allcornersenabled>0</allcornersenabled>
+				<sortVariableValues>0</sortVariableValues>
+				<waveglobalsetups>
+					<waveglobals>
+						<waveglobal>algorithm
+							<value>Asymmetrical</value>
+						</waveglobal>
+					</waveglobals>
+				</waveglobalsetups>
+			</checkpoint>
+			<timestamp>Aug 12 12:56:04 2026</timestamp>
+			<uuid>{3a9b675b-4ed6-448b-b276-945cb62096dd}</uuid>
+			<resultsname>/home/hrahimi/Desktop/Projects/Resistor_test_bulk/Resistor_tb/maestro/results/maestro/Interactive.25.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/Interactive.25.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/fil3601vt25_hrahimi_hrahimi_125604958</localpsfdir>
+			<psfdir>/home/hrahimi/Desktop/Projects/Sim/Resistor_test_bulk/Resistor_tb/maestro/results/maestro/Interactive.25</psfdir>
+			<simdir>$AXL_PROJECT_DIR/Resistor_test_bulk/Resistor_tb/maestro/results/maestro/Interactive.25</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<loggingdatabasedir>/home/hrahimi/Desktop/Projects/Resistor_test_bulk/Resistor_tb/maestro/results/maestro</loggingdatabasedir>
+			<runlog>/home/hrahimi/Desktop/Projects/Resistor_test_bulk/Resistor_tb/maestro/results/maestro/Interactive.25.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/Interactive.25.log</runlogfile>
+			<schematicpoint></schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="assembler" roOrView="view" runningOrFinished="finished">Interactive.26
+			<checkpoint>
+				<jobcontrolmode>LSCS</jobcontrolmode>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<sharedvarinfo></sharedvarinfo>
+				<extensions>
+					<extension>Parasitics
+						<callback>_parSetupDBExtensionCB</callback>
+						<iconvalue></iconvalue>
+						<icontype></icontype>
+					</extension>
+				</extensions>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<tests>
+					<test enabled="1">Resistor_test_bulk_Resistor_tb_1
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>Resistor_tb</value>
+							</option>
+							<option>lib
+								<value>Resistor_test_bulk</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>config</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>Interactive.26</value>
+							</option>
+						</tooloptions>
+						<vars>
+							<var>Vdc
+								<value>1</value>
+							</var>
+						</vars>
+						<outputs>
+							<output>pv("I2.D2_unmatched.rs" "i" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>pv("I2.D1_unmatched.rs" "i" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>pv("I2.D3_unmatched.rs" "i" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>pv("I2.D2_unmatched.rs" "res" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>pv("I2.D1_unmatched.rs" "res" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>pv("I2.D3_unmatched.rs" "res" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>pv("I2.D0_unmatched.rs" "res" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>((VS("/vin") - VS("/Vbot")) / IS("/V0/MINUS"))
+								<evalType>point</evalType>
+							</output>
+						</outputs>
+					</test>
+				</tests>
+				<disabledtests></disabledtests>
+				<checksasserts netlist="0">
+					<test netlist="0" netlistscope="all">Resistor_test_bulk_Resistor_tb_1</test>
+				</checksasserts>
+				<plottingoptions>
+					<plottingoption>waveformtemplate
+						<value>(None)</value>
+					</plottingoption>
+					<plottingoption>plottingmode
+						<value>Replace</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<exploreroptions>
+					<exploreroption>waveformtemplate
+						<value>(None)</value>
+					</exploreroption>
+				</exploreroptions>
+				<incrementalsimulationoptions>
+					<incrementalSimulation>0</incrementalSimulation>
+				</incrementalsimulationoptions>
+				<overwritehistoryname>Interactive.0</overwritehistoryname>
+				<allcornersenabled>0</allcornersenabled>
+				<sortVariableValues>0</sortVariableValues>
+				<waveglobalsetups>
+					<waveglobals>
+						<waveglobal>algorithm
+							<value>Asymmetrical</value>
+						</waveglobal>
+					</waveglobals>
+				</waveglobalsetups>
+			</checkpoint>
+			<timestamp>Aug 12 12:57:20 2026</timestamp>
+			<uuid>{b5b3a50a-1701-4444-a4d6-64b3da446029}</uuid>
+			<resultsname>/home/hrahimi/Desktop/Projects/Resistor_test_bulk/Resistor_tb/maestro/results/maestro/Interactive.26.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/Interactive.26.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/fil3601vt25_hrahimi_hrahimi_125720889</localpsfdir>
+			<psfdir>/home/hrahimi/Desktop/Projects/Sim/Resistor_test_bulk/Resistor_tb/maestro/results/maestro/Interactive.26</psfdir>
+			<simdir>$AXL_PROJECT_DIR/Resistor_test_bulk/Resistor_tb/maestro/results/maestro/Interactive.26</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<loggingdatabasedir>/home/hrahimi/Desktop/Projects/Resistor_test_bulk/Resistor_tb/maestro/results/maestro</loggingdatabasedir>
+			<runlog>/home/hrahimi/Desktop/Projects/Resistor_test_bulk/Resistor_tb/maestro/results/maestro/Interactive.26.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/Interactive.26.log</runlogfile>
+			<schematicpoint></schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="assembler" roOrView="view" runningOrFinished="finished">Interactive.27
+			<checkpoint>
+				<jobcontrolmode>LSCS</jobcontrolmode>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<sharedvarinfo></sharedvarinfo>
+				<extensions>
+					<extension>Parasitics
+						<callback>_parSetupDBExtensionCB</callback>
+						<iconvalue></iconvalue>
+						<icontype></icontype>
+					</extension>
+				</extensions>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<tests>
+					<test enabled="1">Resistor_test_bulk_Resistor_tb_1
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>Resistor_tb</value>
+							</option>
+							<option>lib
+								<value>Resistor_test_bulk</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>config</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>Interactive.27</value>
+							</option>
+						</tooloptions>
+						<vars>
+							<var>Vdc
+								<value>1</value>
+							</var>
+						</vars>
+						<outputs>
+							<output>pv("I2.D2_unmatched.rs" "i" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>pv("I2.D1_unmatched.rs" "i" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>pv("I2.D3_unmatched.rs" "i" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>pv("I2.D2_unmatched.rs" "res" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>pv("I2.D1_unmatched.rs" "res" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>pv("I2.D3_unmatched.rs" "res" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>pv("I2.D0_unmatched.rs" "res" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>((VS("/vin") - VS("/Vbot")) / IS("/V0/MINUS"))
+								<evalType>point</evalType>
+							</output>
+						</outputs>
+					</test>
+				</tests>
+				<disabledtests></disabledtests>
+				<checksasserts netlist="0">
+					<test netlist="0" netlistscope="all">Resistor_test_bulk_Resistor_tb_1</test>
+				</checksasserts>
+				<plottingoptions>
+					<plottingoption>waveformtemplate
+						<value>(None)</value>
+					</plottingoption>
+					<plottingoption>plottingmode
+						<value>Append</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<exploreroptions>
+					<exploreroption>waveformtemplate
+						<value>(None)</value>
+					</exploreroption>
+				</exploreroptions>
+				<incrementalsimulationoptions>
+					<incrementalSimulation>0</incrementalSimulation>
+				</incrementalsimulationoptions>
+				<overwritehistoryname>Interactive.0</overwritehistoryname>
+				<allcornersenabled>0</allcornersenabled>
+				<sortVariableValues>0</sortVariableValues>
+				<waveglobalsetups>
+					<waveglobals>
+						<waveglobal>algorithm
+							<value>Asymmetrical</value>
+						</waveglobal>
+					</waveglobals>
+				</waveglobalsetups>
+			</checkpoint>
+			<timestamp>Aug 12 13:00:33 2026</timestamp>
+			<uuid>{31e5359d-ac6e-4e56-8c94-9c616683dc3a}</uuid>
+			<resultsname>/home/hrahimi/Desktop/Projects/Resistor_test_bulk/Resistor_tb/maestro/results/maestro/Interactive.27.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/Interactive.27.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/fil3601vt25_hrahimi_hrahimi_130033799</localpsfdir>
+			<psfdir>/home/hrahimi/Desktop/Projects/Sim/Resistor_test_bulk/Resistor_tb/maestro/results/maestro/Interactive.27</psfdir>
+			<simdir>$AXL_PROJECT_DIR/Resistor_test_bulk/Resistor_tb/maestro/results/maestro/Interactive.27</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<loggingdatabasedir>/home/hrahimi/Desktop/Projects/Resistor_test_bulk/Resistor_tb/maestro/results/maestro</loggingdatabasedir>
+			<runlog>/home/hrahimi/Desktop/Projects/Resistor_test_bulk/Resistor_tb/maestro/results/maestro/Interactive.27.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/Interactive.27.log</runlogfile>
+			<schematicpoint></schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="assembler" roOrView="view" runningOrFinished="finished">Interactive.28
+			<checkpoint>
+				<jobcontrolmode>LSCS</jobcontrolmode>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<sharedvarinfo></sharedvarinfo>
+				<extensions>
+					<extension>Parasitics
+						<callback>_parSetupDBExtensionCB</callback>
+						<iconvalue></iconvalue>
+						<icontype></icontype>
+					</extension>
+				</extensions>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<tests>
+					<test enabled="1">Resistor_test_bulk_Resistor_tb_1
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>Resistor_tb</value>
+							</option>
+							<option>lib
+								<value>Resistor_test_bulk</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>config</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>Interactive.28</value>
+							</option>
+						</tooloptions>
+						<vars>
+							<var>Vdc
+								<value>1</value>
+							</var>
+						</vars>
+						<outputs>
+							<output>pv("I2.D2_unmatched.rs" "i" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>pv("I2.D1_unmatched.rs" "i" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>pv("I2.D3_unmatched.rs" "i" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>pv("I2.D2_unmatched.rs" "res" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>pv("I2.D1_unmatched.rs" "res" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>pv("I2.D3_unmatched.rs" "res" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>pv("I2.D0_unmatched.rs" "res" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>((VS("/vin") - VS("/Vbot")) / IS("/V0/MINUS"))
+								<evalType>point</evalType>
+							</output>
+						</outputs>
+					</test>
+				</tests>
+				<disabledtests></disabledtests>
+				<checksasserts netlist="0">
+					<test netlist="0" netlistscope="all">Resistor_test_bulk_Resistor_tb_1</test>
+				</checksasserts>
+				<plottingoptions>
+					<plottingoption>waveformtemplate
+						<value>(None)</value>
+					</plottingoption>
+					<plottingoption>plottingmode
+						<value>Append</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<exploreroptions>
+					<exploreroption>waveformtemplate
+						<value>(None)</value>
+					</exploreroption>
+				</exploreroptions>
+				<incrementalsimulationoptions>
+					<incrementalSimulation>0</incrementalSimulation>
+				</incrementalsimulationoptions>
+				<overwritehistoryname>Interactive.0</overwritehistoryname>
+				<allcornersenabled>0</allcornersenabled>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Aug 12 13:20:04 2026</timestamp>
+			<uuid>{f5aac524-7c36-4019-8084-237c991203c9}</uuid>
+			<resultsname>/home/hrahimi/Desktop/Projects/Resistor_test_bulk/Resistor_tb/maestro/results/maestro/Interactive.28.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/Interactive.28.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/fil3601vt25_hrahimi_hrahimi_132004024</localpsfdir>
+			<psfdir>/home/hrahimi/Desktop/Projects/Sim/Resistor_test_bulk/Resistor_tb/maestro/results/maestro/Interactive.28</psfdir>
+			<simdir>$AXL_PROJECT_DIR/Resistor_test_bulk/Resistor_tb/maestro/results/maestro/Interactive.28</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<loggingdatabasedir>/home/hrahimi/Desktop/Projects/Resistor_test_bulk/Resistor_tb/maestro/results/maestro</loggingdatabasedir>
+			<runlog>/home/hrahimi/Desktop/Projects/Resistor_test_bulk/Resistor_tb/maestro/results/maestro/Interactive.28.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/Interactive.28.log</runlogfile>
+			<schematicpoint></schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="assembler" roOrView="view" runningOrFinished="finished">Interactive.29
+			<checkpoint>
+				<jobcontrolmode>LSCS</jobcontrolmode>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<sharedvarinfo></sharedvarinfo>
+				<extensions>
+					<extension>Parasitics
+						<callback>_parSetupDBExtensionCB</callback>
+						<iconvalue></iconvalue>
+						<icontype></icontype>
+					</extension>
+				</extensions>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<tests>
+					<test enabled="1">Resistor_test_bulk_Resistor_tb_1
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>Resistor_tb</value>
+							</option>
+							<option>lib
+								<value>Resistor_test_bulk</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>config</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>Interactive.29</value>
+							</option>
+						</tooloptions>
+						<vars>
+							<var>Vdc
+								<value>1</value>
+							</var>
+						</vars>
+						<outputs>
+							<output>pv("I2.D2_unmatched.rs" "i" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>pv("I2.D1_unmatched.rs" "i" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>pv("I2.D3_unmatched.rs" "i" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>pv("I2.D2_unmatched.rs" "res" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>pv("I2.D1_unmatched.rs" "res" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>pv("I2.D3_unmatched.rs" "res" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>pv("I2.D0_unmatched.rs" "res" ?result "dcOpInfo")
+								<evalType>point</evalType>
+							</output>
+							<output>((VS("/vin") - VS("/Vbot")) / IS("/V0/MINUS"))
+								<evalType>point</evalType>
+							</output>
+						</outputs>
+					</test>
+				</tests>
+				<disabledtests></disabledtests>
+				<checksasserts netlist="0">
+					<test netlist="0" netlistscope="all">Resistor_test_bulk_Resistor_tb_1</test>
+				</checksasserts>
+				<plottingoptions>
+					<plottingoption>waveformtemplate
+						<value>(None)</value>
+					</plottingoption>
+					<plottingoption>plottingmode
+						<value>Append</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<exploreroptions>
+					<exploreroption>waveformtemplate
+						<value>(None)</value>
+					</exploreroption>
+				</exploreroptions>
+				<incrementalsimulationoptions>
+					<incrementalSimulation>0</incrementalSimulation>
+				</incrementalsimulationoptions>
+				<overwritehistoryname>Interactive.0</overwritehistoryname>
+				<allcornersenabled>0</allcornersenabled>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Aug 12 13:20:57 2026</timestamp>
+			<uuid>{a7113414-6840-4da4-accf-cc74d623efc3}</uuid>
+			<resultsname>/home/hrahimi/Desktop/Projects/Resistor_test_bulk/Resistor_tb/maestro/results/maestro/Interactive.29.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/Interactive.29.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/fil3601vt25_hrahimi_hrahimi_132057870</localpsfdir>
+			<psfdir>/home/hrahimi/Desktop/Projects/Sim/Resistor_test_bulk/Resistor_tb/maestro/results/maestro/Interactive.29</psfdir>
+			<simdir>$AXL_PROJECT_DIR/Resistor_test_bulk/Resistor_tb/maestro/results/maestro/Interactive.29</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<loggingdatabasedir>/home/hrahimi/Desktop/Projects/Resistor_test_bulk/Resistor_tb/maestro/results/maestro</loggingdatabasedir>
+			<runlog>/home/hrahimi/Desktop/Projects/Resistor_test_bulk/Resistor_tb/maestro/results/maestro/Interactive.29.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/Interactive.29.log</runlogfile>
+			<schematicpoint></schematicpoint>
+			<test>all</test>
+		</historyentry>
+	</history>
+</setupdb>

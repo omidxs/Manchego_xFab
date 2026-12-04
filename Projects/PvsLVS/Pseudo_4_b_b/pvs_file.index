@@ -1,0 +1,85 @@
+# This PVS File Index Registry was created automatically
+# Do not attempt to modify this file as any change may lead
+# to PVS Debug Environment malfunction.
+# 
+"Run Directory" internal none /home/hrahimi/Desktop/Projects/PvsLVS/Pseudo_4_b_b
+"Current Directory" internal none /home/hrahimi/Desktop/Projects
+"Cadence Directory" internal none /home/hrahimi/Desktop/Projects/.cadence/
+"Job Signature" internal none IPVS_1786352970_2882406
+"PVS Job Mode" internal none lvs
+"GUI Flow" internal none virtuoso6
+"GUI Preset" internal none /home/hrahimi/Desktop/Projects/PvsLVS/Pseudo_4_b_b/.preset.autosave
+"Technology Name" internal none "XH018_1143"
+"Technology RuleSet" internal none "default"
+"Technology Mapping File" internal none /home/hrahimi/Desktop/Projects/pvtech.lib
+"Technology Rule File" internal none /home/hrahimi/Desktop/Projects/PvsLVS/Pseudo_4_b_b/.technology.rul
+"PVS Version" internal none 24.11-s045
+"Binary Name" internal none pvsgui
+"PVS Build Date" internal none "Mon Jan 27 22:18:54 PST 2025"
+"PVS Job Time" internal none 1786352973
+"DFII version" internal none 6.1.8.0
+"Rule File" input text /home/hrahimi/Desktop/Projects/PvsLVS/Pseudo_4_b_b/.config.rul
+"Rule File" input text /home/hrahimi/Desktop/Projects/PvsLVS/Pseudo_4_b_b/.technology.rul
+"Layout Scale" internal none 0.001
+"Layout TechLib" internal none TECH_XH018
+"Layout Library Name" internal none Resistor_test
+"Layout Cell Name" internal none Pseudo_4_b_b
+"Layout View Name" internal none layout
+"Layout Layermap" internal text /home/hrahimi/Desktop/Projects/.xkit/setup/xh018/cadence/PDK/TECH_XH018_1143/strmInOut.layertable
+"Layout ObjectMap" internal text /home/hrahimi/Desktop/Projects/.xkit/setup/xh018/cadence/PDK/TECH_XH018_1143/strmOutObjects.map
+"Layout ConvertPin" internal text geometryAndText
+"Layout HierDepth" internal none 32
+"Layout MaxVertices" internal none 2048
+"Layout Top Cell" internal none Pseudo_4_b_b
+"Layout GDSII" input none /home/hrahimi/Desktop/Projects/PvsLVS/Pseudo_4_b_b/Pseudo_4_b_b.gds
+"Intermediate GDSII File" output none /home/hrahimi/Desktop/Projects/PvsLVS/Pseudo_4_b_b/Pseudo_4_b_b.gds
+"Intermediate GDSII File creation Errors" output none /home/hrahimi/Desktop/Projects/PvsLVS/Pseudo_4_b_b/PIPO1.LOG
+"Intermediate OASIS File creation Errors" output none /home/hrahimi/Desktop/Projects/PvsLVS/Pseudo_4_b_b/PIPO1.LOG
+"Layout ReplaceBusBitChar" input none nil
+"Layout NoConvertHalfWidthPath" input none nil
+"Layout FlattenPCells" input none nil
+"Schematic Library Name" internal none Resistor_test
+"Schematic Cell Name" internal none Pseudo_4_b_b
+"Schematic View Name" internal none schematic
+"Schematic Top Cell" internal none Pseudo_4_b_b
+"Schematic Netlist" output text /home/hrahimi/Desktop/Projects/PvsLVS/Pseudo_4_b_b/Pseudo_4_b_b.cdl
+"Extracted Spice File" output text /home/hrahimi/Desktop/Projects/PvsLVS/Pseudo_4_b_b/Pseudo_4_b_b.spi
+"Quantus QRC Data" internal none ENABLED
+"Do not check rules files before run" internal none ENABLED
+"Control File" input text /home/hrahimi/Desktop/Projects/PvsLVS/Pseudo_4_b_b/pvslvsctl
+"CDL Out Stop List" internal text auCdl
+"CDL Out View List" internal text auCdl schematic cmos_sch
+"CDL Out Display Pin Information" internal none ENABLED
+"PVS Job Log" log text /home/hrahimi/Desktop/Projects/PvsLVS/Pseudo_4_b_b/pvsuilvs.log
+"PIPO Setup File I" internal text /home/hrahimi/Desktop/Projects/PvsLVS/Pseudo_4_b_b/pipo1.setup
+"PIPO Log I" log text /home/hrahimi/Desktop/Projects/PvsLVS/Pseudo_4_b_b/PIPO1.LOG
+"PIPO Output I" internal text /home/hrahimi/Desktop/Projects/PvsLVS/Pseudo_4_b_b/PIPO1.OUT
+"SI Setup File" internal text /home/hrahimi/Desktop/Projects/PvsLVS/Pseudo_4_b_b/si.env
+"SI Log" log text /home/hrahimi/Desktop/Projects/PvsLVS/Pseudo_4_b_b/SI.LOG
+"SI Output" log text /home/hrahimi/Desktop/Projects/PvsLVS/Pseudo_4_b_b/SI.OUT
+"SI OSS Directory" internal none /home/hrahimi/Desktop/Projects/PvsLVS/Pseudo_4_b_b/
+"Simulator Mode" internal none auCdl
+"Input Layout" input none OA: Resistor_test Pseudo_4_b_b layout
+"Input Schematic" input none OA: Resistor_test Pseudo_4_b_b schematic
+"Output Layout Cellmap I" internal text /home/hrahimi/Desktop/Projects/PvsLVS/Pseudo_4_b_b/lay_cellMap.txt
+"Binary Name" internal none pvsvirt
+"Comparison Report" output cls /home/hrahimi/Desktop/Projects/PvsLVS/Pseudo_4_b_b/Pseudo_4_b_b_lvs.sum.cls
+"Extraction Report" output erc /home/hrahimi/Desktop/Projects/PvsLVS/Pseudo_4_b_b/Pseudo_4_b_b_lvs.sum
+"Mask SVDB Directory" internal none /home/hrahimi/Desktop/Projects/PvsLVS/Pseudo_4_b_b/svdb
+"QRC Top Cell" internal none Pseudo_4_b_b
+"LVS Report Options" internal none -none
+"SCONNECT RDB" output rdb /home/hrahimi/Desktop/Projects/PvsLVS/Pseudo_4_b_b/Pseudo_4_b_b.softchk
+"ERC Summary" output text /home/hrahimi/Desktop/Projects/PvsLVS/Pseudo_4_b_b/Pseudo_4_b_b.sum
+"Extraction Result" internal none CLEAN
+"ERC Result" internal none EMPTY
+"UI Data" internal none ENABLED
+"Lvs Replicate Devices" internal none ENABLED
+"PVS Mode Info" internal none DEODJPIJIPHIBGJLEOMBOPDNIFPDNPDB
+"Report MaxResults" internal none 1000
+"Binary Name" internal none pvs
+"Comparison Result" internal none MATCH
+"LVS Run Name" internal none Pseudo_4_b_b_lvs.sum
+"PVS Version" internal none 24.11-s045
+"Binary Name" internal none pvsnvn
+"PVS Build Date" internal none "Mon Jan 27 22:18:54 PST 2025"
+"PVS Job Time" internal none 1786352981

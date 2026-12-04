@@ -1,0 +1,6 @@
+#!/bin/sh -f
+#--------------------------------------------------------------------------------------
+# THE RUN FILE created by Cadence Extraction Quantus UI Version 24.1.0-p089
+#--------------------------------------------------------------------------------------
+
+quantus  -log_file /home/hrahimi/Desktop/Projects/PvsLVS/Pseudo_4_forward_Lmin/svdb/qrc.Pseudo_4_forward_Lmin.log -cmd /home/hrahimi/Desktop/Projects/PvsLVS/Pseudo_4_forward_Lmin/svdb/qrc.Pseudo_4_forward_Lmin.ccl 

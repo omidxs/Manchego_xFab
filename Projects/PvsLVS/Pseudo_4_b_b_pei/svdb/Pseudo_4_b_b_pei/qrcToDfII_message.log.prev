@@ -1,0 +1,20 @@
+Virtuoso Framework License (111) was checked out successfully. Total checkout time was 0.02s.
+device pei M pei pei ivpcell PRIMLIB D G S B 
+** Info: PDK loadpath is "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/PDK/IC61/v10_0_3"
+Loading XfSktTools.cxt
+Loading XfMenu.cxt
+Loading XfTechXh018.cxt
+Loading XfPcellCore.cxt
+function ansiSpicePrintProperties_subcircuit redefined
+Loading XfSkillExt.cxt
+Initializing library.
+Finished Initializing Library .
+    Generic PcellKit: 'production' loaded.
+    Generic Pcell Skill Tools: 'production' loaded.
+Loading Circuit Prospector Setup (XfCircuitProspSetup.il)
+device p_ddnwmv D p_ddnwmv p_ddnwmv ivpcell PRIMLIB PLUS MINUS 
+*WARNING* The directory: '/home/hrahimi/Desktop/Projects/Verilog_custom' does not exist
+	but was defined in libFile '/home/hrahimi/Desktop/Projects/cds.lib' for Lib 'Verilog_custom'.
+
+All device symbols for the extracted view are present.
+

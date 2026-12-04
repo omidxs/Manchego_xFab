@@ -1,0 +1,35 @@
+Virtuoso Framework License (111) was checked out successfully. Total checkout time was 0.02s.
+
+Running simulation in directory: "/home/hrahimi/Desktop/Projects/PvsLVS/Pseudo_4_b_b_pel/".
+
+*WARNING* The directory: '/home/hrahimi/Desktop/Projects/Verilog_custom' does not exist
+	but was defined in libFile '/home/hrahimi/Desktop/Projects/cds.lib' for Lib 'Verilog_custom'.
+*WARNING* The directory: '/home/hrahimi/Desktop/Projects/Verilog_custom' does not exist
+	but was defined in libFile '/home/hrahimi/Desktop/Projects/cds.lib' for Lib 'Verilog_custom'.
+Loading hnlInit.cxt 
+Running Artist Hierarchical Netlisting ...
+** Info: PDK loadpath is "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/PDK/IC61/v10_0_3"
+Loading XfSktTools.cxt
+Loading XfMenu.cxt
+Loading XfTechXh018.cxt
+Loading XfPcellCore.cxt
+function ansiSpicePrintProperties_subcircuit redefined
+Loading XfSkillExt.cxt
+Initializing library.
+Finished Initializing Library .
+    Generic PcellKit: 'production' loaded.
+    Generic Pcell Skill Tools: 'production' loaded.
+Loading Circuit Prospector Setup (XfCircuitProspSetup.il)
+End netlisting Aug 11 11:34:28 2026
+
+Running simin
+
+Running runSim()...
+
+
+Running runsim with simulator: "auCdl"
+Begin simulation:    Aug 11 11:34:28 2026
+
+auCdl netlisting completed
+End simulation:      Aug 11 11:34:28 2026
+INFO (AUCDL-21): (Analog) CDL netlisting completed successfully.

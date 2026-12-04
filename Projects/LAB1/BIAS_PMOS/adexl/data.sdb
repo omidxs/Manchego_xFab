@@ -1,0 +1,1909 @@
+<?xml version="1.0"?>
+<setupdb version="6">data
+	<active>Active Setup
+		<corners>
+			<corner enabled="1">_default</corner>
+		</corners>
+		<extensions>
+			<extension>Parasitics
+				<callback>_parSetupDBExtensionCB</callback>
+				<iconvalue></iconvalue>
+				<icontype></icontype>
+			</extension>
+		</extensions>
+		<currentmode>Single Run, Sweeps and Corners</currentmode>
+		<overwritehistory>0</overwritehistory>
+		<tests>
+			<test enabled="1">LAB1:BIAS_PMOS:1
+				<tool>ADE</tool>
+				<tooloptions>
+					<option>cell
+						<value>BIAS_PMOS</value>
+					</option>
+					<option>lib
+						<value>LAB1</value>
+					</option>
+					<option>sim
+						<value>spectre</value>
+					</option>
+					<option>view
+						<value>schematic</value>
+					</option>
+					<option>path
+						<value>$AXL_SETUPDB_DIR/test_states</value>
+					</option>
+					<option>state
+						<value>LAB1:BIAS_PMOS:1_active</value>
+					</option>
+				</tooloptions>
+				<origoptions>
+					<option>cell
+						<value>BIAS_PMOS</value>
+					</option>
+					<option>lib
+						<value>LAB1</value>
+					</option>
+					<option>sim
+						<value>spectre</value>
+					</option>
+					<option>view
+						<value>schematic</value>
+					</option>
+				</origoptions>
+			</test>
+			<test enabled="1">LAB1:BIAS_PMOS:1:1
+				<tool>ADE</tool>
+				<tooloptions>
+					<option>cell
+						<value>BIAS_PMOS</value>
+					</option>
+					<option>lib
+						<value>LAB1</value>
+					</option>
+					<option>path
+						<value>$AXL_SETUPDB_DIR/test_states</value>
+					</option>
+					<option>sim
+						<value>spectre</value>
+					</option>
+					<option>state
+						<value>LAB1:BIAS_PMOS:1:1_active</value>
+					</option>
+					<option>view
+						<value>schematic</value>
+					</option>
+				</tooloptions>
+				<prerunscript>0</prerunscript>
+				<origoptions>
+					<option>cell
+						<value>BIAS_PMOS</value>
+					</option>
+					<option>lib
+						<value>LAB1</value>
+					</option>
+					<option>path
+						<value>$AXL_SETUPDB_DIR/test_states</value>
+					</option>
+					<option>sim
+						<value>spectre</value>
+					</option>
+					<option>state
+						<value>LAB1:BIAS_PMOS:1:1_state</value>
+					</option>
+					<option>view
+						<value>schematic</value>
+					</option>
+				</origoptions>
+			</test>
+		</tests>
+		<vars>
+			<var enabled="0">L
+				<value>180n</value>
+				<dependentTests>
+					<dependentTest enabled="0">LAB1:BIAS_PMOS:1</dependentTest>
+					<dependentTest enabled="0">LAB1:BIAS_PMOS:1:1</dependentTest>
+				</dependentTests>
+			</var>
+			<var enabled="0">NF
+				<value>1</value>
+				<dependentTests>
+					<dependentTest enabled="0">LAB1:BIAS_PMOS:1</dependentTest>
+					<dependentTest enabled="0">LAB1:BIAS_PMOS:1:1</dependentTest>
+				</dependentTests>
+			</var>
+			<var enabled="0">W
+				<value>8u</value>
+				<dependentTests>
+					<dependentTest enabled="0">LAB1:BIAS_PMOS:1</dependentTest>
+					<dependentTest enabled="0">LAB1:BIAS_PMOS:1:1</dependentTest>
+				</dependentTests>
+			</var>
+			<var enabled="0">VSD
+				<value>{From/To}Linear:0.01:20m:1.8{From/To}</value>
+				<dependentTests>
+					<dependentTest enabled="0" omitted="0">LAB1:BIAS_PMOS:1</dependentTest>
+					<dependentTest enabled="1">LAB1:BIAS_PMOS:1:1</dependentTest>
+				</dependentTests>
+			</var>
+			<var enabled="1">VSG
+				<value>{From/To}Linear:0.01:20m:1.8{From/To}</value>
+				<dependentTests>
+					<dependentTest enabled="1" omitted="0">LAB1:BIAS_PMOS:1</dependentTest>
+					<dependentTest enabled="1">LAB1:BIAS_PMOS:1:1</dependentTest>
+				</dependentTests>
+			</var>
+		</vars>
+		<overwritehistoryname>Interactive.0</overwritehistoryname>
+		<plottingoptions>
+			<plottingoption>plottingmode
+				<value>Replace</value>
+			</plottingoption>
+			<plottingoption>plottype
+				<value>None</value>
+			</plottingoption>
+			<plottingoption>usewaveformtemplate
+				<value>no</value>
+			</plottingoption>
+			<plottingoption>useMaestroPlottingTemplate
+				<value>yes</value>
+			</plottingoption>
+			<plottingoption>waveformtemplate
+				<value></value>
+			</plottingoption>
+			<plottingoption>allplottingtemplates
+				<value></value>
+			</plottingoption>
+			<plottingoption>defaultplottingtemplate
+				<value></value>
+			</plottingoption>
+			<plottingoption>distributedplot_enabled
+				<value>no</value>
+			</plottingoption>
+		</plottingoptions>
+		<jobpolicyname>ADE XL Default</jobpolicyname>
+		<disabledtests>
+			<test>LAB1:BIAS_PMOS:1:1</test>
+		</disabledtests>
+		<allvarsdisabled>0</allvarsdisabled>
+	</active>
+	<history>History
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.4
+			<checkpoint>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<extensions>
+					<extension>Parasitics
+						<callback>_parSetupDBExtensionCB</callback>
+						<iconvalue></iconvalue>
+						<icontype></icontype>
+					</extension>
+				</extensions>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<tests>
+					<test>LAB1:BIAS_PMOS:1
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>BIAS_PMOS</value>
+							</option>
+							<option>lib
+								<value>LAB1</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>LAB1:BIAS_PMOS:1_none_Interactive.4</value>
+							</option>
+						</tooloptions>
+						<origoptions>
+							<option>cell
+								<value>BIAS_PMOS</value>
+							</option>
+							<option>lib
+								<value>LAB1</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+				</tests>
+				<vars>
+					<var enabled="0">L
+						<value>180n</value>
+						<dependentTests>
+							<dependentTest enabled="0">LAB1:BIAS_PMOS:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">NF
+						<value>1</value>
+						<dependentTests>
+							<dependentTest enabled="0">LAB1:BIAS_PMOS:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">W
+						<value>8u</value>
+						<dependentTests>
+							<dependentTest enabled="0">LAB1:BIAS_PMOS:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">VSD
+						<value>900m</value>
+						<dependentTests>
+							<dependentTest enabled="0" omitted="0">LAB1:BIAS_PMOS:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">VSG
+						<value>{Inclusion List}400m{Inclusion List}{From/To}Linear:0.01:20m:1.8{From/To}</value>
+						<dependentTests>
+							<dependentTest enabled="0" omitted="0">LAB1:BIAS_PMOS:1</dependentTest>
+						</dependentTests>
+					</var>
+				</vars>
+				<overwritehistoryname>Interactive.0</overwritehistoryname>
+				<plottingoptions>
+					<plottingoption>plottingmode
+						<value>Replace</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>waveformtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Nov 3 10:54:37 2025</timestamp>
+			<uuid>{82d73a5f-04f7-416f-833e-22894423a396}</uuid>
+			<resultsname>/home/hrahimi/Desktop/Projects/LAB1/BIAS_PMOS/adexl/results/data/Interactive.4.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.4.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/fil3601vt25_hrahimi_hrahimi_105437100</localpsfdir>
+			<psfdir>/home/hrahimi/Desktop/Projects/Sim/LAB1/BIAS_PMOS/adexl/results/data/Interactive.4</psfdir>
+			<simdir>$AXL_PROJECT_DIR/LAB1/BIAS_PMOS/adexl/results/data/Interactive.4</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<runlog>/home/hrahimi/Desktop/Projects/LAB1/BIAS_PMOS/adexl/results/data/Interactive.4.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.4.log</runlogfile>
+			<schematicpoint></schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.5
+			<checkpoint>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<extensions>
+					<extension>Parasitics
+						<callback>_parSetupDBExtensionCB</callback>
+						<iconvalue></iconvalue>
+						<icontype></icontype>
+					</extension>
+				</extensions>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<tests>
+					<test>LAB1:BIAS_PMOS:1
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>BIAS_PMOS</value>
+							</option>
+							<option>lib
+								<value>LAB1</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>LAB1:BIAS_PMOS:1_none_Interactive.5</value>
+							</option>
+						</tooloptions>
+						<origoptions>
+							<option>cell
+								<value>BIAS_PMOS</value>
+							</option>
+							<option>lib
+								<value>LAB1</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+				</tests>
+				<vars>
+					<var enabled="0">L
+						<value>180n</value>
+						<dependentTests>
+							<dependentTest enabled="0">LAB1:BIAS_PMOS:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">NF
+						<value>1</value>
+						<dependentTests>
+							<dependentTest enabled="0">LAB1:BIAS_PMOS:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">W
+						<value>8u</value>
+						<dependentTests>
+							<dependentTest enabled="0">LAB1:BIAS_PMOS:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">VSD
+						<value>900m</value>
+						<dependentTests>
+							<dependentTest enabled="0" omitted="0">LAB1:BIAS_PMOS:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">VSG
+						<value>{From/To}Linear:0.01:20m:1.8{From/To}</value>
+						<dependentTests>
+							<dependentTest enabled="0" omitted="0">LAB1:BIAS_PMOS:1</dependentTest>
+						</dependentTests>
+					</var>
+				</vars>
+				<overwritehistoryname>Interactive.0</overwritehistoryname>
+				<plottingoptions>
+					<plottingoption>plottingmode
+						<value>Replace</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>waveformtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Nov 3 10:55:08 2025</timestamp>
+			<uuid>{b1126f27-26a7-4b72-babd-17328ce12cc2}</uuid>
+			<resultsname>/home/hrahimi/Desktop/Projects/LAB1/BIAS_PMOS/adexl/results/data/Interactive.5.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.5.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/fil3601vt25_hrahimi_hrahimi_105508784</localpsfdir>
+			<psfdir>/home/hrahimi/Desktop/Projects/Sim/LAB1/BIAS_PMOS/adexl/results/data/Interactive.5</psfdir>
+			<simdir>$AXL_PROJECT_DIR/LAB1/BIAS_PMOS/adexl/results/data/Interactive.5</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<runlog>/home/hrahimi/Desktop/Projects/LAB1/BIAS_PMOS/adexl/results/data/Interactive.5.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.5.log</runlogfile>
+			<schematicpoint></schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.6
+			<checkpoint>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<extensions>
+					<extension>Parasitics
+						<callback>_parSetupDBExtensionCB</callback>
+						<iconvalue></iconvalue>
+						<icontype></icontype>
+					</extension>
+				</extensions>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<tests>
+					<test>LAB1:BIAS_PMOS:1
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>BIAS_PMOS</value>
+							</option>
+							<option>lib
+								<value>LAB1</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>LAB1:BIAS_PMOS:1_none_Interactive.6</value>
+							</option>
+						</tooloptions>
+						<origoptions>
+							<option>cell
+								<value>BIAS_PMOS</value>
+							</option>
+							<option>lib
+								<value>LAB1</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+				</tests>
+				<vars>
+					<var enabled="0">L
+						<value>180n</value>
+						<dependentTests>
+							<dependentTest enabled="0">LAB1:BIAS_PMOS:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">NF
+						<value>1</value>
+						<dependentTests>
+							<dependentTest enabled="0">LAB1:BIAS_PMOS:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">W
+						<value>8u</value>
+						<dependentTests>
+							<dependentTest enabled="0">LAB1:BIAS_PMOS:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">VSD
+						<value>900m</value>
+						<dependentTests>
+							<dependentTest enabled="0" omitted="0">LAB1:BIAS_PMOS:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="1">VSG
+						<value>{From/To}Linear:0.01:20m:1.8{From/To}</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">LAB1:BIAS_PMOS:1</dependentTest>
+						</dependentTests>
+					</var>
+				</vars>
+				<overwritehistoryname>Interactive.0</overwritehistoryname>
+				<plottingoptions>
+					<plottingoption>plottingmode
+						<value>Replace</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>waveformtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Nov 3 10:55:21 2025</timestamp>
+			<uuid>{570e37f4-627a-4ba4-9865-0c63568b309c}</uuid>
+			<resultsname>/home/hrahimi/Desktop/Projects/LAB1/BIAS_PMOS/adexl/results/data/Interactive.6.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.6.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/fil3601vt25_hrahimi_hrahimi_105521623</localpsfdir>
+			<psfdir>/home/hrahimi/Desktop/Projects/Sim/LAB1/BIAS_PMOS/adexl/results/data/Interactive.6</psfdir>
+			<simdir>$AXL_PROJECT_DIR/LAB1/BIAS_PMOS/adexl/results/data/Interactive.6</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<runlog>/home/hrahimi/Desktop/Projects/LAB1/BIAS_PMOS/adexl/results/data/Interactive.6.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.6.log</runlogfile>
+			<schematicpoint>
+				<vars>
+					<var>VSG
+						<value>400m</value>
+					</var>
+				</vars>
+			</schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.7
+			<checkpoint>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<extensions>
+					<extension>Parasitics
+						<callback>_parSetupDBExtensionCB</callback>
+						<iconvalue></iconvalue>
+						<icontype></icontype>
+					</extension>
+				</extensions>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<tests>
+					<test>LAB1:BIAS_PMOS:1
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>BIAS_PMOS</value>
+							</option>
+							<option>lib
+								<value>LAB1</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>LAB1:BIAS_PMOS:1_none_Interactive.7</value>
+							</option>
+						</tooloptions>
+						<origoptions>
+							<option>cell
+								<value>BIAS_PMOS</value>
+							</option>
+							<option>lib
+								<value>LAB1</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+					<test enabled="1">LAB1:BIAS_PMOS:1:1
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>BIAS_PMOS</value>
+							</option>
+							<option>lib
+								<value>LAB1</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>LAB1:BIAS_PMOS:1:1_LAB1:BIAS_PMOS:1:1_state_Interactive.7</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>BIAS_PMOS</value>
+							</option>
+							<option>lib
+								<value>LAB1</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>LAB1:BIAS_PMOS:1:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+				</tests>
+				<vars>
+					<var enabled="0">L
+						<value>180n</value>
+						<dependentTests>
+							<dependentTest enabled="0">LAB1:BIAS_PMOS:1</dependentTest>
+							<dependentTest enabled="0">LAB1:BIAS_PMOS:1:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">NF
+						<value>1</value>
+						<dependentTests>
+							<dependentTest enabled="0">LAB1:BIAS_PMOS:1</dependentTest>
+							<dependentTest enabled="0">LAB1:BIAS_PMOS:1:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">W
+						<value>8u</value>
+						<dependentTests>
+							<dependentTest enabled="0">LAB1:BIAS_PMOS:1</dependentTest>
+							<dependentTest enabled="0">LAB1:BIAS_PMOS:1:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">VSD
+						<value>{From/To}Linear:0.01:20m:1.8{From/To}</value>
+						<dependentTests>
+							<dependentTest enabled="0" omitted="0">LAB1:BIAS_PMOS:1</dependentTest>
+							<dependentTest enabled="0">LAB1:BIAS_PMOS:1:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="1">VSG
+						<value>0.4</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">LAB1:BIAS_PMOS:1</dependentTest>
+							<dependentTest enabled="1">LAB1:BIAS_PMOS:1:1</dependentTest>
+						</dependentTests>
+					</var>
+				</vars>
+				<overwritehistoryname>Interactive.0</overwritehistoryname>
+				<plottingoptions>
+					<plottingoption>plottingmode
+						<value>Replace</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>waveformtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<jobpolicyname>ADE XL Default</jobpolicyname>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Nov 3 10:57:00 2025</timestamp>
+			<uuid>{332b91f1-56da-494d-9259-7e8126cdaf20}</uuid>
+			<resultsname>/home/hrahimi/Desktop/Projects/LAB1/BIAS_PMOS/adexl/results/data/Interactive.7.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.7.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/fil3601vt25_hrahimi_hrahimi_105700426</localpsfdir>
+			<psfdir>/home/hrahimi/Desktop/Projects/Sim/LAB1/BIAS_PMOS/adexl/results/data/Interactive.7</psfdir>
+			<simdir>$AXL_PROJECT_DIR/LAB1/BIAS_PMOS/adexl/results/data/Interactive.7</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<runlog>/home/hrahimi/Desktop/Projects/LAB1/BIAS_PMOS/adexl/results/data/Interactive.7.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.7.log</runlogfile>
+			<schematicpoint></schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.8
+			<checkpoint>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<extensions>
+					<extension>Parasitics
+						<callback>_parSetupDBExtensionCB</callback>
+						<iconvalue></iconvalue>
+						<icontype></icontype>
+					</extension>
+				</extensions>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<tests>
+					<test enabled="1">LAB1:BIAS_PMOS:1
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>BIAS_PMOS</value>
+							</option>
+							<option>lib
+								<value>LAB1</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>LAB1:BIAS_PMOS:1_none_Interactive.8</value>
+							</option>
+						</tooloptions>
+						<origoptions>
+							<option>cell
+								<value>BIAS_PMOS</value>
+							</option>
+							<option>lib
+								<value>LAB1</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+					<test enabled="1">LAB1:BIAS_PMOS:1:1
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>BIAS_PMOS</value>
+							</option>
+							<option>lib
+								<value>LAB1</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>LAB1:BIAS_PMOS:1:1_LAB1:BIAS_PMOS:1:1_state_Interactive.8</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>BIAS_PMOS</value>
+							</option>
+							<option>lib
+								<value>LAB1</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>LAB1:BIAS_PMOS:1:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+				</tests>
+				<vars>
+					<var enabled="0">L
+						<value>180n</value>
+						<dependentTests>
+							<dependentTest enabled="0">LAB1:BIAS_PMOS:1</dependentTest>
+							<dependentTest enabled="0">LAB1:BIAS_PMOS:1:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">NF
+						<value>1</value>
+						<dependentTests>
+							<dependentTest enabled="0">LAB1:BIAS_PMOS:1</dependentTest>
+							<dependentTest enabled="0">LAB1:BIAS_PMOS:1:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">W
+						<value>8u</value>
+						<dependentTests>
+							<dependentTest enabled="0">LAB1:BIAS_PMOS:1</dependentTest>
+							<dependentTest enabled="0">LAB1:BIAS_PMOS:1:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="1">VSD
+						<value>{From/To}Linear:0.01:20m:1.8{From/To}</value>
+						<dependentTests>
+							<dependentTest enabled="0" omitted="0">LAB1:BIAS_PMOS:1</dependentTest>
+							<dependentTest enabled="1">LAB1:BIAS_PMOS:1:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">VSG
+						<value>0.4</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">LAB1:BIAS_PMOS:1</dependentTest>
+							<dependentTest enabled="0">LAB1:BIAS_PMOS:1:1</dependentTest>
+						</dependentTests>
+					</var>
+				</vars>
+				<overwritehistoryname>Interactive.0</overwritehistoryname>
+				<plottingoptions>
+					<plottingoption>plottingmode
+						<value>Replace</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>waveformtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<jobpolicyname>ADE XL Default</jobpolicyname>
+				<disabledtests>
+					<test>LAB1:BIAS_PMOS:1</test>
+				</disabledtests>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Nov 3 10:57:30 2025</timestamp>
+			<uuid>{fb3af234-3cef-47c0-a6c9-81375c61d07b}</uuid>
+			<resultsname>/home/hrahimi/Desktop/Projects/LAB1/BIAS_PMOS/adexl/results/data/Interactive.8.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.8.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/fil3601vt25_hrahimi_hrahimi_105730831</localpsfdir>
+			<psfdir>/home/hrahimi/Desktop/Projects/Sim/LAB1/BIAS_PMOS/adexl/results/data/Interactive.8</psfdir>
+			<simdir>$AXL_PROJECT_DIR/LAB1/BIAS_PMOS/adexl/results/data/Interactive.8</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<runlog>/home/hrahimi/Desktop/Projects/LAB1/BIAS_PMOS/adexl/results/data/Interactive.8.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.8.log</runlogfile>
+			<schematicpoint>
+				<vars>
+					<var>VSD
+						<value>900m</value>
+					</var>
+				</vars>
+			</schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.9
+			<checkpoint>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<extensions>
+					<extension>Parasitics
+						<callback>_parSetupDBExtensionCB</callback>
+						<iconvalue></iconvalue>
+						<icontype></icontype>
+					</extension>
+				</extensions>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<tests>
+					<test enabled="1">LAB1:BIAS_PMOS:1
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>BIAS_PMOS</value>
+							</option>
+							<option>lib
+								<value>LAB1</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>LAB1:BIAS_PMOS:1_none_Interactive.9</value>
+							</option>
+						</tooloptions>
+						<origoptions>
+							<option>cell
+								<value>BIAS_PMOS</value>
+							</option>
+							<option>lib
+								<value>LAB1</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+					<test enabled="1">LAB1:BIAS_PMOS:1:1
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>BIAS_PMOS</value>
+							</option>
+							<option>lib
+								<value>LAB1</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>LAB1:BIAS_PMOS:1:1_LAB1:BIAS_PMOS:1:1_state_Interactive.9</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>BIAS_PMOS</value>
+							</option>
+							<option>lib
+								<value>LAB1</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>LAB1:BIAS_PMOS:1:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+				</tests>
+				<vars>
+					<var enabled="0">L
+						<value>180n</value>
+						<dependentTests>
+							<dependentTest enabled="0">LAB1:BIAS_PMOS:1</dependentTest>
+							<dependentTest enabled="0">LAB1:BIAS_PMOS:1:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">NF
+						<value>1</value>
+						<dependentTests>
+							<dependentTest enabled="0">LAB1:BIAS_PMOS:1</dependentTest>
+							<dependentTest enabled="0">LAB1:BIAS_PMOS:1:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">W
+						<value>8u</value>
+						<dependentTests>
+							<dependentTest enabled="0">LAB1:BIAS_PMOS:1</dependentTest>
+							<dependentTest enabled="0">LAB1:BIAS_PMOS:1:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="1">VSD
+						<value>{From/To}Linear:0.01:20m:1.8{From/To}</value>
+						<dependentTests>
+							<dependentTest enabled="0" omitted="0">LAB1:BIAS_PMOS:1</dependentTest>
+							<dependentTest enabled="1">LAB1:BIAS_PMOS:1:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">VSG
+						<value>0.4</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">LAB1:BIAS_PMOS:1</dependentTest>
+							<dependentTest enabled="0">LAB1:BIAS_PMOS:1:1</dependentTest>
+						</dependentTests>
+					</var>
+				</vars>
+				<overwritehistoryname>Interactive.0</overwritehistoryname>
+				<plottingoptions>
+					<plottingoption>plottingmode
+						<value>Replace</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>waveformtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<jobpolicyname>ADE XL Default</jobpolicyname>
+				<disabledtests>
+					<test>LAB1:BIAS_PMOS:1</test>
+				</disabledtests>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Nov 3 11:02:18 2025</timestamp>
+			<uuid>{1a09dfab-5cc9-427e-90a0-d030446cae44}</uuid>
+			<resultsname>/home/hrahimi/Desktop/Projects/LAB1/BIAS_PMOS/adexl/results/data/Interactive.9.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.9.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/fil3601vt25_hrahimi_hrahimi_110218550</localpsfdir>
+			<psfdir>/home/hrahimi/Desktop/Projects/Sim/LAB1/BIAS_PMOS/adexl/results/data/Interactive.9</psfdir>
+			<simdir>$AXL_PROJECT_DIR/LAB1/BIAS_PMOS/adexl/results/data/Interactive.9</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<runlog>/home/hrahimi/Desktop/Projects/LAB1/BIAS_PMOS/adexl/results/data/Interactive.9.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.9.log</runlogfile>
+			<schematicpoint>
+				<vars>
+					<var>VSD
+						<value>900m</value>
+					</var>
+				</vars>
+			</schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.10
+			<checkpoint>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<extensions>
+					<extension>Parasitics
+						<callback>_parSetupDBExtensionCB</callback>
+						<iconvalue></iconvalue>
+						<icontype></icontype>
+					</extension>
+				</extensions>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<tests>
+					<test enabled="1">LAB1:BIAS_PMOS:1
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>BIAS_PMOS</value>
+							</option>
+							<option>lib
+								<value>LAB1</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>LAB1:BIAS_PMOS:1_none_Interactive.10</value>
+							</option>
+						</tooloptions>
+						<origoptions>
+							<option>cell
+								<value>BIAS_PMOS</value>
+							</option>
+							<option>lib
+								<value>LAB1</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+					<test enabled="1">LAB1:BIAS_PMOS:1:1
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>BIAS_PMOS</value>
+							</option>
+							<option>lib
+								<value>LAB1</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>LAB1:BIAS_PMOS:1:1_LAB1:BIAS_PMOS:1:1_state_Interactive.10</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>BIAS_PMOS</value>
+							</option>
+							<option>lib
+								<value>LAB1</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>LAB1:BIAS_PMOS:1:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+				</tests>
+				<vars>
+					<var enabled="0">L
+						<value>180n</value>
+						<dependentTests>
+							<dependentTest enabled="0">LAB1:BIAS_PMOS:1</dependentTest>
+							<dependentTest enabled="0">LAB1:BIAS_PMOS:1:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">NF
+						<value>1</value>
+						<dependentTests>
+							<dependentTest enabled="0">LAB1:BIAS_PMOS:1</dependentTest>
+							<dependentTest enabled="0">LAB1:BIAS_PMOS:1:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">W
+						<value>8u</value>
+						<dependentTests>
+							<dependentTest enabled="0">LAB1:BIAS_PMOS:1</dependentTest>
+							<dependentTest enabled="0">LAB1:BIAS_PMOS:1:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="1">VSD
+						<value>{From/To}Linear:0.01:20m:1.8{From/To}</value>
+						<dependentTests>
+							<dependentTest enabled="0" omitted="0">LAB1:BIAS_PMOS:1</dependentTest>
+							<dependentTest enabled="1">LAB1:BIAS_PMOS:1:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">VSG
+						<value>0.4</value>
+						<dependentTests>
+							<dependentTest enabled="0" omitted="0">LAB1:BIAS_PMOS:1</dependentTest>
+							<dependentTest enabled="0">LAB1:BIAS_PMOS:1:1</dependentTest>
+						</dependentTests>
+					</var>
+				</vars>
+				<overwritehistoryname>Interactive.0</overwritehistoryname>
+				<plottingoptions>
+					<plottingoption>plottingmode
+						<value>Replace</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>waveformtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<jobpolicyname>ADE XL Default</jobpolicyname>
+				<disabledtests>
+					<test>LAB1:BIAS_PMOS:1:1</test>
+				</disabledtests>
+				<allvarsdisabled>0</allvarsdisabled>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Nov 3 11:03:31 2025</timestamp>
+			<uuid>{afce2448-2c2b-4918-bf1f-89c96ba7c87a}</uuid>
+			<resultsname>/home/hrahimi/Desktop/Projects/LAB1/BIAS_PMOS/adexl/results/data/Interactive.10.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.10.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/fil3601vt25_hrahimi_hrahimi_110331092</localpsfdir>
+			<psfdir>/home/hrahimi/Desktop/Projects/Sim/LAB1/BIAS_PMOS/adexl/results/data/Interactive.10</psfdir>
+			<simdir>$AXL_PROJECT_DIR/LAB1/BIAS_PMOS/adexl/results/data/Interactive.10</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<runlog>/home/hrahimi/Desktop/Projects/LAB1/BIAS_PMOS/adexl/results/data/Interactive.10.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.10.log</runlogfile>
+			<schematicpoint>
+				<vars>
+					<var>VSD
+						<value>900m</value>
+					</var>
+				</vars>
+			</schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.11
+			<checkpoint>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<extensions>
+					<extension>Parasitics
+						<callback>_parSetupDBExtensionCB</callback>
+						<iconvalue></iconvalue>
+						<icontype></icontype>
+					</extension>
+				</extensions>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<tests>
+					<test enabled="1">LAB1:BIAS_PMOS:1
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>BIAS_PMOS</value>
+							</option>
+							<option>lib
+								<value>LAB1</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>LAB1:BIAS_PMOS:1_none_Interactive.11</value>
+							</option>
+						</tooloptions>
+						<origoptions>
+							<option>cell
+								<value>BIAS_PMOS</value>
+							</option>
+							<option>lib
+								<value>LAB1</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+					<test enabled="1">LAB1:BIAS_PMOS:1:1
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>BIAS_PMOS</value>
+							</option>
+							<option>lib
+								<value>LAB1</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>LAB1:BIAS_PMOS:1:1_LAB1:BIAS_PMOS:1:1_state_Interactive.11</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>BIAS_PMOS</value>
+							</option>
+							<option>lib
+								<value>LAB1</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>LAB1:BIAS_PMOS:1:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+				</tests>
+				<vars>
+					<var enabled="0">L
+						<value>180n</value>
+						<dependentTests>
+							<dependentTest enabled="0">LAB1:BIAS_PMOS:1</dependentTest>
+							<dependentTest enabled="0">LAB1:BIAS_PMOS:1:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">NF
+						<value>1</value>
+						<dependentTests>
+							<dependentTest enabled="0">LAB1:BIAS_PMOS:1</dependentTest>
+							<dependentTest enabled="0">LAB1:BIAS_PMOS:1:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">W
+						<value>8u</value>
+						<dependentTests>
+							<dependentTest enabled="0">LAB1:BIAS_PMOS:1</dependentTest>
+							<dependentTest enabled="0">LAB1:BIAS_PMOS:1:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">VSD
+						<value>{From/To}Linear:0.01:20m:1.8{From/To}</value>
+						<dependentTests>
+							<dependentTest enabled="0" omitted="0">LAB1:BIAS_PMOS:1</dependentTest>
+							<dependentTest enabled="1">LAB1:BIAS_PMOS:1:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">VSG
+						<value>0.4</value>
+						<dependentTests>
+							<dependentTest enabled="0" omitted="0">LAB1:BIAS_PMOS:1</dependentTest>
+							<dependentTest enabled="0">LAB1:BIAS_PMOS:1:1</dependentTest>
+						</dependentTests>
+					</var>
+				</vars>
+				<overwritehistoryname>Interactive.0</overwritehistoryname>
+				<plottingoptions>
+					<plottingoption>plottingmode
+						<value>Replace</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>waveformtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<jobpolicyname>ADE XL Default</jobpolicyname>
+				<disabledtests>
+					<test>LAB1:BIAS_PMOS:1:1</test>
+				</disabledtests>
+				<allvarsdisabled>0</allvarsdisabled>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Nov 3 11:04:02 2025</timestamp>
+			<uuid>{3a1d4bb5-c886-4dd2-a168-0a9628350b0c}</uuid>
+			<resultsname>/home/hrahimi/Desktop/Projects/LAB1/BIAS_PMOS/adexl/results/data/Interactive.11.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.11.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/fil3601vt25_hrahimi_hrahimi_110402615</localpsfdir>
+			<psfdir>/home/hrahimi/Desktop/Projects/Sim/LAB1/BIAS_PMOS/adexl/results/data/Interactive.11</psfdir>
+			<simdir>$AXL_PROJECT_DIR/LAB1/BIAS_PMOS/adexl/results/data/Interactive.11</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<runlog>/home/hrahimi/Desktop/Projects/LAB1/BIAS_PMOS/adexl/results/data/Interactive.11.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.11.log</runlogfile>
+			<schematicpoint></schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.12
+			<checkpoint>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<extensions>
+					<extension>Parasitics
+						<callback>_parSetupDBExtensionCB</callback>
+						<iconvalue></iconvalue>
+						<icontype></icontype>
+					</extension>
+				</extensions>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<tests>
+					<test enabled="1">LAB1:BIAS_PMOS:1
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>BIAS_PMOS</value>
+							</option>
+							<option>lib
+								<value>LAB1</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>LAB1:BIAS_PMOS:1_none_Interactive.12</value>
+							</option>
+						</tooloptions>
+						<origoptions>
+							<option>cell
+								<value>BIAS_PMOS</value>
+							</option>
+							<option>lib
+								<value>LAB1</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+					<test enabled="1">LAB1:BIAS_PMOS:1:1
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>BIAS_PMOS</value>
+							</option>
+							<option>lib
+								<value>LAB1</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>LAB1:BIAS_PMOS:1:1_LAB1:BIAS_PMOS:1:1_state_Interactive.12</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>BIAS_PMOS</value>
+							</option>
+							<option>lib
+								<value>LAB1</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>LAB1:BIAS_PMOS:1:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+				</tests>
+				<vars>
+					<var enabled="0">L
+						<value>180n</value>
+						<dependentTests>
+							<dependentTest enabled="0">LAB1:BIAS_PMOS:1</dependentTest>
+							<dependentTest enabled="0">LAB1:BIAS_PMOS:1:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">NF
+						<value>1</value>
+						<dependentTests>
+							<dependentTest enabled="0">LAB1:BIAS_PMOS:1</dependentTest>
+							<dependentTest enabled="0">LAB1:BIAS_PMOS:1:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">W
+						<value>8u</value>
+						<dependentTests>
+							<dependentTest enabled="0">LAB1:BIAS_PMOS:1</dependentTest>
+							<dependentTest enabled="0">LAB1:BIAS_PMOS:1:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">VSD
+						<value>{From/To}Linear:0.01:20m:1.8{From/To}</value>
+						<dependentTests>
+							<dependentTest enabled="0" omitted="0">LAB1:BIAS_PMOS:1</dependentTest>
+							<dependentTest enabled="1">LAB1:BIAS_PMOS:1:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="1">VSG
+						<value>{From/To}Linear:0.01:20m:1.8{From/To}</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">LAB1:BIAS_PMOS:1</dependentTest>
+							<dependentTest enabled="1">LAB1:BIAS_PMOS:1:1</dependentTest>
+						</dependentTests>
+					</var>
+				</vars>
+				<overwritehistoryname>Interactive.0</overwritehistoryname>
+				<plottingoptions>
+					<plottingoption>plottingmode
+						<value>Replace</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>waveformtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<jobpolicyname>ADE XL Default</jobpolicyname>
+				<disabledtests>
+					<test>LAB1:BIAS_PMOS:1:1</test>
+				</disabledtests>
+				<allvarsdisabled>0</allvarsdisabled>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Nov 3 11:04:49 2025</timestamp>
+			<uuid>{97135760-7235-41a8-ba20-4e004c25af74}</uuid>
+			<resultsname>/home/hrahimi/Desktop/Projects/LAB1/BIAS_PMOS/adexl/results/data/Interactive.12.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.12.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/fil3601vt25_hrahimi_hrahimi_110449695</localpsfdir>
+			<psfdir>/home/hrahimi/Desktop/Projects/Sim/LAB1/BIAS_PMOS/adexl/results/data/Interactive.12</psfdir>
+			<simdir>$AXL_PROJECT_DIR/LAB1/BIAS_PMOS/adexl/results/data/Interactive.12</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<runlog>/home/hrahimi/Desktop/Projects/LAB1/BIAS_PMOS/adexl/results/data/Interactive.12.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.12.log</runlogfile>
+			<schematicpoint>
+				<vars>
+					<var>VSG
+						<value>0.4</value>
+					</var>
+				</vars>
+			</schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.13
+			<checkpoint>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<extensions>
+					<extension>Parasitics
+						<callback>_parSetupDBExtensionCB</callback>
+						<iconvalue></iconvalue>
+						<icontype></icontype>
+					</extension>
+				</extensions>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<tests>
+					<test enabled="1">LAB1:BIAS_PMOS:1
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>BIAS_PMOS</value>
+							</option>
+							<option>lib
+								<value>LAB1</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>LAB1:BIAS_PMOS:1_none_Interactive.13</value>
+							</option>
+						</tooloptions>
+						<origoptions>
+							<option>cell
+								<value>BIAS_PMOS</value>
+							</option>
+							<option>lib
+								<value>LAB1</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+					<test enabled="1">LAB1:BIAS_PMOS:1:1
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>BIAS_PMOS</value>
+							</option>
+							<option>lib
+								<value>LAB1</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>LAB1:BIAS_PMOS:1:1_LAB1:BIAS_PMOS:1:1_state_Interactive.13</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>BIAS_PMOS</value>
+							</option>
+							<option>lib
+								<value>LAB1</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>LAB1:BIAS_PMOS:1:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+				</tests>
+				<vars>
+					<var enabled="0">L
+						<value>180n</value>
+						<dependentTests>
+							<dependentTest enabled="0">LAB1:BIAS_PMOS:1</dependentTest>
+							<dependentTest enabled="0">LAB1:BIAS_PMOS:1:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">NF
+						<value>1</value>
+						<dependentTests>
+							<dependentTest enabled="0">LAB1:BIAS_PMOS:1</dependentTest>
+							<dependentTest enabled="0">LAB1:BIAS_PMOS:1:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">W
+						<value>8u</value>
+						<dependentTests>
+							<dependentTest enabled="0">LAB1:BIAS_PMOS:1</dependentTest>
+							<dependentTest enabled="0">LAB1:BIAS_PMOS:1:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">VSD
+						<value>{From/To}Linear:0.01:20m:1.8{From/To}</value>
+						<dependentTests>
+							<dependentTest enabled="0" omitted="0">LAB1:BIAS_PMOS:1</dependentTest>
+							<dependentTest enabled="1">LAB1:BIAS_PMOS:1:1</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="1">VSG
+						<value>{From/To}Linear:0.01:20m:1.8{From/To}</value>
+						<dependentTests>
+							<dependentTest enabled="1" omitted="0">LAB1:BIAS_PMOS:1</dependentTest>
+							<dependentTest enabled="1">LAB1:BIAS_PMOS:1:1</dependentTest>
+						</dependentTests>
+					</var>
+				</vars>
+				<overwritehistoryname>Interactive.0</overwritehistoryname>
+				<plottingoptions>
+					<plottingoption>plottingmode
+						<value>Replace</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>waveformtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<jobpolicyname>ADE XL Default</jobpolicyname>
+				<disabledtests>
+					<test>LAB1:BIAS_PMOS:1:1</test>
+				</disabledtests>
+				<allvarsdisabled>0</allvarsdisabled>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Nov 3 11:10:55 2026</timestamp>
+			<uuid>{3b8bea67-ca0d-4e93-a133-6754baea7b7c}</uuid>
+			<resultsname>/home/hrahimi/fil3601/Desktop/Projects/LAB1/BIAS_PMOS/adexl/results/data/Interactive.13.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.13.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/ees_research_hrahimi_hrahimi_111055810</localpsfdir>
+			<psfdir>/home/hrahimi/fil3601/Desktop/Projects/Sim/LAB1/BIAS_PMOS/adexl/results/data/Interactive.13</psfdir>
+			<simdir>$AXL_PROJECT_DIR/LAB1/BIAS_PMOS/adexl/results/data/Interactive.13</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<runlog>/home/hrahimi/fil3601/Desktop/Projects/LAB1/BIAS_PMOS/adexl/results/data/Interactive.13.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.13.log</runlogfile>
+			<schematicpoint>
+				<vars>
+					<var>VSG
+						<value>0.4</value>
+					</var>
+				</vars>
+			</schematicpoint>
+			<test>all</test>
+		</historyentry>
+	</history>
+</setupdb>
